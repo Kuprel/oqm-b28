@@ -1,0 +1,15 @@
+$ python3 -B extensions/peak/verify.py --jobs 1
+W090 passed 584 matrix tests at ε = 9/100
+N090 passed 206 matrix tests at ε = 9/100
+N090Plus passed 206 matrix tests at ε = 9/100
+G090 passed 206 matrix tests at ε = 9/100
+W084Plus passed 584 matrix tests at ε = 21/250
+N084 passed 206 matrix tests at ε = 21/250
+N084Plus passed 206 matrix tests at ε = 21/250
+G084 passed 206 matrix tests at ε = 21/250
+All 2404 matrices passed.
+Energy and all three noise interpolations passed on the full interval.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 81/131072.
+D_n(ε)² ≥ 1/7000 I for every n and 21/250 ≤ ε ≤ 9/100.

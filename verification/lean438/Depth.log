@@ -1,0 +1,54 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Depth.square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.square {e : ℝ} (lo : 17 / 250 ≤ e) (hi : e ≤ 353 / 5000) (n : ℕ)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 16384 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Count.Depth.zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.zero {α : ℝ} (lo : 5000 / 10353 ≤ α) (hi : α ≤ 1 / 2) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Count.Depth.limit_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.limit_lower : 353 / 5000 ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.Count.Depth.root_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.root_window {e : ℝ} {n : ℕ} (he : 0 < e) (hr : (Theory.KitaevCut.D e n).det = 0) :
+  Theory.KitaevCut.Count.Depth.cutoff n ≤ e
+Checked Theory.KitaevCut.Count.Depth.cutoff_exact with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.cutoff_exact (n : ℕ) :
+  Theory.KitaevCut.Count.Depth.cutoff n =
+    if n ≤ 357 then 33 / 500 + √(9 / 1000 / (↑n + 1)) else 353 / 5000 + √(1 / 16384 / (↑n + 1))
+Checked Theory.KitaevCut.Count.Depth.after_zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.after_zero {α p : ℝ} (hp : 0.4601 < p) (zp : Theory.KitaevLimit.densityE p = 0)
+  (hx : α ∈ Set.Icc p (1 / 2)) : Theory.KitaevLimit.densityE α < 5597232027409 / 19064855664054818
+Checked Theory.KitaevCut.Count.Depth.finite_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.finite_window {α p C : ℝ} {n : ℕ} (hp : 0.4601 < p)
+  (hz : Theory.KitaevLimit.densityE p = 0) (hx : α ∈ Set.Icc p (1 / 2)) (hc : 2 ≤ C)
+  (close :
+    ∀ (a b : ℝ),
+      Theory.KitaevCut.Count.Depth.cutoff (n + 1) ≤ a →
+        a < b →
+          b < 798 / 4601 →
+            (Theory.KitaevCut.D a (n + 1)).det = 0 →
+              (Theory.KitaevCut.D b (n + 1)).det = 0 → √(↑n + 2) * (b - a) < 2 * (C - √3)) :
+  2 * (↑n + 2) * Theory.KitaevLimit.densityE α < C ^ 2 * α ^ 2
+Checked Theory.KitaevCut.Count.Depth.single_iff_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.single_iff_window {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) (hi : 0.4601 < p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔
+    ∀ (δ : ℝ),
+      0 < δ →
+        ∀ (N : ℕ),
+          ∃ m ≥ N,
+            ∀ (a b : ℝ),
+              Theory.KitaevCut.Count.Depth.cutoff m ≤ a →
+                a < b → b < 798 / 4601 → (Theory.KitaevCut.D a m).det = 0 → (Theory.KitaevCut.D b m).det = 0 → b - a < δ
+Checked Theory.KitaevCut.Count.Depth.bracket with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Depth.bracket :
+  353 / 5000 ≤ Theory.KitaevCut.rootLimit ∧
+    Theory.KitaevCut.rootLimit ≤ Theory.KitaevCut.lastLimit ∧
+      Theory.KitaevCut.lastLimit < 798 / 4601 ∧
+        ∃ p,
+          IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+            0.4601 + 2 / 10 ^ 28 < p ∧
+              p = 1 / (2 + Theory.KitaevCut.lastLimit) ∧
+                p ≤ 1 / (2 + Theory.KitaevCut.rootLimit) ∧
+                  1 / (2 + Theory.KitaevCut.rootLimit) ≤ 5000 / 10353 ∧
+                    5000 / 10353 < 0.482952 ∧
+                      (∀ α ∈ Set.Icc (5000 / 10353) (1 / 2), Theory.KitaevLimit.densityE α = 0) ∧
+                        ∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α < 5597232027409 / 19064855664054818

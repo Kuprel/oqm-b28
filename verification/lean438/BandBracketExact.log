@@ -1,0 +1,16 @@
+$ python3 -B extensions/band/verify.py --jobs 2
+W078 passed 584 matrix tests at ε = 39/500
+W074 passed 584 matrix tests at ε = 37/500
+W071 passed 584 matrix tests at ε = 71/1000
+N078 passed 206 matrix tests at ε = 39/500
+N070 passed 242 matrix tests at ε = 7/100
+N078Plus passed 206 matrix tests at ε = 39/500
+N071Plus passed 206 matrix tests at ε = 71/1000
+All 2612 matrices passed.
+Both energy intervals and both noise intervals verified.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 289/131072.
+D_n(ε)² ≥ 1/500 I for every n and 71/1000 ≤ ε ≤ 39/500.
+$ python3 -B extensions/band/rebuild.py
+Reproduced all 1,640,000 entries, rounding constants and the final fit.

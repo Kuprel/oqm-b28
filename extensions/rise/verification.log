@@ -1,0 +1,6 @@
+Witness norm at most 12724388008905488550
+Checking 460130/1000000
+  460130/1000000  scale 146673204  row slack at least 1073741823
+Checking 460135/1000000
+  460135/1000000  scale 144103507  row slack at least 1073741823
+Verified both endpoints at local margin 1

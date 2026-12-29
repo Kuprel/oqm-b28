@@ -1,0 +1,57 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.charge_difference with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.charge_difference {a b : ℝ} (ha : 0 < a) (hb : 0 < b) (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ) :
+  Theory.KitaevCut.q (Theory.KitaevCut.D a n - Theory.KitaevCut.D b n) v = (↑n + 1) * (a - b) ^ 2 * v ⬝ᵥ v
+Checked Theory.KitaevCut.root_distance with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.root_distance {a b k : ℝ} {n : ℕ} (ha : 0 < a) (hb : 0 < b)
+  (h : ∀ (v : Theory.KitaevCut.Cube n → ℝ), k * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D a n) v)
+  (hr : (Theory.KitaevCut.D b n).det = 0) : k ≤ (↑n + 1) * (b - a) ^ 2
+Checked Theory.KitaevCut.Wide.square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.square {e : ℝ} (lo : 31 / 500 ≤ e) (hi : e ≤ 8 / 125) (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ) :
+  1827 / 409600 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Wide.zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.zero {α : ℝ} (lo : 125 / 258 ≤ α) (hi : α ≤ 1 / 2) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Wide.limit_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.limit_lower : 8 / 125 ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.Wide.root_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.root_window {e : ℝ} {n : ℕ} (he : 0 < e) (hr : (Theory.KitaevCut.D e n).det = 0) :
+  8 / 125 + √(1827 / 409600 / (↑n + 1)) ≤ e
+Checked Theory.KitaevCut.Wide.after_zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.after_zero {α p : ℝ} (hp : 0.4601 < p) (zp : Theory.KitaevLimit.densityE p = 0)
+  (hx : α ∈ Set.Icc p (1 / 2)) : Theory.KitaevLimit.densityE α < 990423841 / 2969625847682
+Checked Theory.KitaevCut.Wide.finite_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.finite_window {α p C : ℝ} {n : ℕ} (hp : 0.4601 < p) (hz : Theory.KitaevLimit.densityE p = 0)
+  (hx : α ∈ Set.Icc p (1 / 2)) (hc : 2 ≤ C)
+  (close :
+    ∀ (a b : ℝ),
+      Theory.KitaevCut.Wide.cutoff (n + 1) ≤ a →
+        a < b →
+          b < 798 / 4601 →
+            (Theory.KitaevCut.D a (n + 1)).det = 0 →
+              (Theory.KitaevCut.D b (n + 1)).det = 0 → √(↑n + 2) * (b - a) < 2 * (C - √3)) :
+  2 * (↑n + 2) * Theory.KitaevLimit.densityE α < C ^ 2 * α ^ 2
+Checked Theory.KitaevCut.Wide.single_iff_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.single_iff_window {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) (hi : 0.4601 < p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔
+    ∀ (δ : ℝ),
+      0 < δ →
+        ∀ (N : ℕ),
+          ∃ m ≥ N,
+            ∀ (a b : ℝ),
+              Theory.KitaevCut.Wide.cutoff m ≤ a →
+                a < b → b < 798 / 4601 → (Theory.KitaevCut.D a m).det = 0 → (Theory.KitaevCut.D b m).det = 0 → b - a < δ
+Checked Theory.KitaevCut.Wide.bracket with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Wide.bracket :
+  8 / 125 ≤ Theory.KitaevCut.rootLimit ∧
+    Theory.KitaevCut.rootLimit ≤ Theory.KitaevCut.lastLimit ∧
+      Theory.KitaevCut.lastLimit < 798 / 4601 ∧
+        ∃ p,
+          IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+            0.4601 + 2 / 10 ^ 28 < p ∧
+              p = 1 / (2 + Theory.KitaevCut.lastLimit) ∧
+                p ≤ 1 / (2 + Theory.KitaevCut.rootLimit) ∧
+                  1 / (2 + Theory.KitaevCut.rootLimit) ≤ 125 / 258 ∧
+                    125 / 258 < 0.4845 ∧
+                      (∀ α ∈ Set.Icc (125 / 258) (1 / 2), Theory.KitaevLimit.densityE α = 0) ∧
+                        ∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α < 990423841 / 2969625847682

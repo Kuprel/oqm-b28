@@ -76,8 +76,6 @@ theorem average_entry (a : ι → ℝ) (v : ℝ≥0) (x : Mat ι) (i j : ι) :
   have h : IsSelfAdjoint (diagonal fun i => (a i : ℂ)) := by
     rw [isSelfAdjoint_iff, star_eq_conjTranspose, diagonal_conjTranspose]
     congr 1
-    funext i
-    simp
   let L : Mat ι →L[ℝ] ℂ := LinearMap.toContinuousLinearMap (Matrix.entryLinearMap ℝ ℂ i j)
   have e := L.integral_comp_comm (average_int h v x)
   change ∫ t, evolve _ t x i j ∂_ = average _ v x i j at e
@@ -148,7 +146,7 @@ theorem basis (h : GroundDoublet H D E δ) (hδ : 0 < δ) :
     rw [← t]
     conv_lhs => rw [show D = φ F from (StarAlgEquiv.apply_symm_apply ..).symm]
     rw [show D = φ F from (StarAlgEquiv.apply_symm_apply ..).symm, ← map_mul]
-    congr 1
+    refine congrArg φ ?_
     ext i j
     rw [mul_diagonal]
     by_cases t : a j = E

@@ -1,0 +1,92 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Scale 912729524480420523 reserve 10596137
+Largest absolute residual 3291825942481257110218
+Largest absolute diagonal error 3291825942481257110218
+Gram factor SHA-256 9e9c226d8abccec012a87bef8eb1cd99443ddb71aa3f7a896765cf0428dcd660
+Check FloorRow 0.8 s
+Check FloorBound 5.6 s
+Check FloorInterval 5.1 s
+Check FloorData 271.1 s
+Check FloorPart0 61.6 s
+Check FloorPart1 74.2 s
+Check FloorPart2 96.1 s
+Check FloorPart3 115.8 s
+Check FloorPart4 132.1 s
+Check FloorPart5 138.9 s
+Check FloorPart6 159.2 s
+Check FloorPart7 177.5 s
+Check FloorPart8 189.9 s
+Check FloorPart9 204.7 s
+Check FloorPart10 213.3 s
+Check FloorPart11 235.8 s
+Check FloorPart12 244.0 s
+Check FloorPart13 253.6 s
+Check FloorPart14 264.3 s
+Check FloorPart15 259.6 s
+Check FloorPart16 269.2 s
+Check FloorPart17 281.5 s
+Check FloorPart18 275.7 s
+Check FloorPart19 294.1 s
+Check FloorPart20 290.6 s
+Check FloorPart21 294.6 s
+Check FloorPart22 294.3 s
+Check FloorPart23 299.1 s
+Check FloorPart24 300.1 s
+Check FloorPart25 297.0 s
+Check FloorPart26 302.0 s
+Check FloorPart27 300.0 s
+Check FloorPart28 300.2 s
+Check FloorPart29 304.5 s
+Check FloorPart30 292.7 s
+Check FloorPart31 284.6 s
+Check FloorRows 1.3 s
+Checked Theory.SpinAdvance.extra with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinAdvance.extra : Theory.KitaevSpin.DensityBound 0.4601 0.46013
+Checked Theory.SpinAdvance.covered with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinAdvance.covered : Theory.KitaevSpin.DensityBound 0 0.46013
+Checked Theory.SpinAdvance.pauli with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinAdvance.pauli {α : ℝ} (h : α ∈ Set.Icc 0 0.46013) {E : ℕ → ℝ}
+  (g : ∀ (n : ℕ), Theory.KitaevPauli.sumGround (n + 3) α (E n)) :
+  ∃ e, Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ 1 / 10 ^ 55 < e
+Checked Theory.SpinAdvance.zero_gt with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinAdvance.zero_gt {p : ℝ} (hp : 0 ≤ p) (hz : Theory.KitaevPauli.restored p) : p > 0.46013
+Check FloorTotal 34.4 s
+Replay FloorRow 2.3 s
+Replay FloorBound 5.1 s
+Replay FloorInterval 4.5 s
+Replay FloorData 16.2 s
+Replay FloorPart0 60.8 s
+Replay FloorPart1 81.8 s
+Replay FloorPart2 98.6 s
+Replay FloorPart3 111.5 s
+Replay FloorPart4 131.8 s
+Replay FloorPart5 147.8 s
+Replay FloorPart6 163.4 s
+Replay FloorPart7 180.5 s
+Replay FloorPart8 192.9 s
+Replay FloorPart9 200.7 s
+Replay FloorPart10 212.8 s
+Replay FloorPart11 223.0 s
+Replay FloorPart12 237.1 s
+Replay FloorPart13 249.2 s
+Replay FloorPart14 274.8 s
+Replay FloorPart15 281.5 s
+Replay FloorPart16 282.9 s
+Replay FloorPart17 284.6 s
+Replay FloorPart18 295.8 s
+Replay FloorPart19 320.1 s
+Replay FloorPart20 306.1 s
+Replay FloorPart21 308.9 s
+Replay FloorPart22 307.3 s
+Replay FloorPart23 316.2 s
+Replay FloorPart24 321.9 s
+Replay FloorPart25 319.9 s
+Replay FloorPart26 307.4 s
+Replay FloorPart27 300.7 s
+Replay FloorPart28 296.8 s
+Replay FloorPart29 297.5 s
+Replay FloorPart30 287.9 s
+Replay FloorPart31 266.2 s
+Replay FloorRows 2.4 s
+Replay FloorTotal 4.2 s
+Replayed 16474 declarations across 38 modules.

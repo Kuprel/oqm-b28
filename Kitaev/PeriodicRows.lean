@@ -22,7 +22,7 @@ noncomputable section
 variable {N : ℕ}
 
 private theorem one_row (a b : Fin 2) :
-    (1 : BitMat) a b = if b = a then 1 else 0 := by simp [one_apply, eq_comm]
+    (1 : BitMat) a b = if b = a then 1 else 0 := by simp [Matrix.one_apply, eq_comm]
 
 private theorem z_row (a b : Fin 2) :
     σz a b = if b = a then (z a : ℂ) else 0 := by

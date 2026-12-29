@@ -1,0 +1,112 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Join.Test.double with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Join.Test.double {m : ℕ} {e s c : ℝ} {H W R S : Theory.KitaevCut.Join.Mat m}
+  (h : Theory.KitaevCut.Join.Test e s c H W R S) :
+  ∃ G U V, Theory.KitaevCut.Join.Test e s (2 * c) G (Theory.KitaevCut.Join.twice W) U V
+Checked Theory.KitaevCut.Join.Test.lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Join.Test.lower {m : ℕ} {e s c : ℝ} {H W R S : Theory.KitaevCut.Join.Mat m}
+  (h : Theory.KitaevCut.Join.Test e s c H W R S) (he : 0 < e) (hs : 0 < s) (v : Theory.KitaevCut.Cube m → ℝ) :
+  s ^ 2 * c * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e m) v
+Checked Theory.KitaevCut.cut_attained with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.cut_attained {e α : ℝ} (he : 0 < e) (ha : 1 - α = α * (1 + e)) (n : ℕ) :
+  ∃ u, u ≠ 0 ∧ α ^ 2 / 2 * Theory.KitaevCut.q (Theory.KitaevCut.A e n) u = Theory.KitaevPauli.cutE α (n + 1) * u ⬝ᵥ u
+Checked Theory.KitaevCut.density_of_test with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_of_test {e α s : ℝ} {m : ℕ} (he : 0 < e) (ha : α ∈ Set.Icc 0 (1 / 2))
+  (hr : 1 - α = α * (1 + e)) (hs : 0 < s) {c : ℝ} {H W R S : Theory.KitaevCut.Join.Mat m}
+  (h : Theory.KitaevCut.Join.Test e s c H W R S) : α ^ 2 / 2 * s ^ 2 * c ≤ (↑m + 1) * Theory.KitaevLimit.densityE α
+Checked Theory.KitaevCut.positive_of_signed with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.positive_of_signed {e α s : ℝ} {n : ℕ} (ha : 0 < α) (hb : α < 1 / 2) (he : e = (1 - 2 * α) / α)
+  {u : Theory.KitaevCut.Cube n → ℝ} (hu : Theory.KitaevCut.Good (Theory.KitaevCut.D e n) u s) (hs : 0 ≤ s) :
+  0 < Theory.KitaevLimit.densityE α
+Checked Theory.KitaevCut.positive_of_singular with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.positive_of_singular {e α : ℝ} {n : ℕ} (ha : 0 < α) (hb : α < 1 / 2) (he : e = (1 - 2 * α) / α)
+  (hr : (Theory.KitaevCut.D e n).det = 0) : 0 < Theory.KitaevLimit.densityE α
+Checked Theory.KitaevCut.zero_iff_negative with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.zero_iff_negative {e : ℝ} (he : 0 < e) (hu : e < 1) :
+  Theory.KitaevCut.bulk e = 0 ↔ ∀ (n : ℕ), Theory.KitaevCut.NegativeAt e n
+Checked Theory.KitaevCut.root_energy with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.root_energy {e : ℝ} {n : ℕ} (he : 0 < e) (hr : (Theory.KitaevCut.D e (n + 1)).det = 0) :
+  0 < Theory.KitaevCut.bulk e ∧ (↑n + 2) * Theory.KitaevCut.bulk e ≤ 3 / 2 * (1 / (2 + e)) ^ 2
+Checked Theory.KitaevCut.bulk_zero_of_roots with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.bulk_zero_of_roots {e : ℝ} {z : ℕ → ℝ} {m : ℕ → ℕ} (hm : Filter.Tendsto m Filter.atTop Filter.atTop)
+  (hz : Filter.Tendsto z Filter.atTop (nhds e)) (hr : ∀ (i : ℕ), 0 < z i ∧ (Theory.KitaevCut.D (z i) (m i)).det = 0) :
+  Theory.KitaevCut.bulk e = 0
+Checked Theory.KitaevCut.lastRoot_greatest with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.lastRoot_greatest (n : ℕ) :
+  IsGreatest {z | 0 < z ∧ (Theory.KitaevCut.D z n).det = 0} (Theory.KitaevCut.lastRoot n)
+Checked Theory.KitaevCut.lastRoot_strictAnti with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.lastRoot_strictAnti : StrictAnti Theory.KitaevCut.lastRoot
+Checked Theory.KitaevCut.lastRoot_tendsto with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.lastRoot_tendsto :
+  Filter.Tendsto Theory.KitaevCut.lastRoot Filter.atTop (nhds Theory.KitaevCut.lastLimit)
+Checked Theory.KitaevCut.first_zero_from_roots with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.first_zero_from_roots :
+  IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} (1 / (2 + Theory.KitaevCut.lastLimit))
+Checked Theory.KitaevCut.target_iff with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.target_iff {p : ℝ} (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  p < 0.47 ↔ 6 / 47 < Theory.KitaevCut.lastLimit
+Checked Theory.KitaevCut.transition_of_roots with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.transition_of_roots {e : ℝ} {z : ℕ → ℝ} {m : ℕ → ℕ} (hm : Filter.Tendsto m Filter.atTop Filter.atTop)
+  (hz : Filter.Tendsto z Filter.atTop (nhds e)) (hr : ∀ (i : ℕ), 0 < z i ∧ (Theory.KitaevCut.D (z i) (m i)).det = 0) :
+  Theory.KitaevCut.Transition e
+Checked Theory.KitaevCut.transition_iff with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.transition_iff {e : ℝ} (he : 0 < e) (he' : e < 1) :
+  Theory.KitaevCut.Transition e ↔
+    ∃ z, Filter.Tendsto z Filter.atTop (nhds e) ∧ ∀ (n : ℕ), 0 < z n ∧ (Theory.KitaevCut.D (z n) n).det = 0
+Checked Theory.KitaevCut.maximal_zero_interval with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.maximal_zero_interval {p : ℝ} (hp : 0 < p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔ 1 / (2 + Theory.KitaevCut.rootLimit) ≤ p
+Checked Theory.KitaevCut.single_iff_limits with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_iff_limits {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔ Theory.KitaevCut.rootLimit = Theory.KitaevCut.lastLimit
+Checked Theory.KitaevCut.single_iff_width with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_iff_width {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔
+    Filter.Tendsto (fun n => Theory.KitaevCut.lastRoot n - Theory.KitaevCut.firstRoot n) Filter.atTop (nhds 0)
+Checked Theory.KitaevCut.third_root with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.third_root {p : ℝ} (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p)
+  (fail : ¬∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) :
+  ∃ x ∈ Set.Ioo Theory.KitaevCut.rootLimit Theory.KitaevCut.lastLimit,
+    0 < Theory.KitaevCut.bulk x ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        Theory.KitaevCut.firstRoot n < x ∧
+          ∃ y ∈ Set.Ico x Theory.KitaevCut.lastLimit,
+            (Theory.KitaevCut.D y n).det = 0 ∧ Theory.KitaevCut.lastLimit < Theory.KitaevCut.lastRoot n
+Checked Theory.KitaevCut.single_of_at_most_two with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_of_at_most_two {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p)
+  (few :
+    ∀ (N : ℕ),
+      ∃ n ≥ N,
+        ∀ (a b c : ℝ),
+          0 < a →
+            a < b →
+              b < c →
+                (Theory.KitaevCut.D a n).det = 0 → (Theory.KitaevCut.D b n).det = 0 → (Theory.KitaevCut.D c n).det ≠ 0)
+  (α : ℝ) : α ∈ Set.Icc p (1 / 2) → Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.single_iff_separation with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_iff_separation {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔
+    ∀ (n : ℕ), ∃ m > n, Theory.KitaevCut.lastRoot m < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.target_iff_roots with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.target_iff_roots {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  p < 0.47 ↔ ∃ d, 6 / 47 < d ∧ ∀ (N : ℕ), ∃ n ≥ N, ∃ z ≥ d, (Theory.KitaevCut.D z n).det = 0
+Checked Theory.KitaevCut.single_of_two_in_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_of_two_in_window {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p)
+  (lo : 31 / 500 ≤ Theory.KitaevCut.rootLimit) (hi : 0.4601 < p)
+  (few :
+    ∀ (N : ℕ),
+      ∃ n ≥ N,
+        ∀ (a b c : ℝ),
+          31 / 500 < a →
+            a < b →
+              b < c →
+                c < 798 / 4601 →
+                  (Theory.KitaevCut.D a n).det = 0 →
+                    (Theory.KitaevCut.D b n).det = 0 → (Theory.KitaevCut.D c n).det ≠ 0)
+  (α : ℝ) : α ∈ Set.Icc p (1 / 2) → Theory.KitaevLimit.densityE α = 0

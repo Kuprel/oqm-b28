@@ -1,0 +1,9 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevSpin46004.covered with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevSpin46004.covered : Theory.KitaevSpin.DensityBound 0 0.46004
+Checked Theory.KitaevSpin46004.pauli with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevSpin46004.pauli {α : ℝ} (h : α ∈ Set.Icc 0 0.46004) {E : ℕ → ℝ}
+  (g : ∀ (n : ℕ), Theory.KitaevPauli.sumGround (n + 3) α (E n)) :
+  ∃ e, Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ 1 / 10 ^ 55 < e
+Checked Theory.KitaevSpin46004.zero_gt with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevSpin46004.zero_gt {p : ℝ} (hp : 0 ≤ p) (hz : Theory.KitaevPauli.restored p) : p > 0.46004

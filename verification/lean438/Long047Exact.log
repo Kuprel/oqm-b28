@@ -1,0 +1,9 @@
+$ python3 -B extensions/long/verify.py
+W120K128 passed 1160 matrix tests.
+First root exceeds 12769/100000 through 549 sites.
+First root exceeds 16/125 through 541 sites.
+First root exceeds 13/100 through 490 sites.
+First root exceeds 62/469 through 434 sites.
+First root exceeds 1/7 through 232 sites.
+Lower bound at 537 sites is 489381027774427911/3435973836800000000000 > 260060583887/2000000000000000.
+Cubic criterion checked for 1 through 537 sites on [3/25, 6383/50000].

@@ -1,0 +1,103 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Tensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Shift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Rows complete.
+Read 1162 declarations from 1 project modules.
+Distinct constants 1162. Unsafe or partial entries 0.
+Verified 1162 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Data complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level0 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level1 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level2 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level3 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level4 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level5 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level6 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level7 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level8 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level9 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level10 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level11 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level12 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level13 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level14 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Level15 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Ends0 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Ends1 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Ends2 complete.
+Read 34 declarations from 1 project modules.
+Distinct constants 34. Unsafe or partial entries 0.
+Verified 34 declaration types in the replayed kernel environment.
+Kernel replay of W120K128Good complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of Long047 complete.
+Kernel replay passed for 25 modules and 3560 declarations.

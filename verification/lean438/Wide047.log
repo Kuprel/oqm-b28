@@ -1,0 +1,37 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Lift.mid100 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.mid100 :
+  Theory.KitaevCut.Count.Lift.Estimate (1 / 10) (80849184527 / 274877906944) (2677142199 / 17592186044416)
+Checked Theory.KitaevCut.Count.Lift.from_seven with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.from_seven {a h d : ℝ} {n : ℕ} {w : Theory.KitaevCut.Cert.RawH} (hw : w.Good) (h₆ : w.h = 6)
+  (ha : 0 < a) (eq₁ : w.ε = a) (eq₂ : ↑w.d0 / 2 ^ 44 = d) (eq₃ : -↑w.c' / 2 ^ 44 = h - d) (hn : 7 ≤ n)
+  (v : Theory.KitaevCut.Cube n → ℝ) : (h - d * (↑n - 6)) * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D a n) v
+Checked Theory.KitaevCut.Count.Lift.wide122 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.wide122 :
+  Theory.KitaevCut.Count.Lift.Estimate (61 / 500) (2927259195817 / 17592186044416) (1627380625 / 8796093022208)
+Checked Theory.KitaevCut.Count.Lift.bridge772 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.bridge772 {n : ℕ} (hn : n + 1 ≤ 772) : 117 / 1000 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.sizes_wide with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.sizes_wide :
+  (∀ (n : ℕ), n + 1 ≤ 772 → 12767 / 100000 < Theory.KitaevCut.firstRoot n) ∧
+    (∀ (n : ℕ), n + 1 ≤ 758 → 16 / 125 < Theory.KitaevCut.firstRoot n) ∧
+      (∀ (n : ℕ), n + 1 ≤ 673 → 13 / 100 < Theory.KitaevCut.firstRoot n) ∧
+        (∀ (n : ℕ), n + 1 ≤ 580 → 62 / 469 < Theory.KitaevCut.firstRoot n) ∧
+          ∀ (n : ℕ), n + 1 ≤ 270 → 1 / 7 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Estimate.rectangle with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Estimate.rectangle {a b h d l r : ℝ} {n N : ℕ}
+  (est : Theory.KitaevCut.Count.Lift.Estimate a h d) (ha : 0 < a) (hd : 0 ≤ d) (hl : 0 < l) (left : l ≤ b)
+  (right : b ≤ r) (lo : 6 ≤ n) (hi : n + 1 ≤ N) (m₁ : r ^ 3 + 16 / 15 * ↑N * (l - a) ^ 2 ≤ h - d * (↑N - 7))
+  (m₂ : r ^ 3 + 16 / 15 * ↑N * (r - a) ^ 2 ≤ h - d * (↑N - 7)) (v : Theory.KitaevCut.Cube n → ℝ) :
+  b ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.square755 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.square755 {b : ℝ} {n : ℕ} (hl : 1 / 20 ≤ b) (hu : b ≤ 12767 / 100000) (hn : n + 1 ≤ 755)
+  (v : Theory.KitaevCut.Cube n → ℝ) : b ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.strict_of_wide_tail with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.strict_of_wide_tail
+  (tail :
+    ∀ (n : ℕ),
+      756 ≤ n + 1 →
+        ∀ (v : Theory.KitaevCut.Cube n → ℝ),
+          (6383 / 50000) ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (6383 / 50000) n) v) :
+  ∃ p, IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧ p ≤ 50000 / 106383 ∧ p < 47 / 100

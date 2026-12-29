@@ -1,0 +1,39 @@
+$ python3 -B extensions/depth/verify.py --jobs 2
+N062 passed 122 matrix tests at ε = 31/500
+N070 passed 242 matrix tests at ε = 7/100
+N072 passed 212 matrix tests at ε = 9/125
+W066 passed 368 matrix tests at ε = 33/500
+W070 passed 584 matrix tests at ε = 7/100
+W072 passed 584 matrix tests at ε = 9/125
+All 2112 matrices passed.
+Interpolation covers 17/250 ≤ ε ≤ 7/100.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 305889/256000000.
+D_n(ε)² ≥ 1/16384 I for every n and 17/250 ≤ ε ≤ 7/100.
+Interpolation covers 7/100 ≤ ε ≤ 353/5000.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 397759/5120000000.
+D_n(ε)² ≥ 1/16384 I for every n and 7/100 ≤ ε ≤ 353/5000.
+
+$ python3 -B extensions/depth/rebuild.py
+Reproduced all 1,640,000 entries of deptha, rounding constants and the final fit.
+Reproduced all 1,640,000 entries of depth, rounding constants and the final fit.
+
+$ python3 -B extensions/depth/test_depth.py -v
+test_boundary_is_separate (__main__.DepthTests.test_boundary_is_separate) ... ok
+test_deeper_energy_matrix (__main__.DepthTests.test_deeper_energy_matrix) ... ok
+test_deeper_noise_matrix (__main__.DepthTests.test_deeper_noise_matrix) ... ok
+test_endpoint (__main__.DepthTests.test_endpoint) ... ok
+test_grid_endpoints (__main__.DepthTests.test_grid_endpoints) ... ok
+test_initial_cell (__main__.DepthTests.test_initial_cell) ... ok
+test_internal_gaps (__main__.DepthTests.test_internal_gaps) ... ok
+test_interpolation_curvature (__main__.DepthTests.test_interpolation_curvature) ... ok
+test_normalization_at_zero (__main__.DepthTests.test_normalization_at_zero) ... ok
+test_old_length_limits_still_apply (__main__.DepthTests.test_old_length_limits_still_apply) ... ok
+test_tail_is_needed (__main__.DepthTests.test_tail_is_needed) ... ok
+test_terminal_fit (__main__.DepthTests.test_terminal_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.681s
+
+OK

@@ -20,7 +20,7 @@ theorem pm (hp : IsStarProjection p) : p * p = p := hp.isIdempotentElem.eq
 
 theorem ps (hp : IsStarProjection p) : star p = p := hp.isSelfAdjoint
 
-theorem pn (hp : IsStarProjection p) : ‖p‖ ≤ 1 := hp.norm_le _
+theorem pn (hp : IsStarProjection p) : ‖p‖ ≤ 1 := hp.norm_le
 
 variable [PartialOrder A] [StarOrderedRing A]
 

@@ -2,6 +2,8 @@
 
 These files prove that one positive constant bounds the gap above the two ground states from below, for all couplings in $[500/1031,1/2]$ and all ring sizes $N\ge3$. For $N\ge10^9$ the gap is at least $6\cdot10^{-4}$. This is the last part of [Theorem 1](../Theorem1.lean). Section 5 of [the paper](../../output/pdf/kitaev-bound.pdf) explains the argument. Appendix C states every inequality that the certificates satisfy.
 
+The [local extension](../../extensions/gap/README.md) improves this to $0.0006$ at $N\ge150{,}000$ and $0.000754$ at $N\ge10^9$. The same driver checks [SharpGap](lean/SharpGap.lean) using the existing data. The [audit](../../verification/lean438/SharpGap.log) gives the exact statements.
+
 Write $\varepsilon=1/\alpha-2$, so that the interval is $0\le\varepsilon\le0.062$. The number in a file name is $10^4\varepsilon$.
 
 | Files | Contents |
@@ -24,7 +26,7 @@ lake build
 lake env python3 -B checks/theorem1.py --only gap --jobs 3
 ```
 
-The [driver](../theorem1.py) writes 402 Lean files to `.lake/theorem1/` and checks them. This takes about five hours of processor time. The largest process needs about 12 GiB of RAM.
+The [driver](../theorem1.py) checks 403 Lean files in `.lake/theorem1/`, including [ProofAudit](../ProofAudit.lean). This takes about five hours of processor time. The largest process needs about 12 GiB of RAM.
 
 * [chains.py](chains.py) turns the certificates `W` and `N` into Lean sources, [rings.py](rings.py) does the same for `R` and `I`, and [doubling.py](doubling.py) for the tables. There is one kernel computation for each of the 5,195 matrix inequalities. None of the scripts has to be trusted, because Lean checks every statement they write.
 * [LRawW](../../Kitaev/Gap/LRawW.lean), [LRawN](../../Kitaev/Gap/LRawN.lean), [RawR](../../Kitaev/Gap/RawR.lean) and [RawI](../../Kitaev/Gap/RawI.lean) list the tests. The inequalities of Appendix C follow from them.

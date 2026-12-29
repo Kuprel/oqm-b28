@@ -1,0 +1,591 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H092TriTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H092TriShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H092TriRows complete.
+Read 290 declarations from 1 project modules.
+Distinct constants 290. Unsafe or partial entries 0.
+Verified 290 declaration types in the replayed kernel environment.
+Kernel replay of H092TriData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H092TriEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H092TriEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H092TriEnds2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel0 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel1 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel3 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel4 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel5 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel6 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel7 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel8 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel9 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel10 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel11 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel12 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel13 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel14 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel15 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel16 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H092TriLevel17 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H092TriGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H104TriTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H104TriShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H104TriRows complete.
+Read 306 declarations from 1 project modules.
+Distinct constants 306. Unsafe or partial entries 0.
+Verified 306 declaration types in the replayed kernel environment.
+Kernel replay of H104TriData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H104TriEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H104TriEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H104TriEnds2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel0 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel1 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel3 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel4 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel5 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel6 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel7 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel8 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel9 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel10 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel11 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel12 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel13 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel14 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel15 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel16 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel17 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H104TriLevel18 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H104TriGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H112TriTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H112TriShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H112TriRows complete.
+Read 306 declarations from 1 project modules.
+Distinct constants 306. Unsafe or partial entries 0.
+Verified 306 declaration types in the replayed kernel environment.
+Kernel replay of H112TriData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H112TriEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H112TriEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H112TriEnds2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel0 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel1 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel3 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel4 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel5 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel6 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel7 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel8 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel9 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel10 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel11 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel12 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel13 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel14 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel15 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel16 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel17 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H112TriLevel18 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H112TriGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H118TriTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H118TriShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H118TriRows complete.
+Read 346 declarations from 1 project modules.
+Distinct constants 346. Unsafe or partial entries 0.
+Verified 346 declaration types in the replayed kernel environment.
+Kernel replay of H118TriData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H118TriEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H118TriEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H118TriEnds2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel0 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel1 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel3 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel4 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel5 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel6 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel7 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel8 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel9 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel10 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel11 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel12 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel13 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel14 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel15 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel16 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel17 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel18 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel19 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel20 complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of H118TriLevel21 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H118TriGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H122TriTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122TriShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H122TriRows complete.
+Read 450 declarations from 1 project modules.
+Distinct constants 450. Unsafe or partial entries 0.
+Verified 450 declaration types in the replayed kernel environment.
+Kernel replay of H122TriData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122TriEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122TriEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122TriEnds2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel0 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel1 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel2 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel3 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel4 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel5 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel6 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel7 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel8 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel9 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel10 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel11 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel12 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel13 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel14 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel15 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel16 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel17 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel18 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel19 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel20 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel21 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel22 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel23 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel24 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel25 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel26 complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of H122TriLevel27 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H122TriGood complete.
+Read 57 declarations from 1 project modules.
+Distinct constants 57. Unsafe or partial entries 0.
+Verified 57 declaration types in the replayed kernel environment.
+Kernel replay of Large047 complete.
+Kernel replay passed for 147 modules and 5326 declarations.

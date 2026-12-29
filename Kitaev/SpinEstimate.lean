@@ -461,7 +461,7 @@ private theorem link_bounds {α a b' : ℝ} (ha : α ∈ Icc 0 (1/2 : ℝ))
     have cb : c x * B * c x = -B := by
       unfold B bracket
       rw [mul_smul_comm, mul_smul_comm, smul_mul_assoc, smul_mul_assoc, ← smul_neg, ← smul_neg]
-      congr 2
+      refine congrArg (fun z : Register (k+1) => (1/2 : ℂ) • (α • z)) ?_
       rw [mul_add, add_mul, ← mul_assoc (c x), ← mul_assoc (c x), ct, cv, neg_mul,
         mul_assoc Q, cv, mul_assoc V, ct, mul_neg, neg_mul, neg_mul]
       simp only [mul_assoc, c_sq, mul_one, neg_add]

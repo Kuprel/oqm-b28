@@ -1,0 +1,15 @@
+$ python3 -B extensions/twin/verify.py --jobs 1
+W096 passed 584 matrix tests at ε = 12/125
+N096 passed 206 matrix tests at ε = 12/125
+Y096 passed 206 matrix tests at ε = 12/125
+G096 passed 206 matrix tests at ε = 12/125
+W094 passed 584 matrix tests at ε = 47/500
+N094 passed 206 matrix tests at ε = 47/500
+Y094 passed 206 matrix tests at ε = 47/500
+G094 passed 206 matrix tests at ε = 47/500
+All 2404 matrices passed.
+Energy and all three noise interpolations passed on the full interval.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 35/8192.
+D_n(ε)² ≥ 1/7000 I for every n and 47/500 ≤ ε ≤ 12/125.

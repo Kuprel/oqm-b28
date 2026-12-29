@@ -1,60 +1,97 @@
-# Bounds on supersymmetry restoration in the interacting Kitaev chain
+# Lean-verified bounds for supersymmetry restoration in the interacting Kitaev chain
 
-**Brett Kuprel** · Stanford University · Preprint, certificates and Lean 4 proofs
+**Brett Kuprel** · Stanford University · Version 1.7.0 · 29 December 2026
 
-[Paper (24 pages)](output/pdf/kitaev-bound.pdf) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28) · [LaTeX source](paper/kitaev-bound.tex) · [Lean theorem](checks/Theorem1.lean) · [Certificates for the lower bound](checks/spin/) · [Certificates for the upper bound](checks/cut/) · [Certificates for the gap](checks/gap/) · [Verification logs](verification/)
+[Research note (6 pages)](output/pdf/B28-lean.pdf) · [Lean statement](extensions/results/B28Bounds.lean) · [Verification guide](verification/README.md) · [Original preprint (24 pages)](output/pdf/kitaev-bound.pdf) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
 
-Pages 1–11 present both bounds and the proof of a uniform gap. The appendices give the details. Appendix H connects the estimates to Lean and explains how to verify them.
-
-For the periodic supersymmetric Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141), let $E_N(\alpha)$ be the ground energy on $N$ sites. The density $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ exists and is continuous on $[0,1/2]$. Theorem 1 proves that it is positive on $[0,0.4601]$ and zero on $[500/1031,1/2]$. Its first zero $p$ satisfies
+Let $E_N(\alpha)$ be the ground energy of the periodic supersymmetric Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Put $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. We prove
 
 $$
-0.4601 < p \le \tfrac{500}{1031} < 0.485.
+0.460135 + 2\cdot10^{-28}<p\le\frac{500}{1049}<0.47664443.
 $$
 
-We do not assume a unique transition. Only couplings in $(0.4601,500/1031)$ remain undecided. [Open Quantum Problems B28](https://openquantumproblems.com/p/B28) asks whether the zeros form an interval and sets the quantitative target $p<0.47$. Both questions remain open.
+The [main theorem](extensions/results/B28Bounds.lean) covers the thermodynamic limit of the periodic Pauli Hamiltonian, both endpoints and the two additional estimates below. Its [audit and kernel replay](verification/lean438/B28Bounds.log) record the Lean statement. The conclusion requires no assumption about uniqueness of the transition.
 
-**The gap.** On the whole interval $[500/1031,1/2]$ the ground space has dimension two for every ring size $N\ge3$, and one positive constant bounds the gap above it from below for all couplings and all sizes (Theorem 5). For $N\ge10^9$ the gap is at least $6\cdot10^{-4}$. By Theorem 8 the ground energy $E_N$ is exponentially small in $N$ there.
+| Couplings | Conclusion | Main proof |
+| --- | --- | --- |
+| $0\le\alpha\le0.460135$ | $e(\alpha)>10^{-55}$ | [Two new fifteen-site estimates](extensions/rise/README.md) |
+| $500/1049\le\alpha\le1/2$ | $e(\alpha)=0$ | [Cut estimates at every length](extensions/interval98/README.md) |
+| $\alpha=50000/106383<0.47$ | $0\le e(\alpha)<1.95\cdot10^{-22}$ | [Trial state of dimension 1,024](extensions/precision/README.md) |
+| $p\le x\le 1/2$ | $e(x)<1.474903125\cdot10^{-6}$ | [Fifteen trials and the interval of zeros](extensions/results/B28Return.lean) |
 
-**The gap and the density.** For $N\ge3$ and $0<\alpha\le1/2$, the ground space has dimension two (Theorem 6). Its energy vanishes at $\alpha=1/2$. In the interior it is strictly positive and both ground states have the same fermionic momentum. For $0<\alpha<1/2$, $N\ge4$ and $Ne(\alpha)\ge2$, Theorem 7 gives
+**What remains open in this formalization.** A small upper bound permits positive density. These results leave open whether $p<0.47$ and whether the entire zero set is $[p,1/2]$. They constitute partial progress on B28. The uniform spectral gap of the previous paper applies on $[500/1031,1/2]$. The larger interval of zero density carries no new gap claim.
 
-$$
-0<\Delta_N<\frac{8\pi}{N\sqrt{e(\alpha)}} .
-$$
+## Reading the proof
 
-Thus the gap closes at every interior coupling with $e(\alpha)>0$. Even a subsequence on which $N\Delta_N$ is unbounded would prove $e(\alpha)=0$. A gap lower bound uniform in $N$ at every fixed $\alpha>p$ would show that the zeros form an interval. Such a bound at one coupling below $0.47$ would prove $p<0.47$.
+- **The lower bound** starts with the [previous witness](checks/spin/README.md). A new [boundary correction](extensions/floor/README.md) extends it through $0.46013$. A [second witness](extensions/rise/RiseTotal.lean) covers the remaining interval. The [inequality in two couplings](Kitaev/Modulus.lean) gives the strict margin.
+- **The upper bound** uses the [least positive determinant root](Kitaev/Cut/Roots.lean) of a signed cut operator on $n$ free bits. At every size the first root is strictly greater than $49/500$. The proof [joins the estimates over consecutive intervals](verification/README.md#zero-density-at-all-lengths) and passes to the limit in $n$.
+- **Possible returns to positive density** are constrained by variational estimates. Set $S(x)=\sqrt{2e(x)}$. If $S(x)\ge687/400000$ after a zero, then $x\ge0.460135(1+687/400000)$. The first fifteen [trial points](extensions/envelope/README.md) successively force $x$ to the right until it lies in the interval where the density vanishes. This proves the last line of the table.
+- **The finite sign tests** apply to cuts of $n+1$ sites. At every coupling in $[100000000/215073313,1/2)$ they give a [negative signed ground eigenvalue and nonsingularity through 503 sites](extensions/cut144/README.md). On $[50000/106383,1/2)$ the checks reach [2,662 sites](extensions/nine/README.md). These finite tests alone cannot locate a zero of the infinite-volume density.
 
-**Scope of verification.** Lean proves every theorem and proposition in the paper. The proofs use only its three standard axioms, `propext`, `Classical.choice` and `Quot.sound`. [Theorem 1](checks/Theorem1.lean) combines the certificates for positive density, zero density and the gap with the general arguments in the root library. The [root audit](verification/Audit.log) covers 8,264 declarations in 159 modules.
+The [determinant criterion](extensions/roots/README.md) identifies the first zero with the limit of the largest positive roots under $t\mapsto1/(2+t)$. The smallest positive roots similarly determine the left endpoint of the largest zero interval ending at $1/2$. The [two limits coincide exactly when the zero set is connected](Kitaev/Cut/Transitions.lean). A separate [periodic-ring criterion](extensions/single/README.md) uses ground-state amplitudes.
 
-**Earlier versions.** [Version 1.6.0](https://github.com/Kuprel/oqm-b28/tree/v1.6.0) proved the uniform gap without a value for large rings. [Version 1.5.0](https://github.com/Kuprel/oqm-b28/tree/v1.5.0) proved the gap only on $[1/2-1/9999,1/2]$, with the explicit bound $0.051$ for $N\ge2^{30}$. [Version 1.4.1](https://github.com/Kuprel/oqm-b28/tree/v1.4.1) obtained a gap above $0.00656$ on $[0.4992,1/2]$ from a certificate of 4,073 steps. The new proof replaces both.
+## Verify the proofs
 
-## Formalized bounds in Theorem 1
+The project pins Lean 4.38.0-rc2 and [Mathlib 4.38.0-rc2](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). Use [Elan](https://github.com/leanprover/elan), Git, Python 3.11 or newer, Bash, gzip and a C++17 compiler with 128-bit integers. From a fresh checkout on Linux, run
 
-**Lower bound.** A boundary correction leaves the last spin idle. Parity identifies the two sectors of the opposite end spin flip. This reduces the fifteen-site matrix from order 32,768 to 8,192. Lean proves $e(\alpha)>10^{-55}$ throughout $[0,0.4601]$.
+~~~sh
+sha256sum --check --quiet verification/sources.sha256
+lake exe cache get
+nice -n 19 bash extensions/results/check.sh
+~~~
 
-**Upper bound.** Put $\varepsilon=1/\alpha-2$. A signed charge on open chains has a square whose off-diagonal entries are nonpositive. Theorem A shows that $e(\alpha)=0$ if this square is at least $\kappa>\varepsilon^2/4$ at every length. Theorem B proves the bound $1/1000$ for $0<\varepsilon\le0.062$, which covers $[500/1031,1/2)$. The proof cuts the chain at runs of twelve empty sites and combines blocks of 847 sites on doubling scales. It uses nine sets of integer matrices and nine tables. See the [guide to these certificates](checks/cut/README.md).
+The driver builds the library, verifies the certificates, checks the final statements and replays the two concluding modules in the kernel. Look for `Verified Theory.B28.bounds, Theory.B28.cuts503 and Theory.B28.cuts2662.` The full build is substantial. It defaults to one worker. The [guide](verification/README.md) includes the separate integer checks, logs, build order and the shorter command for a previously checked checkout.
 
-**Gap.** The same method bounds the energy of a domain wall from below by $239/5000$ in chains of every length (Theorem C). The supercharge and a reflection of the ring turn this bound into a gap above the two ground states. The proof uses twenty-two sets of integer matrices and thirteen tables. See the [guide to these certificates](checks/gap/README.md).
+## Original preprint
 
-In [Eq. (10) and Fig. 3](https://arxiv.org/pdf/2410.13354v2#page=4), Miura and Totsuka report $\pi/8\le\alpha_c<1/2$ and estimate the transition numerically near $0.463$. Our proofs use no simulation data and require no assumption of a single transition. Whether the first zero is below $0.47$, and whether the density ever becomes positive again before $500/1031$, remain open.
+The [original December preprint](output/pdf/kitaev-bound.pdf) and [LaTeX source](paper/kitaev-bound.tex) retain their original numbering. Theorem 1 there gives $0.4601<p\le500/1031$ and a uniform gap on the original zero interval. For $N\ge10^9$, its explicit gap bound is $6\cdot10^{-4}$. The new research note updates the density results. The numbered results in the table below refer to the original preprint.
 
-## The paper and the Lean proof
+### The paper and the Lean proof
 
-[`Theory.KitaevPaper.theorem1`](checks/Theorem1.lean) states all of Theorem 1 for the explicit Pauli Hamiltonian. It uses `n + 3` to cover all ring lengths from three onward. The [log](verification/Theorem1.log) prints the statement and its axioms.
+[`Theory.KitaevPaper.theorem1`](checks/Theorem1.lean) states all of Theorem 1 for the explicit Pauli Hamiltonian. It uses `n + 3` to cover all ring lengths from three onward. The [log](verification/lean438/Theorem1.log) prints the statement and its axioms.
 
-| Paper | Lean |
+| Statement | Lean |
 | --- | --- |
 | Eqs. (1)–(3), periodic spin Hamiltonian | [`periodic_eq`](Kitaev/SpinModel.lean), [`spinH_pauli` and `sumGround_iff`](Kitaev/SpinTests.lean) |
-| Theorem 1 | [`theorem1`](checks/Theorem1.lean) |
+| Theorem 1 of the new note | [`Theory.B28.bounds`](extensions/results/B28Bounds.lean) |
+| Theorem 1 of the original paper | [`theorem1`](checks/Theorem1.lean) |
+| Positive density through $0.460135$ | [`Theory.SpinRise.covered`](extensions/rise/RiseTotal.lean) |
+| Positive density through $0.46013$ | [`Theory.SpinAdvance.covered`](extensions/floor/FloorTotal.lean) |
 | Positive density through $0.4601$ | [`KitaevSpin46010.covered`](checks/spin/lean/Bound46010.lean) |
 | Theorem A | [`KitaevCut.density_zero`](Kitaev/Cut/Link.lean) |
 | Theorem B | [`KitaevCut.square_lower`](checks/cut/lean/Zero.lean), from [`chain_lower`](Kitaev/Cut/Final.lean) |
 | Zero density on $[500/1031,1/2]$ | [`KitaevCut.density_zero_range`](checks/cut/lean/Zero.lean) |
+| Earlier extension to $[125/258,1/2]$ | [`KitaevCut.Wide.zero`](extensions/interval/Interval.lean) |
+| Zero density on $[250/517,1/2]$ | [`KitaevCut.Count.Reach.zero`](extensions/count/ReachInterval.lean) |
+| Zero density on $[5000/10353,1/2]$ | [`KitaevCut.Count.Depth.zero`](extensions/depth/DepthInterval.lean) |
+| Zero density on $[50000/103553,1/2]$ | [`KitaevCut.Count.Lift.zero`](extensions/lift/LiftInterval.lean) |
+| Zero density on $[500/1039,1/2]$ | [`KitaevCut.Count.Band.zero`](extensions/band/BandBracket.lean) |
+| Zero density on $[250/521,1/2]$ | [`KitaevCut.Count.Arc.zero`](extensions/arc/ArcBracket.lean) |
+| Zero density on $[100/209,1/2]$ | [`KitaevCut.Count.Peak.zero`](extensions/peak/PeakBracket.lean) |
+| Zero density on $[250/523,1/2]$ | [`KitaevCut.Count.Field.zero`](extensions/field/FieldBracket.lean) |
+| Zero density on $[500/1047,1/2]$ | [`KitaevCut.Count.Localized.zero`](extensions/localized/LocalizedBracket.lean) |
+| Zero density on $[125/262,1/2]$ | [`KitaevCut.Count.Twin.zero`](extensions/twin/TwinBracket.lean) |
+| Zero density on $[500/1049,1/2]$ | [`KitaevCut.Count.Interval98.zero`](extensions/interval98/Interval98Bracket.lean) |
+| Density below $1.95\cdot10^{-22}$ just below $0.47$ | [`KitaevCut.Trial.precise`](extensions/precision/PrecisionBound.lean) |
+| Density below $2.27\cdot10^{-16}$ just below $0.47$ | [`KitaevCut.Trial.small`](extensions/trial/TrialBound.lean) |
+| Density after the first zero | [`KitaevCut.Trial.Envelope.first_zero`](extensions/envelope/EnvelopeBound.lean) |
+| Improved bounds on the first zero | [`KitaevCut.Count.Front.bracket`](extensions/front/FrontBracket.lean) |
+| Negative sign and nonsingularity through 503 sites for $100000000/215073313\le\alpha<1/2$ | [`KitaevCut.Count.Lift.Finite144.couplings503`](extensions/cut144/Cut144.lean) |
+| Squared cut charge at least $1.922\cdot10^{-5}I$ at $0.465$ through 503 sites | [`KitaevCut.Count.Lift.Finite144.at465`](extensions/cut144/Cut144.lean) |
+| Negative sign and nonsingularity through 503 sites for $10000000/21483937\le\alpha<1/2$ | [`KitaevCut.Count.Lift.Finite138.couplings503`](extensions/cut138/Cut138.lean) |
+| First determinant root through 2,662 sites at $0.47$ | [`KitaevCut.Count.Lift.sizes_nine`](extensions/nine/Nine047.lean) |
+| First determinant root through 2,480 sites at $0.47$ | [`KitaevCut.Count.Lift.sizes_reach`](extensions/reach/Reach047.lean) |
+| First determinant root through 2,255 sites at $0.47$ | [`KitaevCut.Count.Lift.sizes_large`](extensions/large/Large047.lean) |
+| Fourth-order criterion through 2,242 sites | [`KitaevCut.Count.Lift.square2242`](extensions/step/Step047.lean) |
+| Cubic inequality through 2,227 sites | [`KitaevCut.Count.Lift.square2227`](extensions/scale/Scale047.lean) |
+| Cubic inequality through 755 sites | [`KitaevCut.Count.Lift.square755`](extensions/wide/Wide047.lean) |
 | Proposition 2, limit and finite-size error | [`pauli_estimates`](Kitaev/SpinBase.lean) |
 | Proposition 3, analytic lower bound | [`density_ge_pi`](Kitaev/Analytic.lean) |
 | Proposition 4, density from a local inequality | [`density_margin`](Kitaev/Quantitative.lean) |
 | Theorem C | [`KitaevGap.Tables.chain_all`](checks/gap/lean/ChainRange.lean), from [`chain_lower`](Kitaev/Gap/Final.lean) |
 | Theorem 5 | [`KitaevGap.uniform_gap_range` and `gap_large`](checks/gap/lean/UniformGap.lean), from [`window` and `gap_of_window`](Kitaev/Gap/RingMain.lean) |
+| Exact periodic energy from single occupations | [`Ring.Single.energy_by_mass`](extensions/single/RingWeight.lean) |
+| Equivalent comparison between couplings | [`Ring.Single.interval_iff`](extensions/single/RingComparison.lean) |
 | Theorem 6, finite energy, multiplicity and momentum | [`finite_doublet`](Kitaev/PeriodicDoublet.lean), [`endpoint_doublet`](Kitaev/Endpoint.lean) and [`rotation_ground`](Kitaev/GroundMomentum.lean) |
 | Small rings | [`doublet_all` and `remove_cutoff`](Kitaev/CompactGap.lean) |
 | Theorem 7, excitation energy and density | [`periodic_gap_bound`, `excitation_below`, `scaled_gapless`, `gapless`, `restored_of_scaled_gap` and `restored_of_gap`](Kitaev/Gapless.lean) |
@@ -69,59 +106,6 @@ For the lower bound, [SpinBase](Kitaev/SpinBase.lean) joins four overlapping int
 For the upper bound, [Link](Kitaev/Cut/Link.lean) proves Theorem A. [Range](Kitaev/Cut/Range.lean) interpolates between certificates at two couplings. [Pairs](Kitaev/Cut/Pairs.lean), [Level](Kitaev/Cut/Level.lean) and [Top](Kitaev/Cut/Top.lean) treat neighboring blocks, one doubling and all larger scales. [Final](Kitaev/Cut/Final.lean) puts them together. [Zero](checks/cut/lean/Zero.lean) applies the result to the stored certificates.
 
 For the gap, [Kitaev/Gap](Kitaev/Gap) contains the same steps for chains with a domain wall. [RingLow](Kitaev/Gap/RingLow.lean), [Refl](Kitaev/Gap/Refl.lean), [Trans](Kitaev/Gap/Trans.lean) and [RingWin](Kitaev/Gap/RingWin.lean) carry the bound over to the ring, and [RingMain](Kitaev/Gap/RingMain.lean) combines them. [AtHalf](Kitaev/Gap/AtHalf.lean) proves the gap at $\alpha=1/2$. [UniformGap](checks/gap/lean/UniformGap.lean) applies the result to the stored certificates.
-
-## Verify the proofs
-
-Install [Elan](https://github.com/leanprover/elan) and Git. The project pins Lean 4.33.0 and [Mathlib v4.33.0](https://github.com/leanprover-community/mathlib4/tree/db584cd6d46c92f209a44c0f1c829460d327499d). The full verification also uses Python 3.10 or newer and, by default, a C++17 compiler with 128-bit integer support. The initial Mathlib download takes several gigabytes.
-
-### Full Lean proof of Theorem 1
-
-Run these commands from the project root. The first command checks the [source manifest](verification/sources.sha256) and can also be run as `sha256sum -c verification/sources.sha256` on Linux.
-
-```sh
-shasum -a 256 -c verification/sources.sha256
-lake exe cache get
-export LEAN_NUM_THREADS=1
-lake build
-lake env lean -j1 checks/Audit.lean
-lake env lean -j1 checks/Negative.lean
-lake env python3 -B checks/theorem1.py --jobs 3
-```
-
-The last command writes the finite proofs to `.lake/theorem1/`, checks them and audits the final theorem. The statement appears in `.lake/theorem1/Theorem1.log`. Each worker runs a single Lean thread. The whole run takes about 19 hours of processor time. The largest process needs about 18 GiB of RAM. The folder grows to about 10 GiB. Reduce `--jobs` to 1 on a machine with limited memory. Add `--resume` to reuse unchanged results from your own local run.
-
-The three parts can be checked separately with `--only lower`, `--only upper` and `--only gap`. The guides to the [lower bound](checks/spin/README.md#checking-the-bound-with-lean), the [upper bound](checks/cut/README.md) and the [gap](checks/gap/README.md) describe the inputs.
-
-### Root library and replay
-
-The ordinary root build checks the spin identities, thermodynamic arguments, [quantitative local estimate](Kitaev/Quantitative.lean), reduction, the general parts of the upper bound and of the gap, and the smaller witnesses through $0.4584$, which [SpinBase](Kitaev/SpinBase.lean) joins. The large generated modules have their own audit.
-
-```sh
-lake build
-lake env lean checks/Audit.lean
-lake env lean checks/Negative.lean
-lake env lean --run checks/Replay.lean
-```
-
-The [root audit](checks/Audit.lean) checks the statements against the ground-state predicates and examines every declaration in the project modules for dependencies outside `propext`, `Classical.choice` and `Quot.sound`. The [negative tests](checks/Negative.lean) reject a changed witness entry, a changed coupling and a zeroed Gram factor. Success is silent. The full proof runs similar tests for the [lower bound](checks/spin/lean/Reject.lean), the [upper bound](checks/cut/lean/RejectCut.lean) and the [gap](checks/gap/lean/RejectGap.lean). [Replay](checks/Replay.lean) loads the root declarations into a fresh Mathlib environment for a second pass through the same Lean kernel.
-
-If the Mathlib cache reports “No file descriptors available,” inspect `ulimit -Sn` and `ulimit -Hn`. If the hard limit permits, try `ulimit -Sn 32768` and `RAYON_NUM_THREADS=4 lake exe cache get`.
-
-### Independent checks of the matrices
-
-```sh
-python3 -B checks/spin/verify.py --through 46010
-python3 -B checks/spin/test_block.py
-python3 -B checks/spin/make_lean.py --check
-python3 -B checks/kitaev/make_lean.py --check
-python3 -B checks/cut/verify.py
-python3 -B checks/gap/verify.py
-python3 -B checks/test_verify.py
-```
-
-These programs repeat finite tests with integer and rational arithmetic, independently of Lean. The first two check the intervals of the lower bound and run regression tests. The next two regenerate the smaller Lean data modules in memory and compare them byte for byte with the committed sources. The fourth command also checks the six- and seven-site inequalities by integer elimination in the original encoding. See the [spin certificates](checks/spin/README.md), the [original certificates](checks/kitaev/README.md) and the [verification logs](verification/).
-
-The last three programs need only Python. They check all certificates for the [upper bound](checks/cut/README.md#checking-without-lean) and for the [gap](checks/gap/README.md#checking-without-lean) and confirm that changed certificates are rejected. Together they take about ten minutes of processor time and use all cores.
 
 ## How the proofs work
 
@@ -170,7 +154,15 @@ A four-site spin test proves positivity on $[0,0.44]$. Larger blocks extend the 
 
 ## Paper and attribution
 
-To reproduce the PDF with TeX Live, run these commands from the project root. The figures are already included.
+The [six-page research note](output/pdf/B28-lean.pdf) has [Typst source](extensions/results/B28-lean.typ). To reproduce it with Typst 0.15.1, Lato and Libertinus Serif installed, run
+
+~~~sh
+typst compile extensions/results/B28-lean.typ output/pdf/B28-lean.pdf
+~~~
+
+OpenAI Codex (GPT-6) assisted with the new proof arguments, certificate searches, Lean code, numerical checks, literature search, writing and submission. The original preprint records the contributions to the earlier results.
+
+To reproduce the original preprint with TeX Live, run these commands from the project root. The figures are already included.
 
 ~~~sh
 mkdir -p output/pdf

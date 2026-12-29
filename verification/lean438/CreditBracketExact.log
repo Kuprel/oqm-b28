@@ -1,0 +1,11 @@
+$ python3 -B extensions/credit/verify.py --jobs 2
+W078 passed 584 matrix tests at ε = 39/500
+N078 passed 206 matrix tests at ε = 39/500
+N078Plus passed 206 matrix tests at ε = 39/500
+All 996 matrices passed.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 169/32768.
+D_n(ε)² ≥ 1/200 I for every n at ε = 39/500.
+$ python3 -B extensions/credit/rebuild.py
+Reproduced all 1,640,000 entries, rounding constants and the final fit.

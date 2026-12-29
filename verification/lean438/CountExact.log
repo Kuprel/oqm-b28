@@ -1,0 +1,39 @@
+$ python3 -B extensions/count/verify.py --jobs 2
+W062 passed 368 matrix tests at ε = 31/500
+N062 passed 122 matrix tests at ε = 31/500
+W066 passed 368 matrix tests at ε = 33/500
+N066 passed 119 matrix tests at ε = 33/500
+W068 passed 368 matrix tests at ε = 17/250
+N068 passed 119 matrix tests at ε = 17/250
+All 1464 matrices passed.
+Interpolation covers 31/500 ≤ ε ≤ 33/500.
+The first table and 14 doublings are correct for all cells.
+The long-chain lower bound is 222089/24576000.
+D_n(ε)² ≥ 9/1000 I for every n and 31/500 ≤ ε ≤ 33/500.
+Interpolation covers 33/500 ≤ ε ≤ 17/250.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 3029/11673600.
+D_n(ε)² ≥ 1/4096 I for every n and 33/500 ≤ ε ≤ 17/250.
+
+$ python3 -B -c "from extensions.count.rebuild import check, settings; check(settings)"
+Reproduced all 1,160,000 entries of tables, the rounding constants and the final fit.
+$ python3 -B -c "from extensions.count.rebuild import check, reach; check(reach)"
+Reproduced all 1,640,000 entries of reach, the rounding constants and the final fit.
+
+$ python3 -B extensions/count/test_count.py -v
+test_endpoint_checks_alone_are_insufficient (__main__.CountTests.test_endpoint_checks_alone_are_insufficient) ... ok
+test_energy_matrix (__main__.CountTests.test_energy_matrix) ... ok
+test_first_cell (__main__.CountTests.test_first_cell) ... ok
+test_last_step (__main__.CountTests.test_last_step) ... ok
+test_missing_right_endpoint (__main__.CountTests.test_missing_right_endpoint) ... ok
+test_noise_matrix (__main__.CountTests.test_noise_matrix) ... ok
+test_payment (__main__.CountTests.test_payment) ... ok
+test_profile_slope (__main__.CountTests.test_profile_slope) ... ok
+test_reconstruct_profiles_and_first_tables (__main__.CountTests.test_reconstruct_profiles_and_first_tables) ... ok
+test_tail_loss (__main__.CountTests.test_tail_loss) ... ok
+test_terminal_fit (__main__.CountTests.test_terminal_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.092s
+
+OK

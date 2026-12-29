@@ -1,0 +1,168 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+data460135/d.bin SHA-256 ebdb6a0149f69bdca543d281481225dbdb5a18757fc0b5743488c7a99f1ad4ac
+data460135/s.bin SHA-256 0b5a7c620755695ad50afde135b0203cca3254a0648c75e7c2966b5b66c7e2f3
+data460135/loG.bin SHA-256 534eb56c96eed8c53848ed1f46b42ddf3d3057b8f7c3e9604c48215112263292
+data460135/loB.bin SHA-256 b09c0b3f8d5f12c4f000213637d2fead46d5c732053eaff0e2e129def9e7a8cc
+data/extrapolated.bin SHA-256 5fcf23e342b0e0c655bb722e49446843f427821a35611f3ca1997338e37c4ecc
+data/virtual.bin SHA-256 f2c6fb7a78e4148d15bc62943b7ea8cf87b84ff3b839f0f1a2f0feaa5ca1fc3c
+Check RiseRow 0.7 s
+Check RiseBound 5.4 s
+Check RiseInterval 4.7 s
+Check BatchW460135 257.3 s
+Check Layout460135 117.0 s
+Check Witness460135 57.6 s
+Check BatchLo460135 256.1 s
+Check TestLo460135Part0 47.8 s
+Check TestLo460135Part1 62.3 s
+Check TestLo460135Part2 78.0 s
+Check TestLo460135Part3 93.9 s
+Check TestLo460135Part4 114.3 s
+Check TestLo460135Part5 129.4 s
+Check TestLo460135Part6 134.0 s
+Check TestLo460135Part7 146.5 s
+Check TestLo460135Part8 167.9 s
+Check TestLo460135Part9 173.2 s
+Check TestLo460135Part10 188.3 s
+Check TestLo460135Part11 203.7 s
+Check TestLo460135Part12 204.6 s
+Check TestLo460135Part13 218.1 s
+Check TestLo460135Part14 233.3 s
+Check TestLo460135Part15 236.0 s
+Check TestLo460135Part16 244.2 s
+Check TestLo460135Part17 252.5 s
+Check TestLo460135Part18 271.8 s
+Check TestLo460135Part19 272.6 s
+Check TestLo460135Part20 261.0 s
+Check TestLo460135Part21 280.0 s
+Check TestLo460135Part22 281.9 s
+Check TestLo460135Part23 277.1 s
+Check TestLo460135Part24 275.5 s
+Check TestLo460135Part25 277.5 s
+Check TestLo460135Part26 276.5 s
+Check TestLo460135Part27 269.8 s
+Check TestLo460135Part28 268.9 s
+Check TestLo460135Part29 281.3 s
+Check TestLo460135Part30 266.8 s
+Check TestLo460135Part31 247.2 s
+Check TestLo460135 1.0 s
+Check RiseData 255.0 s
+Check RisePart0 58.2 s
+Check RisePart1 76.0 s
+Check RisePart2 89.9 s
+Check RisePart3 106.8 s
+Check RisePart4 125.8 s
+Check RisePart5 138.9 s
+Check RisePart6 153.3 s
+Check RisePart7 169.0 s
+Check RisePart8 183.6 s
+Check RisePart9 195.0 s
+Check RisePart10 209.9 s
+Check RisePart11 218.3 s
+Check RisePart12 230.2 s
+Check RisePart13 230.5 s
+Check RisePart14 240.3 s
+Check RisePart15 263.6 s
+Check RisePart16 262.3 s
+Check RisePart17 274.4 s
+Check RisePart18 259.7 s
+Check RisePart19 283.4 s
+Check RisePart20 278.7 s
+Check RisePart21 287.3 s
+Check RisePart22 289.4 s
+Check RisePart23 287.8 s
+Check RisePart24 284.0 s
+Check RisePart25 306.8 s
+Check RisePart26 302.2 s
+Check RisePart27 296.6 s
+Check RisePart28 291.8 s
+Check RisePart29 289.3 s
+Check RisePart30 280.9 s
+Check RisePart31 266.9 s
+Check RiseRows 3.4 s
+Checked Theory.SpinRise.extra with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinRise.extra : Theory.KitaevSpin.DensityBound 0.46013 0.460135
+Checked Theory.SpinRise.covered with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinRise.covered : Theory.KitaevSpin.DensityBound 0 0.460135
+Checked Theory.SpinRise.pauli with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinRise.pauli {α : ℝ} (h : α ∈ Set.Icc 0 0.460135) {E : ℕ → ℝ}
+  (g : ∀ (n : ℕ), Theory.KitaevPauli.sumGround (n + 3) α (E n)) :
+  ∃ e, Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ 1 / 10 ^ 55 < e
+Checked Theory.SpinRise.zero_gt with axioms [propext, Classical.choice, Quot.sound]
+Theory.SpinRise.zero_gt {p : ℝ} (hp : 0 ≤ p) (hz : Theory.KitaevPauli.restored p) : p > 0.460135
+Check RiseTotal 47.9 s
+Replay RiseRow 1.9 s
+Replay RiseBound 3.9 s
+Replay RiseInterval 4.0 s
+Replay BatchW460135 2.1 s
+Replay Layout460135 109.1 s
+Replay Witness460135 56.6 s
+Replay BatchLo460135 16.8 s
+Replay TestLo460135Part0 47.1 s
+Replay TestLo460135Part1 69.6 s
+Replay TestLo460135Part2 86.4 s
+Replay TestLo460135Part3 96.6 s
+Replay TestLo460135Part4 116.6 s
+Replay TestLo460135Part5 134.8 s
+Replay TestLo460135Part6 142.0 s
+Replay TestLo460135Part7 161.2 s
+Replay TestLo460135Part8 171.0 s
+Replay TestLo460135Part9 182.5 s
+Replay TestLo460135Part10 191.8 s
+Replay TestLo460135Part11 213.8 s
+Replay TestLo460135Part12 228.5 s
+Replay TestLo460135Part13 232.2 s
+Replay TestLo460135Part14 235.4 s
+Replay TestLo460135Part15 248.1 s
+Replay TestLo460135Part16 255.3 s
+Replay TestLo460135Part17 249.4 s
+Replay TestLo460135Part18 254.2 s
+Replay TestLo460135Part19 265.2 s
+Replay TestLo460135Part20 278.8 s
+Replay TestLo460135Part21 268.8 s
+Replay TestLo460135Part22 275.3 s
+Replay TestLo460135Part23 272.4 s
+Replay TestLo460135Part24 280.1 s
+Replay TestLo460135Part25 279.3 s
+Replay TestLo460135Part26 273.1 s
+Replay TestLo460135Part27 280.1 s
+Replay TestLo460135Part28 278.4 s
+Replay TestLo460135Part29 266.6 s
+Replay TestLo460135Part30 250.7 s
+Replay TestLo460135Part31 245.2 s
+Replay TestLo460135 2.4 s
+Replay RiseData 16.3 s
+Replay RisePart0 56.2 s
+Replay RisePart1 74.8 s
+Replay RisePart2 91.1 s
+Replay RisePart3 108.3 s
+Replay RisePart4 123.4 s
+Replay RisePart5 133.1 s
+Replay RisePart6 160.3 s
+Replay RisePart7 171.3 s
+Replay RisePart8 186.7 s
+Replay RisePart9 188.7 s
+Replay RisePart10 214.0 s
+Replay RisePart11 216.1 s
+Replay RisePart12 223.0 s
+Replay RisePart13 241.0 s
+Replay RisePart14 257.8 s
+Replay RisePart15 263.6 s
+Replay RisePart16 252.9 s
+Replay RisePart17 276.4 s
+Replay RisePart18 256.6 s
+Replay RisePart19 277.6 s
+Replay RisePart20 281.0 s
+Replay RisePart21 286.1 s
+Replay RisePart22 297.1 s
+Replay RisePart23 305.8 s
+Replay RisePart24 305.8 s
+Replay RisePart25 305.9 s
+Replay RisePart26 283.9 s
+Replay RisePart27 302.0 s
+Replay RisePart28 284.1 s
+Replay RisePart29 295.0 s
+Replay RisePart30 284.0 s
+Replay RisePart31 286.1 s
+Replay RiseRows 4.7 s
+Replay RiseTotal 10.1 s
+Replayed 37542 declarations across 75 modules.

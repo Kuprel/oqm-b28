@@ -1,0 +1,70 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.signed_strictMono with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.signed_strictMono {e : ℝ} (he : 0 < e) {s : ℕ → ℝ}
+  (hs : ∀ (n : ℕ), ∃ u, Theory.KitaevCut.Good (Theory.KitaevCut.D e n) u (s n)) : StrictMono s
+Checked Theory.KitaevCut.crossing_bound with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.crossing_bound {ι : Type} [Fintype ι] [DecidableEq ι] {e : ℝ} {D T J : Matrix ι ι ℝ}
+  (h : Theory.KitaevCut.Site e D T J) (he : 0 < e) {κ : ℝ} (hk : 0 < κ)
+  (low0 : ∀ (v : ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q D v)
+  (low1 : ∀ (v : ι ⊕ ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.P e 1 D T) v) {t : ℝ}
+  (ht : t ∈ Set.Icc 0 1) {v : ι ⊕ ι → ℝ} (hv : v ⬝ᵥ v = 1) (hz : (Theory.KitaevCut.P e t D T).mulVec v = 0) :
+  κ * (κ + 4 * e) ≤ e ^ 4 / 4
+Checked Theory.KitaevCut.density_zero_cubic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_zero_cubic {α : ℝ} (ha : 1 / 3 < α) (hb : α < 1 / 2) {κ : ℝ}
+  (hκ : ((1 - 2 * α) / α) ^ 3 / 16 ≤ κ)
+  (low :
+    ∀ (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ),
+      κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D ((1 - 2 * α) / α) n) v) :
+  Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.target_4699 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.target_4699
+  (low :
+    ∀ (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ),
+      1 / 7500 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (602 / 4699) n) v) :
+  Theory.KitaevLimit.densityE (4699 / 10000) = 0
+Checked Theory.KitaevCut.density_zero_of_cofinal_sign with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_zero_of_cofinal_sign {α : ℝ} (ha : 1 / 3 < α) (hb : α < 1 / 2) {s : ℕ → ℝ}
+  (hs : ∀ (n : ℕ), ∃ u, Theory.KitaevCut.Good (Theory.KitaevCut.D ((1 - 2 * α) / α) n) u (s n))
+  (cofinal : ∀ (n : ℕ), ∃ m ≥ n, s m ≤ 0) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.density_zero_of_no_roots with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_zero_of_no_roots {α : ℝ} (ha : 1 / 3 < α) (hb : α ≤ 500 / 1031)
+  (base :
+    ∀ (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ),
+      1 / 1000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (31 / 500) n) v)
+  (free :
+    ∀ (n : ℕ),
+      ∃ m ≥ n,
+        ∀ e ∈ Set.Icc (31 / 500) ((1 - 2 * α) / α),
+          ∀ (v : Theory.KitaevCut.Cube m → ℝ), (Theory.KitaevCut.D e m).mulVec v = 0 → v = 0) :
+  Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.short_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.short_lower {e : ℝ} (he : 0 < e) (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ) :
+  (1 - e) * (1 - (↑n + 1) * e) * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.firstRoot_least with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.firstRoot_least (n : ℕ) :
+  IsLeast {z | 0 < z ∧ (Theory.KitaevCut.D z n).det = 0} (Theory.KitaevCut.firstRoot n)
+Checked Theory.KitaevCut.firstRoot_strictAnti with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.firstRoot_strictAnti : StrictAnti Theory.KitaevCut.firstRoot
+Checked Theory.KitaevCut.firstRoot_tendsto with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.firstRoot_tendsto :
+  Filter.Tendsto Theory.KitaevCut.firstRoot Filter.atTop (nhds Theory.KitaevCut.rootLimit)
+Checked Theory.KitaevCut.density_zero_root_interval with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_zero_root_interval {α : ℝ} (ha : 1 / (2 + Theory.KitaevCut.rootLimit) ≤ α) (hb : α ≤ 1 / 2) :
+  Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.le_rootLimit_iff with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.le_rootLimit_iff {e : ℝ} :
+  e ≤ Theory.KitaevCut.rootLimit ↔ ∀ (n : ℕ), ∃ m ≥ n, ∀ z ∈ Set.Ioc 0 e, (Theory.KitaevCut.D z m).det ≠ 0
+Checked Theory.KitaevCut.le_rootLimit_of_square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.le_rootLimit_of_square {e : ℝ}
+  (low :
+    ∀ z ∈ Set.Ioc 0 e,
+      ∀ (n : ℕ),
+        ∃ k, 0 < k ∧ ∀ (v : Theory.KitaevCut.Cube n → ℝ), k * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D z n) v) :
+  e ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.first_zero_le_root_endpoint with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.first_zero_le_root_endpoint {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  p ≤ 1 / (2 + Theory.KitaevCut.rootLimit)
+Checked Theory.KitaevCut.eventually_singular with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.eventually_singular {α : ℝ} (ha : 0 < α) (hb : α ≤ 1 / 2) (hp : 0 < Theory.KitaevLimit.densityE α) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ z ∈ Set.Ioo 0 ((1 - 2 * α) / α), (Theory.KitaevCut.D z n).det = 0

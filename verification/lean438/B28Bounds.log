@@ -1,0 +1,41 @@
+$ nice -n 19 bash extensions/results/check.sh --assemble
+Checked Theory.KitaevCut.Trial.Envelope.tighter with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Envelope.tighter {p x : ℝ} (hp : 0.460135 ≤ p) (hz : Theory.KitaevLimit.densityE p = 0)
+  (hxp : x ∈ Set.Icc p (1 / 2)) : Theory.KitaevLimit.densityE x < 1474903125e-15
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of B28Return complete.
+Checked Theory.B28.margin with axioms [propext, Classical.choice, Quot.sound]
+Theory.B28.margin {p : ℝ} (hp : p ∈ Set.Icc 0.460135 (1 / 2)) (hz : Theory.KitaevLimit.densityE p = 0) :
+  0.460135 + 2 / 10 ^ 28 < p
+Checked Theory.B28.bounds with axioms [propext, Classical.choice, Quot.sound]
+Theory.B28.bounds :
+  (∀ α ∈ Set.Icc 0 (1 / 2),
+      (∃ E, ∀ (n : ℕ), Theory.KitaevPauli.sumGround (n + 3) α (E n)) ∧
+        ∀ (E : ℕ → ℝ),
+          (∀ (n : ℕ), Theory.KitaevPauli.sumGround (n + 3) α (E n)) →
+            Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds (Theory.KitaevLimit.densityE α))) ∧
+    ContinuousOn Theory.KitaevLimit.densityE (Set.Icc 0 (1 / 2)) ∧
+      (∀ α ∈ Set.Icc 0 0.460135, 1 / 10 ^ 55 < Theory.KitaevLimit.densityE α) ∧
+        (∀ α ∈ Set.Icc (500 / 1049) (1 / 2), Theory.KitaevLimit.densityE α = 0) ∧
+          50000 / 106383 < 47 / 100 ∧
+            0 ≤ Theory.KitaevLimit.densityE (50000 / 106383) ∧
+              Theory.KitaevLimit.densityE (50000 / 106383) < 195 / 10 ^ 24 ∧
+                ∃ p,
+                  IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+                    0.460135 + 2 / 10 ^ 28 < p ∧
+                      p ≤ 500 / 1049 ∧
+                        500 / 1049 < 0.47664443 ∧
+                          ∀ x ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE x < 1474903125e-15
+Checked Theory.B28.cuts503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.B28.cuts503 {α : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (ha : α ∈ Set.Ico (100000000 / 215073313) (1 / 2)) :
+  Theory.KitaevCut.NegativeAt (1 / α - 2) n ∧ (Theory.KitaevCut.D (1 / α - 2) n).det ≠ 0
+Checked Theory.B28.cuts2662 with axioms [propext, Classical.choice, Quot.sound]
+Theory.B28.cuts2662 {α : ℝ} {n : ℕ} (hn : n + 1 ≤ 2662) (ha : α ∈ Set.Ico (50000 / 106383) (1 / 2)) :
+  Theory.KitaevCut.NegativeAt (1 / α - 2) n ∧ (Theory.KitaevCut.D (1 / α - 2) n).det ≠ 0
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of B28Bounds complete.
+Verified Theory.B28.bounds, Theory.B28.cuts503 and Theory.B28.cuts2662.

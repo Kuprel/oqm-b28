@@ -1,0 +1,105 @@
+$ python3 -B extensions/envelope/verify.py
+Checking V46095.
+  even Gram passed all 576 entries. Largest deviation / allowance = 0.00045601.
+  even residual passed all 576 entries. Largest deviation / allowance = 2.0021e-17.
+  odd Gram passed all 576 entries. Largest deviation / allowance = 0.00048942.
+  odd residual passed all 576 entries. Largest deviation / allowance = 2.1488e-17.
+  α = 9219/20000, sqrt(2 density) ≤ 2001/1250000. Coverage extends through 923494887/2003201600.
+Checking V46115.
+  even Gram passed all 576 entries. Largest deviation / allowance = 0.00066143.
+  even residual passed all 576 entries. Largest deviation / allowance = 3.7961e-17.
+  odd Gram passed all 576 entries. Largest deviation / allowance = 0.00092207.
+  odd residual passed all 576 entries. Largest deviation / allowance = 5.292e-17.
+  α = 9223/20000, sqrt(2 density) ≤ 14007/10000000. Coverage extends through 923895579/2002801400.
+Checking V46150.
+  even Gram passed all 576 entries. Largest deviation / allowance = 0.00048068.
+  even residual passed all 576 entries. Largest deviation / allowance = 4.7067e-17.
+  odd Gram passed all 576 entries. Largest deviation / allowance = 0.00054617.
+  odd residual passed all 576 entries. Largest deviation / allowance = 5.348e-17.
+  α = 923/2000, sqrt(2 density) ≤ 2683/2500000. Coverage extends through 92459679/200214640.
+Checking V46200.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00030997.
+  even residual passed all 256 entries. Largest deviation / allowance = 4.1704e-17.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00037519.
+  odd residual passed all 256 entries. Largest deviation / allowance = 5.0478e-17.
+  α = 231/500, sqrt(2 density) ≤ 1833/2000000. Coverage extends through 23139963/50045825.
+Checking V46300.
+  even Gram passed all 576 entries. Largest deviation / allowance = 0.00077278.
+  even residual passed all 576 entries. Largest deviation / allowance = 1.3894e-15.
+  odd Gram passed all 576 entries. Largest deviation / allowance = 0.00085048.
+  odd residual passed all 576 entries. Largest deviation / allowance = 1.5292e-15.
+  α = 463/1000, sqrt(2 density) ≤ 2513/10000000. Coverage extends through 15460033/33341710.
+Checking V46400.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00039173.
+  even residual passed all 256 entries. Largest deviation / allowance = 4.9169e-16.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00033618.
+  odd residual passed all 256 entries. Largest deviation / allowance = 4.2196e-16.
+  α = 58/125, sqrt(2 density) ≤ 1507/5000000. Coverage extends through 3873356/8335845.
+Checking V46500.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00042251.
+  even residual passed all 256 entries. Largest deviation / allowance = 1.1679e-15.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00031112.
+  odd residual passed all 256 entries. Largest deviation / allowance = 8.6001e-16.
+  α = 93/200, sqrt(2 density) ≤ 509/2500000. Coverage extends through 3105363/6668024.
+Checking V46615.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00033122.
+  even residual passed all 256 entries. Largest deviation / allowance = 1.9272e-15.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00041087.
+  odd residual passed all 256 entries. Largest deviation / allowance = 2.3906e-15.
+  α = 9323/20000, sqrt(2 density) ≤ 1407/10000000. Coverage extends through 933912879/2000281400.
+Checking V46760.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00046712.
+  even residual passed all 256 entries. Largest deviation / allowance = 6.5554e-15.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00066127.
+  odd residual passed all 256 entries. Largest deviation / allowance = 9.2801e-15.
+  α = 1169/2500, sqrt(2 density) ≤ 909/10000000. Coverage extends through 117102237/250022725.
+Checking V46910.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.0004073.
+  even residual passed all 256 entries. Largest deviation / allowance = 1.2492e-14.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00033248.
+  odd residual passed all 256 entries. Largest deviation / allowance = 1.0197e-14.
+  α = 4691/10000, sqrt(2 density) ≤ 617/10000000. Coverage extends through 156637181/333353900.
+Checking V47060.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00028281.
+  even residual passed all 256 entries. Largest deviation / allowance = 1.6701e-14.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00027815.
+  odd residual passed all 256 entries. Largest deviation / allowance = 1.6426e-14.
+  α = 2353/5000, sqrt(2 density) ≤ 223/5000000. Coverage extends through 78569023/166674100.
+Checking V47210.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.0003407.
+  even residual passed all 256 entries. Largest deviation / allowance = 3.6253e-14.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00036442.
+  odd residual passed all 256 entries. Largest deviation / allowance = 3.8777e-14.
+  α = 4721/10000, sqrt(2 density) ≤ 167/5000000. Coverage extends through 472916733/1000033400.
+Checking V47360.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00026764.
+  even residual passed all 256 entries. Largest deviation / allowance = 4.7877e-14.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00029721.
+  odd residual passed all 256 entries. Largest deviation / allowance = 5.3166e-14.
+  α = 296/625, sqrt(2 density) ≤ 129/5000000. Coverage extends through 59302416/125003225.
+Checking V47510.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00028851.
+  even residual passed all 256 entries. Largest deviation / allowance = 8.0312e-14.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00038051.
+  odd residual passed all 256 entries. Largest deviation / allowance = 1.0592e-13.
+  α = 4751/10000, sqrt(2 density) ≤ 13/625000. Coverage extends through 475921923/1000020800.
+Checking V47660.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00048789.
+  even residual passed all 256 entries. Largest deviation / allowance = 2.3971e-13.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00062695.
+  odd residual passed all 256 entries. Largest deviation / allowance = 3.0803e-13.
+  α = 2383/5000, sqrt(2 density) ≤ 157/10000000. Coverage extends through 238712259/500007850.
+Checking V47810.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00034351.
+  even residual passed all 256 entries. Largest deviation / allowance = 2.8101e-13.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00029935.
+  odd residual passed all 256 entries. Largest deviation / allowance = 2.4488e-13.
+  α = 4781/10000, sqrt(2 density) ≤ 61/5000000. Coverage extends through 159642371/333337400.
+Checking V47960.
+  even Gram passed all 256 entries. Largest deviation / allowance = 0.00026656.
+  even residual passed all 256 entries. Largest deviation / allowance = 3.3358e-13.
+  odd Gram passed all 256 entries. Largest deviation / allowance = 0.00024017.
+  odd residual passed all 256 entries. Largest deviation / allowance = 3.0055e-13.
+  α = 1199/2500, sqrt(2 density) ≤ 99/10000000. Coverage extends through 120107427/250002475.
+The 17 estimates overlap through the zero at 500/1039.
+Density < 29929/20000000000 after any zero at or above 4601/10000.

@@ -62,7 +62,7 @@ theorem T_row (h : Site e D T J) (x : ι) : ∃ y, T x y ≠ 0 := by
   by_contra hc
   push Not at hc
   have := congrFun (congrFun h.tsq x) x
-  simp [mul_apply, hc] at this
+  simp [Matrix.mul_apply, hc] at this
 
 theorem P_conn (h : Site e D T J) {t : ℝ} (ht : 0 < t*e) : Conn (P e t D T * P e t D T) := by
   rw [P_sq h]
@@ -219,7 +219,7 @@ theorem Site.step (h : Site e D T J) (he : 0 < e) :
     rw [r, P, fromBlocks_multiply, fromBlocks_multiply, fromBlocks_add, fromBlocks_smul]
     congr 1 <;> simp only [zero_mul, mul_zero, mul_one, one_mul, zero_add, add_zero] <;> module
   tpos := by
-    rintro (x | x) (y | y) <;> simp [one_apply] <;> split <;> norm_num
+    rintro (x | x) (y | y) <;> simp [Matrix.one_apply] <;> split <;> norm_num
   jpos := by
     rintro (x | x) (y | y) <;> simp [h.tpos]
   jle v := by

@@ -43,13 +43,13 @@ CLOSED = Closed(Fraction(3, 10), 4, Fraction(1, 260), Fraction(1, 50))
 BETWEEN = 47  # sites between two blocks
 
 
-def energy(name):
+def energy(name, *, max_levels=40):
     """The energy of a filled block. Returns the constants of the certificate."""
     c, test = read(HERE / f"{name}.json.gz"), Tests(name)
     eps = Fraction(c["u"], 4 * c["q"])
     words = site_words(c, 6, {EMPTY: 0})
     d, count = words.states, len(c["CL"])
-    require(4 < count <= 40, "words are longer than 47 bits")
+    require(4 < count <= max_levels, "wrong number of energy levels")
     e, cr, ch, d0 = (Fraction(c[key], UNIT) for key in ("E", "c", "c_hard", "d0"))
     d1 = [Fraction(x, UNIT) for x in c["d"]]
     s = [symmetric(a, UNIT) for a in c["S"]]
@@ -104,13 +104,13 @@ def energy(name):
     return test.number, {"eps": eps, "E": e, "d": d0, "w": w, "ch": ch}
 
 
-def noise(name):
+def noise(name, *, max_levels=39):
     """The cost of a localization. Returns the constants of the certificate."""
     c, test = read(HERE / f"{name}.json.gz"), Tests(name)
     eps = Fraction(c["u"], c["D"])
     words = site_words(c, 5, {EMPTY: 0, FILLED: 1})
     d, count = words.states, len(c["P"])
-    require(8 < count <= 39, "words are longer than 47 bits")
+    require(8 < count <= max_levels, "wrong number of noise levels")
     scale, nu, gain, c1, c2 = (Fraction(c[key], UNIT) for key in ("C", "nu", "dnu", "c1", "c2"))
     require(min(scale, nu, gain) > 0, "wrong sign")
     s, sl, sr, soft, soft_right = (symmetric(c[key], UNIT) for key in ("S", "SL", "SR", "La", "Lb"))

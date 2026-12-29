@@ -106,16 +106,31 @@ theorem cnt_flip {r : ℕ} (hr : r ≤ N) (i : Fin N) (x : Bits N) :
 theorem wsq_nonneg (r : ℕ) (v : Bits N → ℂ) :
     0 ≤ wsq (cnt r) v := Finset.sum_nonneg fun x _ => mul_nonneg (cnt_nonneg r x) (sq_nonneg _)
 
+/-- The only input about the cost of comparing the two run counts.
+`K` is the coefficient of the squared commutator bound per site. -/
+def RunTransfer (N : ℕ) [NeZero N] (α L : ℝ) (r : ℕ) (K : ℝ) : Prop :=
+  ∀ {v : Bits N → ℂ}, hamiltonian N α *ᵥ v = (L:ℂ) • v →
+    (∀ x, ¬ negative x → v x = 0) → ∀ {t : ℝ}, 0 < t →
+    sq (charge N α *ᵥ v) = 2*L*sq v ∧
+      wsq (cnt r) (charge N α *ᵥ v) ≤ 2*L*wsq (cnt r) v +
+        (t*(2*L*sq v) + K*N*sq v/t)/2
+
+theorem runTransfer {α L : ℝ} {r : ℕ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2))
+    (h2 : 2 < N) (hr : r ≤ N) (hL : 2*L ≤ 1) : RunTransfer N α L r (3*(r:ℝ)^2) := by
+  intro v hv hs t ht
+  rw [show 3*(r:ℝ)^2*N*sq v = 3*N*(r:ℝ)^2*sq v by ring]
+  exact transfer hα h2 (fun i x => cnt_flip hr i x) hv hs hL ht
+
 /-- **The two eigenvectors together.** -/
-theorem key {α L c C νq dν C₀ θ t G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
+theorem key_of_transfer {K α L c C νq dν C₀ θ t G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
     (hN₀ : N₀ ≤ N) (hα : α ∈ Set.Ioc (0:ℝ) (1/2))
     (ch : ChainLow (1/α-2) c) (no : NoiseLow (1/α-2) r N₀ C νq dν) (tw : TwoLow (1/α-2) r N₀ C₀ θ)
     {v : Bits N → ℂ} (hv : hamiltonian N α *ᵥ v = (L:ℂ) • v) (hs : ∀ x, ¬ negative x → v x = 0)
-    (hL : 2*L ≤ 1) (L0 : 0 ≤ L) (ht : 0 < t)
+    (tr : RunTransfer N α L r K) (L0 : 0 ≤ L) (ht : 0 < t)
     (hG : G ≤ c + ((r:ℝ)-1)*(1/α-2)^2 - dν) (hl : 2*L/α^2 ≤ G) :
     (G - 2*L/α^2) * ((θ*N - C₀*(2*L/α^2)) * (2*L*sq v)) ≤ (νq*N + C*(2*L/α^2)) * (2*(2*L*sq v))
-    + (G - 2*L/α^2) * ((t*(2*L*sq v) + 3*N*(r:ℝ)^2*sq v/t)/2) := by
-  obtain ⟨q1, q2⟩ := transfer hα h2 (fun i x => cnt_flip (by omega : r ≤ N) i x) hv hs hL ht
+    + (G - 2*L/α^2) * ((t*(2*L*sq v) + K*N*sq v/t)/2) := by
+  obtain ⟨q1, q2⟩ := tr hv hs ht
   set u := charge N α *ᵥ v with hu
   set w := (refl N).val *ᵥ u with hw
   have hw1 : hamiltonian N α *ᵥ w = (L:ℂ) • w := by
@@ -147,6 +162,19 @@ theorem key {α L c C νq dν C₀ θ t G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (
   have a3 := mul_le_mul_of_nonneg_left (e3.trans (add_le_add_right q2 _)) g0
   have a4 := mul_le_mul_of_nonneg_left a1 (by linarith : 0 ≤ 2*L)
   linarith
+
+/-- Comparison with the general single-flip estimate. -/
+theorem key {α L c C νq dν C₀ θ t G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
+    (hN₀ : N₀ ≤ N) (hα : α ∈ Set.Ioc (0:ℝ) (1/2))
+    (ch : ChainLow (1/α-2) c) (no : NoiseLow (1/α-2) r N₀ C νq dν) (tw : TwoLow (1/α-2) r N₀ C₀ θ)
+    {v : Bits N → ℂ} (hv : hamiltonian N α *ᵥ v = (L:ℂ) • v) (hs : ∀ x, ¬ negative x → v x = 0)
+    (hL : 2*L ≤ 1) (L0 : 0 ≤ L) (ht : 0 < t)
+    (hG : G ≤ c + ((r:ℝ)-1)*(1/α-2)^2 - dν) (hl : 2*L/α^2 ≤ G) :
+    (G - 2*L/α^2) * ((θ*N - C₀*(2*L/α^2)) * (2*L*sq v)) ≤ (νq*N + C*(2*L/α^2)) * (2*(2*L*sq v))
+    + (G - 2*L/α^2) * ((t*(2*L*sq v) + 3*N*(r:ℝ)^2*sq v/t)/2) := by
+  rw [show 3*N*(r:ℝ)^2*sq v = 3*(r:ℝ)^2*N*sq v by ring]
+  exact key_of_transfer hr hN h2 hN₀ hα ch no tw hv hs (runTransfer hα h2 (by omega) hL)
+    L0 ht hG hl
 
 /-- An eigenvector of one sector. -/
 theorem to_sector (hN : 2 < N) {α L : ℝ} (ev : Module.End.HasEigenvalue (spinSum N α).toLin' (L:ℂ))
@@ -183,25 +211,25 @@ theorem to_sector (hN : 2 < N) {α L : ℝ} (ev : Module.End.HasEigenvalue (spin
     · rw [Pi.sub_apply, Par_row, (parity_or x).resolve_right hx]; simp
 
 /-- **What every positive eigenvalue satisfies**, `G - λ` against the density of the runs. -/
-theorem window {α L c C νq dν C₀ θ G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
+theorem window_of_transfer {K α L c C νq dν C₀ θ G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
     (hN₀ : N₀ ≤ N) (hα : α ∈ Set.Ioc (0:ℝ) (1/2))
     (ch : ChainLow (1/α-2) c) (no : NoiseLow (1/α-2) r N₀ C νq dν) (tw : TwoLow (1/α-2) r N₀ C₀ θ)
     (hG : G ≤ c + ((r:ℝ)-1)*(1/α-2)^2 - dν)
-    (ev : Module.End.HasEigenvalue (spinSum N α).toLin' (L:ℂ)) (L0 : 0 < L) (hL : 2*L ≤ 1)
+    (ev : Module.End.HasEigenvalue (spinSum N α).toLin' (L:ℂ)) (L0 : 0 < L) (hK : 0 < K) (tr : RunTransfer N α L r K)
     (hl : 2*L/α^2 ≤ G) :
-    (G - 2*L/α^2) * (θ - C₀*(2*L/α^2)/N - r*√(3/(2*L*N))) ≤ 2*(νq + C*(2*L/α^2)/N) := by
+    (G - 2*L/α^2) * (θ - C₀*(2*L/α^2)/N - √(K/(2*L*N))) ≤ 2*(νq + C*(2*L/α^2)/N) := by
   obtain ⟨v, v0, hv, hs⟩ := to_sector h2 ev
   have N0 : (0:ℝ) < N := by exact_mod_cast NeZero.pos N
   have r1 : (0:ℝ) < r := by exact_mod_cast hr
   have S0 : 0 < sq v := pos_sum v0
-  set ρ := r*√(3/(2*L*N)) with hρ
+  set ρ := √(K/(2*L*N)) with hρ
   have ρ0 : 0 < ρ := by positivity
-  have ρ2 : ρ^2 = 3*r^2/(2*L*N) := by
-    rw [hρ, mul_pow, Real.sq_sqrt (by positivity)]; ring
-  have k := key hr hN h2 hN₀ hα ch no tw hv hs hL L0.le (mul_pos N0 ρ0) hG hl
-  have e : 3*N*(r:ℝ)^2*sq v/(N*ρ) = N*ρ*(2*L*sq v) := by
+  have ρ2 : ρ^2 = K/(2*L*N) := by
+    rw [hρ, Real.sq_sqrt (by positivity)]
+  have k := key_of_transfer hr hN h2 hN₀ hα ch no tw hv hs tr L0.le (mul_pos N0 ρ0) hG hl
+  have e : K*N*sq v/(N*ρ) = N*ρ*(2*L*sq v) := by
     rw [div_eq_iff (by positivity)]
-    have : 2*L*N*ρ^2 = 3*r^2 := by rw [ρ2]; field_simp
+    have : 2*L*N*ρ^2 = K := by rw [ρ2]; field_simp
     linear_combination (-(N:ℝ)*sq v) * this
   rw [e] at k
   have s0 : 0 < N*(2*L*sq v) := by positivity
@@ -210,6 +238,22 @@ theorem window {α L c C νq dν C₀ θ G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) 
         - (G - 2*L/α^2) * ((N*ρ*(2*L*sq v) + N*ρ*(2*L*sq v))/2) := by field_simp; ring
     _ ≤ _ := sub_le_iff_le_add.2 k
     _ = _ := by field_simp
+
+/-- The original window from the general transfer bound. -/
+theorem window {α L c C νq dν C₀ θ G : ℝ} {r N₀ : ℕ} (hr : 1 ≤ r) (hN : r+2 ≤ N) (h2 : 2 < N)
+    (hN₀ : N₀ ≤ N) (hα : α ∈ Set.Ioc (0:ℝ) (1/2))
+    (ch : ChainLow (1/α-2) c) (no : NoiseLow (1/α-2) r N₀ C νq dν) (tw : TwoLow (1/α-2) r N₀ C₀ θ)
+    (hG : G ≤ c + ((r:ℝ)-1)*(1/α-2)^2 - dν)
+    (ev : Module.End.HasEigenvalue (spinSum N α).toLin' (L:ℂ)) (L0 : 0 < L) (hL : 2*L ≤ 1)
+    (hl : 2*L/α^2 ≤ G) :
+    (G - 2*L/α^2) * (θ - C₀*(2*L/α^2)/N - r*√(3/(2*L*N))) ≤ 2*(νq + C*(2*L/α^2)/N) := by
+  have h : (0:ℝ) < r := by exact_mod_cast hr
+  have e : (r:ℝ)*√(3/(2*L*N)) = √(3*(r:ℝ)^2/(2*L*N)) := by
+    rw [mul_comm (3:ℝ) ((r:ℝ)^2), mul_div_assoc, Real.sqrt_mul (sq_nonneg _),
+      Real.sqrt_sq h.le]
+  rw [e]
+  exact window_of_transfer hr hN h2 hN₀ hα ch no tw hG ev L0 (by positivity)
+    (runTransfer hα h2 (by omega) hL) hl
 
 /-- **A gap from a window without eigenvalues** at every coupling between `a₀` and `1/2`. -/
 theorem gap_of_window {a₀ κ c : ℝ} (hN : 512 < N) (ha₀ : 0 < a₀) (ha : a₀ ≤ 1/2) (hκ : 0 ≤ κ)

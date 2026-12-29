@@ -1,0 +1,86 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Lift.Finite138.at138 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.at138 :
+  Theory.KitaevCut.Count.Lift.Estimate (69 / 500) (1734847358003 / 17592186044416) (1570388537 / 17592186044416)
+Checked Theory.KitaevCut.Count.Lift.Finite138.root with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.root {b : ℝ} {n k : ℕ} (lo : 6 ≤ k) (hi : k + 1 ≤ 1042) (hn : n ≤ k)
+  (small :
+    (↑k + 1) * ((b - 69 / 500) ^ 2 + 1570388537 / 17592186044416) <
+      1734847358003 / 17592186044416 + 7 * (1570388537 / 17592186044416)) :
+  b < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first1042 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first1042 {n : ℕ} (hn : n + 1 ≤ 1042) : 0.140444 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first1024 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first1024 {n : ℕ} (hn : n + 1 ≤ 1024) : 0.140765 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first1000 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first1000 {n : ℕ} (hn : n + 1 ≤ 1000) : 0.141158 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first960 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first960 {n : ℕ} (hn : n + 1 ≤ 960) : 0.141756 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first900 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first900 {n : ℕ} (hn : n + 1 ≤ 900) : 0.142582 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first879 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first879 {n : ℕ} (hn : n + 1 ≤ 879) : 1 / 7 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first800 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first800 {n : ℕ} (hn : n + 1 ≤ 800) : 0.143897 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first750 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first750 {n : ℕ} (hn : n + 1 ≤ 750) : 0.144561 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first700 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first700 {n : ℕ} (hn : n + 1 ≤ 700) : 0.145245 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first600 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first600 {n : ℕ} (hn : n + 1 ≤ 600) : 0.146725 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first512 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first512 {n : ℕ} (hn : n + 1 ≤ 512) : 0.1482255 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first505 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first505 {n : ℕ} (hn : n + 1 ≤ 505) : 0.148356 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first503 {n : ℕ} (hn : n + 1 ≤ 503) : 0.1483937 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first500 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first500 {n : ℕ} (hn : n + 1 ≤ 500) : 0.14845 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first425 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first425 {n : ℕ} (hn : n + 1 ≤ 425) : 0.15 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.first400 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.first400 {n : ℕ} (hn : n + 1 ≤ 400) : 14 / 93 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.Finite138.signs503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.signs503 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (hp : 0 < b) (hb : b ≤ 0.1483937) :
+  Theory.KitaevCut.NegativeAt b n ∧ (Theory.KitaevCut.D b n).det ≠ 0
+Checked Theory.KitaevCut.Count.Lift.Finite138.couplings503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.couplings503 {n : ℕ} {α : ℝ} (hn : n + 1 ≤ 503) (hl : 10000000 / 21483937 ≤ α)
+  (hu : α < 1 / 2) : Theory.KitaevCut.NegativeAt (1 / α - 2) n ∧ (Theory.KitaevCut.D (1 / α - 2) n).det ≠ 0
+Checked Theory.KitaevCut.Count.Lift.Finite138.scaled with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.scaled {b t c w : ℝ} {n N : ℕ} (hw : w ≤ 12e-3) (ht : 1 < t) (hc : c ≤ 8e-2)
+  (test :
+    t * (t - 1) * c + t * ↑N * w ^ 2 ≤
+      (t - 1) * (1734847358003 / 17592186044416 - 1570388537 / 17592186044416 * (↑N - 7)))
+  (hn : n + 1 ≤ N) (hl : 0.138 - w ≤ b) (hu : b ≤ 0.138 + w) (v : Theory.KitaevCut.Cube n → ℝ) :
+  c * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.wide503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.wide503 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (hl : 1276063 / 10000000 ≤ b)
+  (hu : b ≤ 1483937 / 10000000) (v : Theory.KitaevCut.Cube n → ℝ) :
+  19e-17 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.near503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.near503 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (hl : 12761 / 100000 ≤ b)
+  (hu : b ≤ 14839 / 100000) (v : Theory.KitaevCut.Cube n → ℝ) :
+  688e-11 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.inner503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.inner503 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (hl : 13007 / 100000 ≤ b)
+  (hu : b ≤ 14593 / 100000) (v : Theory.KitaevCut.Cube n → ℝ) :
+  305e-5 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.center503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.center503 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 503) (hl : 17 / 125 ≤ b) (hu : b ≤ 7 / 50)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 35438e-6 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.wide512 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.wide512 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 512) (hl : 6389 / 50000 ≤ b)
+  (hu : b ≤ 7411 / 50000) (v : Theory.KitaevCut.Cube n → ℝ) :
+  155e-10 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.inner750 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.inner750 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 750) (hl : 233 / 1750 ≤ b) (hu : b ≤ 1 / 7)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 2178e-6 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.inner879 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.inner879 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 879) (hl : 233 / 1750 ≤ b) (hu : b ≤ 1 / 7)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 167e-10 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.center1024 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.center1024 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 1024) (hl : 17 / 125 ≤ b)
+  (hu : b ≤ 7 / 50) (v : Theory.KitaevCut.Cube n → ℝ) : 599e-6 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.Finite138.center1042 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Finite138.center1042 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 1042) (hl : 17 / 125 ≤ b)
+  (hu : b ≤ 7 / 50) (v : Theory.KitaevCut.Cube n → ℝ) : 205e-6 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v

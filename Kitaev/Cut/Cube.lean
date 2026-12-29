@@ -50,8 +50,8 @@ theorem site (he : 0 < e) : ∀ n, Site e (D e n) (T n) (J n)
     · simp [T]
     · simp [T]
     · simp only [D, T, J, mul_one, one_mul]; module
-    · intro x y; simp only [T, one_apply]; split <;> norm_num
-    · intro x y; simp only [J, one_apply]; split <;> norm_num
+    · intro x y; simp only [T, Matrix.one_apply]; split <;> norm_num
+    · intro x y; simp only [J, Matrix.one_apply]; split <;> norm_num
     · intro v; simp [J]
     · intro x y hxy; exact absurd (sub x y) hxy
     · rintro S ⟨x, hx⟩ -
@@ -78,7 +78,7 @@ theorem vac_row (he : 0 < e) : ∀ n, D e n (vac n) (vac n) = e-1 ∧ ∀ y, y �
     rintro (y | y) hy
     · exact h2 y fun c => hy (by rw [c]; rfl)
     · show 0 ≤ ((1*e) • (1 : Matrix (Cube n) (Cube n) ℝ)) (vac n) y
-      rw [Matrix.smul_apply, one_apply, smul_eq_mul, one_mul]
+      rw [Matrix.smul_apply, Matrix.one_apply, smul_eq_mul, one_mul]
       split <;> simp [he.le]
 
 theorem ground_ge (he : 0 < e) {n : ℕ} {u : Cube n → ℝ} {s : ℝ} (h : Good (D e n) u s) : e-1 ≤ s := by

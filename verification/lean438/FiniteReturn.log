@@ -1,0 +1,76 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.NegativeAt.finite_bound with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.NegativeAt.finite_bound {e : ℝ} {n : ℕ} (he : 0 < e) (hn : Theory.KitaevCut.NegativeAt e (n + 1)) :
+  (↑n + 2) * Theory.KitaevCut.bulk e < 2 * (1 / (2 + e)) ^ 2
+Checked Theory.KitaevCut.amplitude_compare with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.amplitude_compare {e z : ℝ} (he : 0 < e) (hz : 0 < z) :
+  |Theory.KitaevCut.amplitude e - Theory.KitaevCut.amplitude z| ≤ |e - z|
+Checked Theory.KitaevCut.amplitude_root with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.amplitude_root {e : ℝ} {n : ℕ} (he : 0 < e) (hr : (Theory.KitaevCut.D e (n + 1)).det = 0) :
+  √(↑n + 2) * Theory.KitaevCut.amplitude e ≤ √3
+Checked Theory.KitaevCut.roots_of_peak with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.roots_of_peak {e : ℝ} {n : ℕ} {d : ℝ} (he : 0 < e) (hd : e ≤ d) (hz : Theory.KitaevCut.bulk d = 0)
+  (h : 2 ≤ √(↑n + 2) * Theory.KitaevCut.amplitude e) :
+  ∃ a b c,
+    0 < a ∧
+      a < e ∧
+        e < b ∧
+          b < d ∧
+            d < c ∧
+              (Theory.KitaevCut.D a (n + 1)).det = 0 ∧
+                (Theory.KitaevCut.D b (n + 1)).det = 0 ∧
+                  (Theory.KitaevCut.D c (n + 1)).det = 0 ∧
+                    2 * (√(↑n + 2) * Theory.KitaevCut.amplitude e - √3) ≤ √(↑n + 2) * (b - a)
+Checked Theory.KitaevCut.finite_return with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.finite_return {α : ℝ} {n : ℕ} {p C : ℝ} (hp : 0 < p) (hz : Theory.KitaevLimit.densityE p = 0)
+  (hx : α ∈ Set.Icc p (1 / 2)) (hc : 2 ≤ C)
+  (close :
+    ∀ (a b c : ℝ),
+      0 < a →
+        a < b →
+          b < (1 - 2 * p) / p →
+            (1 - 2 * p) / p < c →
+              (Theory.KitaevCut.D a (n + 1)).det = 0 →
+                (Theory.KitaevCut.D b (n + 1)).det = 0 →
+                  (Theory.KitaevCut.D c (n + 1)).det = 0 → √(↑n + 2) * (b - a) < 2 * (C - √3)) :
+  2 * (↑n + 2) * Theory.KitaevLimit.densityE α < C ^ 2 * α ^ 2
+Checked Theory.KitaevCut.finite_return_of_two with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.finite_return_of_two {α : ℝ} {n : ℕ} {p : ℝ} (hp : 0 < p) (hz : Theory.KitaevLimit.densityE p = 0)
+  (hx : α ∈ Set.Icc p (1 / 2))
+  (few :
+    ∀ (a b c : ℝ),
+      0 < a →
+        a < b →
+          b < c →
+            (Theory.KitaevCut.D a (n + 1)).det = 0 →
+              (Theory.KitaevCut.D b (n + 1)).det = 0 → (Theory.KitaevCut.D c (n + 1)).det ≠ 0) :
+  (↑n + 2) * Theory.KitaevLimit.densityE α < 2 * α ^ 2
+Checked Theory.KitaevCut.finite_return_in_window with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.finite_return_in_window {α : ℝ} {n : ℕ} {p C : ℝ} (hp : 0.4601 < p)
+  (hz : Theory.KitaevLimit.densityE p = 0) (hx : α ∈ Set.Icc p (1 / 2)) (hc : 2 ≤ C)
+  (close :
+    ∀ (a b : ℝ),
+      31 / 500 < a →
+        a < b →
+          b < 798 / 4601 →
+            (Theory.KitaevCut.D a (n + 1)).det = 0 →
+              (Theory.KitaevCut.D b (n + 1)).det = 0 → √(↑n + 2) * (b - a) < 2 * (C - √3)) :
+  2 * (↑n + 2) * Theory.KitaevLimit.densityE α < C ^ 2 * α ^ 2
+Checked Theory.KitaevCut.single_iff_cluster with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.single_iff_cluster {p : ℝ}
+  (hp : IsLeast {a | a ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE a = 0} p) :
+  (∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α = 0) ↔
+    ∀ (δ : ℝ),
+      0 < δ →
+        ∀ (N : ℕ),
+          ∃ m ≥ N,
+            ∀ (a b c : ℝ),
+              0 < a →
+                a < b →
+                  b < c →
+                    (Theory.KitaevCut.D a m).det = 0 →
+                      (Theory.KitaevCut.D b m).det = 0 → (Theory.KitaevCut.D c m).det = 0 → b - a < δ
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of FiniteReturn complete.

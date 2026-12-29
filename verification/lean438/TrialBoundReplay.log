@@ -1,0 +1,35 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of TrialLine complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TrialTransfer complete.
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Trial.E.act._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Trial.E.cost._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Trial.E.ctorIdx._impl
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Trial.E.real._unsafe_rec
+Read 143 declarations from 1 project modules.
+Distinct constants 143. Unsafe or partial entries 4.
+Verified 139 declaration types in the replayed kernel environment.
+Kernel replay of TrialPacked complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of TrialInk complete.
+Read 60 declarations from 1 project modules.
+Distinct constants 60. Unsafe or partial entries 0.
+Verified 60 declaration types in the replayed kernel environment.
+Kernel replay of TrialSound complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TrialWitness complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of TrialBound complete.
+Kernel replay passed for 7 modules and 279 declarations.

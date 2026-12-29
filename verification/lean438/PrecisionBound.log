@@ -1,0 +1,19 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Trial.E.fast_eq with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.E.fast_eq (e : Theory.KitaevCut.Trial.E) (n : ℕ) :
+  Theory.KitaevCut.Trial.E.fast n e = Theory.KitaevCut.Trial.E.act n e
+Checked Theory.KitaevCut.Trial.E.piece with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.E.piece (w n k l r : ℕ) (e : Theory.KitaevCut.Trial.E) (hw : 0 < w)
+  (hb : ↑k + Theory.KitaevCut.Trial.E.cost n e 1 < 2 ^ (w - 1))
+  (ho : Theory.KitaevCut.Trial.E.test w n k l r e = true) : Theory.KitaevCut.Trial.E.RangeBound n k l r e
+Checked Theory.KitaevCut.Trial.E.positive_sliced with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.E.positive_sliced {n k : ℕ} {e : Theory.KitaevCut.Trial.E}
+  (h : Theory.KitaevCut.Trial.E.RangeBound n k 0 n (Theory.KitaevCut.Trial.E.shifted n k e)) (x : Fin n → ℝ) :
+  0 ≤ x ⬝ᵥ Matrix.mulVec (Theory.KitaevCut.Trial.E.real n e) x
+Checked Theory.KitaevCut.Trial.Ink.sliced with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Ink.sliced (p q : Theory.KitaevCut.Trial.Ink) (n : ℕ) {kg kr : ℕ} {a b z : ℤ} (hb : 0 < ↑b)
+  (gg : Theory.KitaevCut.Trial.E.RangeBound n kg 0 n (Theory.KitaevCut.Trial.E.shifted n kg p.gram))
+  (rr : Theory.KitaevCut.Trial.E.RangeBound n kr 0 n (Theory.KitaevCut.Trial.E.shifted n kr (p.residual q a b z))) :
+  p.Checked q n a b z
+Checked Theory.KitaevCut.Trial.precise with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.precise : Theory.KitaevLimit.densityE (50000 / 106383) < 195 / 10 ^ 24

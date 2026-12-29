@@ -7,6 +7,8 @@ energy density on [500/1031, 1/2] and uses those in checks/cut. The gap part pro
 one energy gap for all rings on the same interval and uses those in checks/gap. This
 script writes the Lean files of all parts into .lake/theorem1 and compiles them,
 several at a time. Theorem1.lean joins the results and rejects any additional axiom.
+SharpGap.lean checks the improved gap bounds. RootLimit.lean checks the new bracket.
+Return.lean and FiniteReturn.lean bound the density after a zero.
 
 Run it with `lake env` after `lake build`.
 """
@@ -257,6 +259,8 @@ def upper(build):
         build.module(name)
     build.copy(CUT / "lean" / "RejectCut.lean")
     build.copy(CUT / "lean" / "Zero.lean", again=True)
+    build.copy(HERE / "Return.lean", again=True)
+    build.copy(HERE / "FiniteReturn.lean", again=True)
 
 
 def gap(build):
@@ -274,7 +278,7 @@ def gap(build):
     for name in writer.names:
         build.module(name)
     build.copy(GAP / "lean" / "RejectGap.lean")
-    for name in ("ChainRange", "RingRange", "UniformGap"):
+    for name in ("ChainRange", "RingRange", "UniformGap", "SharpGap"):
         build.copy(GAP / "lean" / f"{name}.lean", again=True)
 
 
@@ -309,6 +313,7 @@ def main():
         PARTS[name](build, *((args.through, args.pure) if name == "lower" else ()))
     if not args.only:
         build.copy(HERE / "Theorem1.lean", again=True)
+        build.copy(HERE / "RootLimit.lean", again=True)
     build.run()
 
 

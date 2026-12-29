@@ -1,0 +1,22 @@
+$ python3 -B extensions/nine/verify.py
+H092Tri passed 291 matrix tests.
+H104Tri passed 307 matrix tests.
+H112Tri passed 307 matrix tests.
+H118Tri passed 347 matrix tests.
+H122Tri passed 451 matrix tests.
+H126Wide passed 771 matrix tests.
+H126Tri passed 451 matrix tests.
+At 2662 sites the estimate at 39/500 covers [39/500, 17/200].
+At 2662 sites the estimate at 23/250 covers [17/200, 1/10].
+At 2662 sites the estimate at 13/125 covers [1/10, 109/1000].
+At 2662 sites the estimate at 14/125 covers [109/1000, 23/200].
+At 2662 sites the estimate at 59/500 covers [23/200, 241/2000].
+At 2662 sites the estimate at 61/500 covers [241/2000, 12437/100000].
+First root above 255321/2000000 through 2662 sites. Scalar slack 12498584191424621/2147483648000000000000.
+First root above 63833/500000 through 2661 sites. Scalar slack 7660996220164533/536870912000000000000.
+First root above 12767/100000 through 2660 sites. Scalar slack 617231031579159/17179869184000000000.
+First root above 16/125 through 2605 sites. Scalar slack 172866162963/6871947673600000.
+First root above 602/4699 through 2584 sites. Scalar slack 173152361644004604927/3034734693472796672000000.
+First root above 13/100 through 2161 sites. Scalar slack 851933961/67108864000000.
+First root above 62/469 through 1639 sites. Scalar slack 732861408548371731/15115604822327296000000.
+First root above 1/7 through 449 sites. Scalar slack 39311314408533/420906795008000000.

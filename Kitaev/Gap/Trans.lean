@@ -64,6 +64,42 @@ theorem dd_row {n : Bits N → ℝ} {M : Register N} {κ : Type} [Fintype κ] {x
     exact Finset.sum_congr rfl fun k _ => by push_cast; ring
   rw [this]; ring
 
+/-- Bound the coefficient and squared change together. The weight `a`
+can be chosen to match the relative sizes of `w` and `u`. -/
+theorem dd_weighted {n : Bits N → ℝ} {M : Register N} {κ : Type} [Fintype κ] {d : Bits N → ℂ}
+    {m : Bits N → κ → ℂ} {p : κ → Bits N → Bits N}
+    {w u : Bits N → ℂ} {B a : ℝ} (ha : 0 < a) (hB : 0 ≤ B)
+    (h : ∀ x, w x ≠ 0 → ∀ u : Bits N → ℂ, (M *ᵥ u) x = d x * u x + ∑ k, m x k * u (p k x))
+    (pp : ∀ k, Function.Involutive (p k))
+    (hm : ∀ x k, ‖m x k‖ * (n (p k x) - n x)^2 ≤ B) :
+    |(star w ⬝ᵥ (dd n M *ᵥ u)).re| ≤ Fintype.card κ * (B*((a*sq w + sq u/a)/2)) := by
+  refine (Complex.abs_re_le_norm _).trans ((norm_sum_le _ _).trans ?_)
+  have t : ∀ x, ‖star w x * (dd n M *ᵥ u) x‖ ≤ ∑ k, B*((a*‖w x‖^2 + ‖u (p k x)‖^2/a)/2) :=
+    fun x => by
+    by_cases hx : w x = 0
+    · rw [Pi.star_apply, hx, star_zero, zero_mul, norm_zero]
+      refine Finset.sum_nonneg fun k _ => ?_
+      positivity
+    rw [dd_row (h x hx), norm_mul, Pi.star_apply, norm_star]
+    refine (mul_le_mul_of_nonneg_left (norm_sum_le _ _) (norm_nonneg _)).trans ?_
+    rw [Finset.mul_sum]
+    refine Finset.sum_le_sum fun k _ => ?_
+    rw [norm_mul, norm_mul, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (sq_nonneg _)]
+    have c : ‖w x‖*‖u (p k x)‖ ≤ (a*‖w x‖^2 + ‖u (p k x)‖^2/a)/2 := by
+      field_simp
+      nlinarith [sq_nonneg (a*‖w x‖ - ‖u (p k x)‖)]
+    calc ‖w x‖*(‖m x k‖*(n (p k x) - n x)^2*‖u (p k x)‖)
+        = ‖m x k‖*(n (p k x) - n x)^2*(‖w x‖*‖u (p k x)‖) := by ring
+      _ ≤ _ := mul_le_mul (hm x k) c (by positivity) (by positivity)
+  refine (Finset.sum_le_sum fun x _ => t x).trans (le_of_eq ?_)
+  rw [Finset.sum_comm]
+  have e : ∀ k : κ, ∑ x, B*((a*‖w x‖^2 + ‖u (p k x)‖^2/a)/2) = B*((a*sq w + sq u/a)/2) :=
+    fun k => by
+    have e1 : ∑ x, ‖u (p k x)‖^2 = ∑ x, ‖u x‖^2 :=
+      Fintype.sum_bijective (p k) (pp k).bijective _ _ fun _ => rfl
+    rw [← Finset.mul_sum, ← Finset.sum_div, Finset.sum_add_distrib, ← Finset.mul_sum, ← Finset.sum_div, sq, sq, e1]
+  simp only [e, Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+
 /-- Size of a double commutator, given its rows where `w` lives. -/
 theorem dd_le {n : Bits N → ℝ} {M : Register N} {κ : Type} [Fintype κ] {d : Bits N → ℂ}
     {m : Bits N → κ → ℂ} {p : κ → Bits N → Bits N}
@@ -72,34 +108,16 @@ theorem dd_le {n : Bits N → ℝ} {M : Register N} {κ : Type} [Fintype κ] {d 
     (pp : ∀ k, Function.Involutive (p k))
     (hm : ∀ x k, ‖m x k‖ ≤ B) (hn : ∀ k x, |n (p k x) - n x| ≤ D) :
     |(star w ⬝ᵥ (dd n M *ᵥ u)).re| ≤ Fintype.card κ * (B*D^2*((sq w + sq u)/2)) := by
-  refine (Complex.abs_re_le_norm _).trans ((norm_sum_le _ _).trans ?_)
-  have t : ∀ x, ‖star w x * (dd n M *ᵥ u) x‖ ≤ ∑ k, B*D^2*((‖w x‖^2 + ‖u (p k x)‖^2)/2) :=
-    fun x => by
-    by_cases hx : w x = 0
-    · rw [Pi.star_apply, hx, star_zero, zero_mul, norm_zero]
-      refine Finset.sum_nonneg fun k _ => ?_
-      have := (norm_nonneg _).trans (hm x k); positivity
-    rw [dd_row (h x hx), norm_mul, Pi.star_apply, norm_star]
-    refine (mul_le_mul_of_nonneg_left (norm_sum_le _ _) (norm_nonneg _)).trans ?_
-    rw [Finset.mul_sum]
-    refine Finset.sum_le_sum fun k _ => ?_
-    have B0 := (norm_nonneg _).trans (hm x k)
-    rw [norm_mul, norm_mul, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (sq_nonneg _)]
-    have e : (n (p k x) - n x)^2 ≤ D^2 := sq_le_sq' (abs_le.1 (hn k x)).1 (abs_le.1 (hn k x)).2
-    have a := mul_le_mul (hm x k) e (sq_nonneg _) B0
-    have c : ‖w x‖*‖u (p k x)‖ ≤ (‖w x‖^2 + ‖u (p k x)‖^2)/2 := by
-      nlinarith [sq_nonneg (‖w x‖ - ‖u (p k x)‖)]
-    calc ‖w x‖*(‖m x k‖*(n (p k x) - n x)^2*‖u (p k x)‖)
-        = ‖m x k‖*(n (p k x) - n x)^2*(‖w x‖*‖u (p k x)‖) := by ring
-      _ ≤ _ := mul_le_mul a c (by positivity) (by positivity)
-  refine (Finset.sum_le_sum fun x _ => t x).trans (le_of_eq ?_)
-  rw [Finset.sum_comm]
-  have e : ∀ k : κ, ∑ x, B*D^2*((‖w x‖^2 + ‖u (p k x)‖^2)/2) = B*D^2*((sq w + sq u)/2) :=
-    fun k => by
-    have e1 : ∑ x, ‖u (p k x)‖^2 = ∑ x, ‖u x‖^2 :=
-      Fintype.sum_bijective (p k) (pp k).bijective _ _ fun _ => rfl
-    rw [← Finset.mul_sum, ← Finset.sum_div, Finset.sum_add_distrib, sq, sq, e1]
-  simp only [e, Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+  have bound : ∀ x k, ‖m x k‖ * (n (p k x) - n x)^2 ≤ max (B*D^2) 0 := fun x k => by
+    have e := sq_le_sq' (abs_le.1 (hn k x)).1 (abs_le.1 (hn k x)).2
+    exact (mul_le_mul (hm x k) e (sq_nonneg _) ((norm_nonneg _).trans (hm x k))).trans
+      (le_max_left _ _)
+  have t := dd_weighted (a := 1) zero_lt_one (le_max_right _ _) h pp bound (u := u)
+  by_cases hc : Fintype.card κ = 0
+  · simpa [hc] using t
+  have B0 := (norm_nonneg _).trans (hm (fun _ => 0) (Fintype.card_pos_iff.mp
+    (Nat.pos_of_ne_zero hc)).some)
+  simpa [max_eq_left (mul_nonneg B0 (sq_nonneg D))] using t
 
 /-- The commutator of `Q` with a count, squared. -/
 theorem comm_sq (Q D : Register N) (h : Qᴴ = Q) (hD : Dᴴ = D) :
@@ -172,20 +190,20 @@ theorem ham_coef {α : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 < N) (x
   rw [abs_le]
   unfold z; split <;> constructor <;> nlinarith
 
-/-- **Transfer.** `n` changes by at most `r` under a flip, `v` is an eigenvector in the negative
-sector. -/
-theorem transfer {α L r t : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 < N) {n : Bits N → ℝ}
-    (hn : ∀ i x, |n (Ring.flip i x) - n x| ≤ r)
-    {v : Bits N → ℂ} (hv : hamiltonian N α *ᵥ v = (L:ℂ) • v) (hs : ∀ x, ¬ negative x → v x = 0)
-    (hL : 2*L ≤ 1) (ht : 0 < t) :
+/-- Use bounds on the two double commutators to compare weighted means
+in a state and its supercharge partner. -/
+theorem transfer_of_dd {α L K t : ℝ} (hN : 2 < N) {n : Bits N → ℝ}
+    {v : Bits N → ℂ} (hv : hamiltonian N α *ᵥ v = (L:ℂ) • v) (ht : 0 < t)
+    (bound : sq (charge N α *ᵥ v) = 2*L*sq v →
+      (star (charge N α *ᵥ v) ⬝ᵥ (dd n (charge N α) *ᵥ v)).re -
+      (star v ⬝ᵥ (dd n (hamiltonian N α) *ᵥ v)).re ≤ K*N*sq v) :
     sq (charge N α *ᵥ v) = 2*L*sq v ∧
-    wsq n (charge N α *ᵥ v) ≤ 2*L*wsq n v + (t*(2*L*sq v) + 3*N*r^2*sq v/t)/2 := by
-  have r0 : 0 ≤ r := (abs_nonneg _).trans (hn 0 fun _ => 0)
+    wsq n (charge N α *ᵥ v) ≤ 2*L*wsq n v + (t*(2*L*sq v) + K*N*sq v/t)/2 := by
   set Q := charge N α with hQ
   set D : Register N := diagonal fun x => (n x : ℂ) with hD
   have hq : Qᴴ = Q := charge_herm (by omega) α
   have hd : Dᴴ = D := by
-    rw [hD, diagonal_conjTranspose]; congr 1; funext x; exact Complex.conj_ofReal _
+    rw [hD, diagonal_conjTranspose]; congr 1
   have qq : Q*Q = (2:ℂ) • hamiltonian N α := by rw [hamiltonian, smul_smul, pow_two, ← hQ]; norm_num
   have qv : Q *ᵥ (Q *ᵥ v) = ((2*L:ℝ):ℂ) • v := by
     rw [mulVec_mulVec, qq, smul_mulVec, hv, smul_smul]; push_cast; rfl
@@ -198,7 +216,7 @@ theorem transfer {α L r t : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 <
   refine ⟨s1, ?_⟩
   set o := (Q*D - D*Q) *ᵥ v with ho
   -- the commutator is small
-  have so : sq o ≤ 3*N*r^2*sq v := by
+  have so : sq o ≤ K*N*sq v := by
     have a1 : ((star o ⬝ᵥ o).re : ℝ) = sq o := by rw [dot_self, Complex.ofReal_re]
     have a2 : star o ⬝ᵥ o = star v ⬝ᵥ (((Q*D - D*Q)ᴴ * (Q*D - D*Q)) *ᵥ v) := by
       rw [ho, star_mulVec, ← dotProduct_mulVec, mulVec_mulVec]
@@ -219,43 +237,15 @@ theorem transfer {α L r t : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 <
       rw [this]; exact Complex.conj_re _
     have b2 : star v ⬝ᵥ ((Q * dd n Q) *ᵥ v) = star (Q *ᵥ v) ⬝ᵥ (dd n Q *ᵥ v) := by
       rw [ad, mulVec_mulVec]
-    have c1 := dd_le (n := n) (M := Q) (w := Q *ᵥ v) (u := v) (B := 1) r0
-        (fun x _ u => charge_row α x u) (fun k => flip_invol (k+1))
-      (fun x k => charge_coef hα x k) (fun k x => hn (k+1) x)
-    have two : ∀ (k : Fin N) (x : Bits N), |n (pairFlip k x) - n x| ≤ 2*r := fun k x => by
-      have h1 := hn (k+1) (Ring.flip k x)
-      have h2 := hn k x
-      rw [pairFlip]
-      calc _ ≤ |n (Ring.flip (k+1) (Ring.flip k x)) - n (Ring.flip k x)| + |n (Ring.flip k x)
-          - n x| := by
-            have := abs_add_le (n (Ring.flip (k+1) (Ring.flip k x)) - n (Ring.flip k x))
-                (n (Ring.flip k x) - n x)
-            rwa [sub_add_sub_cancel] at this
-        _ ≤ _ := by linarith
-    have c2 := dd_le (n := n) (M := hamiltonian N α) (w := v) (u := v) (B := 1/2) (D := 2*r)
-        (by linarith)
-      (fun x hx u => ham_row hα hN (by by_contra c; exact hx (hs x c)) u)
-          (fun k => pair_invol (k+1))
-      (fun x k => ham_coef hα hN x k) (fun k x => two (k+1) x)
     have b3 : (star v ⬝ᵥ (dd n (Q*Q) *ᵥ v)).re = 2*(star v ⬝ᵥ (dd n (hamiltonian N α) *ᵥ v)).re :=
       by
       have : dd n (Q*Q) = (2:ℂ) • dd n (hamiltonian N α) := by
         rw [qq, pd, pd]; simp only [smul_mul_assoc, mul_smul_comm, smul_sub, smul_add]
       rw [this, smul_mulVec, dotProduct_smul, smul_eq_mul, Complex.mul_re]; simp
     rw [b1, b2, b3] at a3
-    rw [Fintype.card_fin] at c1 c2
-    rw [s1] at c1
-    have S0 := sq_nonneg' v
-    have d1 := (abs_le.1 c1).2
-    have d2 := (abs_le.1 c2).1
-    have N0 : (0:ℝ) ≤ N := Nat.cast_nonneg _
-    have e1 : (N:ℝ)*(1*r^2*((2*L*sq v + sq v)/2)) ≤ N*(r^2*sq v) := by
-      refine mul_le_mul_of_nonneg_left ?_ N0
-      have : (2*L*sq v + sq v)/2 ≤ sq v := by nlinarith
-      nlinarith [mul_le_mul_of_nonneg_left this (sq_nonneg r)]
-    have e2 : (N:ℝ)*(1/2*(2*r)^2*((sq v + sq v)/2)) = 2*(N*(r^2*sq v)) := by ring
-    rw [e2] at d2
-    nlinarith
+    have b := bound s1
+    change (star (Q *ᵥ v) ⬝ᵥ (dd n Q *ᵥ v)).re - _ ≤ _ at b
+    linarith only [b, a3]
   -- the two means
   have m : star (Q *ᵥ v) ⬝ᵥ (D *ᵥ (Q *ᵥ v)) = ((2*L*wsq n v : ℝ):ℂ) - star (Q *ᵥ v) ⬝ᵥ o := by
     have e : D *ᵥ (Q *ᵥ v) = Q *ᵥ (D *ᵥ v) - o := by
@@ -269,8 +259,51 @@ theorem transfer {α L r t : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 <
   rw [Complex.sub_re, Complex.ofReal_re, Complex.ofReal_re] at m
   have q := (abs_le.1 (dot_le ht (Q *ᵥ v) o)).1
   rw [s1] at q
-  have : sq o/t ≤ 3*N*r^2*sq v/t := div_le_div_of_nonneg_right so ht.le
+  have : sq o/t ≤ K*N*sq v/t := div_le_div_of_nonneg_right so ht.le
   linarith
+
+/-- **Transfer.** `n` changes by at most `r` under a flip, `v` is an eigenvector in the negative
+sector. -/
+theorem transfer {α L r t : ℝ} (hα : α ∈ Set.Ioc (0:ℝ) (1/2)) (hN : 2 < N) {n : Bits N → ℝ}
+    (hn : ∀ i x, |n (Ring.flip i x) - n x| ≤ r)
+    {v : Bits N → ℂ} (hv : hamiltonian N α *ᵥ v = (L:ℂ) • v) (hs : ∀ x, ¬ negative x → v x = 0)
+    (hL : 2*L ≤ 1) (ht : 0 < t) :
+    sq (charge N α *ᵥ v) = 2*L*sq v ∧
+    wsq n (charge N α *ᵥ v) ≤ 2*L*wsq n v + (t*(2*L*sq v) + 3*N*r^2*sq v/t)/2 := by
+  have r0 : 0 ≤ r := (abs_nonneg _).trans (hn 0 fun _ => 0)
+  rw [show 3*N*r^2*sq v = (3*r^2)*N*sq v by ring]
+  refine transfer_of_dd hN hv ht fun s1 => ?_
+  have c1 := dd_le (n := n) (M := charge N α) (w := charge N α *ᵥ v) (u := v) (B := 1) r0
+      (fun x _ u => charge_row α x u) (fun k => flip_invol (k+1))
+    (fun x k => charge_coef hα x k) (fun k x => hn (k+1) x)
+  have two : ∀ (k : Fin N) (x : Bits N), |n (pairFlip k x) - n x| ≤ 2*r := fun k x => by
+    have h1 := hn (k+1) (Ring.flip k x)
+    have h2 := hn k x
+    rw [pairFlip]
+    calc _ ≤ |n (Ring.flip (k+1) (Ring.flip k x)) - n (Ring.flip k x)| + |n (Ring.flip k x)
+        - n x| := by
+          have := abs_add_le (n (Ring.flip (k+1) (Ring.flip k x)) - n (Ring.flip k x))
+              (n (Ring.flip k x) - n x)
+          rwa [sub_add_sub_cancel] at this
+      _ ≤ _ := by linarith
+  have c2 := dd_le (n := n) (M := hamiltonian N α) (w := v) (u := v) (B := 1/2) (D := 2*r)
+      (by linarith)
+    (fun x hx u => ham_row hα hN (by by_contra c; exact hx (hs x c)) u)
+        (fun k => pair_invol (k+1))
+    (fun x k => ham_coef hα hN x k) (fun k x => two (k+1) x)
+  rw [Fintype.card_fin] at c1 c2
+  rw [s1] at c1
+  have S0 := sq_nonneg' v
+  have d1 := (abs_le.1 c1).2
+  have d2 := (abs_le.1 c2).1
+  have N0 : (0:ℝ) ≤ N := Nat.cast_nonneg _
+  have e1 : (N:ℝ)*(1*r^2*((2*L*sq v + sq v)/2)) ≤ N*(r^2*sq v) := by
+    refine mul_le_mul_of_nonneg_left ?_ N0
+    have : (2*L*sq v + sq v)/2 ≤ sq v := by nlinarith
+    nlinarith [mul_le_mul_of_nonneg_left this (sq_nonneg r)]
+  have e2 : (N:ℝ)*(1/2*(2*r)^2*((sq v + sq v)/2)) = 2*(N*(r^2*sq v)) := by ring
+  rw [e2] at d2
+  linarith only [d1, d2, e1]
 
 end
 end Theory.KitaevGap.Ring

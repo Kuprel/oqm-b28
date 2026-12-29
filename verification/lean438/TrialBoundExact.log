@@ -1,0 +1,7 @@
+$ python3 -B extensions/trial/verify.py
+Checking both parity sectors of a 256-dimensional trial.
+  even Gram passed all 16,384 entries. Largest deviation / allowance = 0.0047052.
+  even residual passed all 16,384 entries. Largest deviation / allowance = 3.3111e-08.
+  odd Gram passed all 16,384 entries. Largest deviation / allowance = 0.0038448.
+  odd residual passed all 16,384 entries. Largest deviation / allowance = 2.7056e-08.
+At α = 50000/106383, density ≤ 814160257340691728515625/3586609063174853437110889919741234774016 < 227/10^18.

@@ -288,6 +288,7 @@ theorem KE_two (l : ℕ) (M : Mat) : KE (l+3) (lfts 2 (bl l M)) := fun x _ y _ n
       show 2+(l+1) = l+3 by ring] at this
   · rfl
 
+set_option maxRecDepth 4096 in
 /-- **The noise certificate of the odd chain.** -/
 noncomputable def Good.cert (G : r.Good) :
     NoiseCert 4 r.K 9 13 2 r.ε 24 (r.νq/2^44) (r.dν/2^44) (r.c0/2^44) (r.c1/2^44) (r.c2/2^44) := by

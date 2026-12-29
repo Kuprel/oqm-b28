@@ -1,0 +1,28 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevLimit.density_sqrt_compare with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_sqrt_compare {α β : ℝ} (ha : α ∈ Set.Icc 0 (1 / 2)) (hb : β ∈ Set.Icc 0 (1 / 2)) :
+  |β * √(2 * Theory.KitaevLimit.densityE α) - α * √(2 * Theory.KitaevLimit.densityE β)| ≤ |β - α|
+Checked Theory.KitaevLimit.density_reciprocal with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_reciprocal {α β : ℝ} (ha : α ∈ Set.Ioc 0 (1 / 2)) (hb : β ∈ Set.Ioc 0 (1 / 2)) :
+  |√(2 * Theory.KitaevLimit.densityE α) / α - √(2 * Theory.KitaevLimit.densityE β) / β| ≤ |1 / α - 1 / β|
+Checked Theory.KitaevLimit.density_at_zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_at_zero {α β : ℝ} (ha : α ∈ Set.Icc 0 (1 / 2)) (hb : β ∈ Set.Icc 0 (1 / 2))
+  (hz : Theory.KitaevLimit.densityE β = 0) : 2 * β ^ 2 * Theory.KitaevLimit.densityE α ≤ (β - α) ^ 2
+Checked Theory.KitaevLimit.density_upper with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_upper {α : ℝ} (ha : α ∈ Set.Icc 0 (1 / 2)) :
+  Theory.KitaevLimit.densityE α ≤ (1 - 2 * α) ^ 2 / 2
+Checked Theory.KitaevLimit.density_between_zeros with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_between_zeros {α a b : ℝ} (ha : 0 ≤ a) (hb : b ≤ 1 / 2) (hx : α ∈ Set.Icc a b)
+  (za : Theory.KitaevLimit.densityE a = 0) (zb : Theory.KitaevLimit.densityE b = 0) :
+  (a + b) * √(2 * Theory.KitaevLimit.densityE α) ≤ b - a
+Checked Theory.KitaevLimit.density_sum_between_zeros with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_sum_between_zeros (z x : ℕ → ℝ) (n : ℕ) (h : Monotone z) (lo : 0 ≤ z 0) (hi : z n ≤ 1 / 2)
+  (hz : ∀ i ≤ n, Theory.KitaevLimit.densityE (z i) = 0) (hx : ∀ i < n, x i ∈ Set.Icc (z i) (z (i + 1))) :
+  2 * z 0 * ∑ i ∈ Finset.range n, √(2 * Theory.KitaevLimit.densityE (x i)) ≤ z n - z 0
+Checked Theory.KitaevLimit.density_return with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.density_return {α p : ℝ} (hp : 0.4601 < p) (zp : Theory.KitaevLimit.densityE p = 0)
+  (zu : Theory.KitaevLimit.densityE (500 / 1031) = 0) (hx : α ∈ Set.Icc p (500 / 1031)) :
+  Theory.KitaevLimit.densityE α < 346147e-9
+Checked Theory.KitaevLimit.zero_margin with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevLimit.zero_margin {β : ℝ} (h : 1 / 10 ^ 55 < Theory.KitaevLimit.densityE 0.4601)
+  (hb : β ∈ Set.Icc 0.4601 (1 / 2)) (hz : Theory.KitaevLimit.densityE β = 0) : 0.4601 + 2 / 10 ^ 28 < β

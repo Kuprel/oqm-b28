@@ -1,0 +1,5 @@
+$ python3 -B extensions/step/verify.py
+H126Tri passed 451 matrix tests.
+At 2,242 sites the scalar inequality has slack 34664911830126503/2645699854336000000000.
+Squared charge at least 1/33000 for 1 through 2242 sites on [6217/50000, 6383/50000].
+Fourth-order threshold passed at 6383/50000.

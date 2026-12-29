@@ -1,0 +1,21 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Lift.scale126 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.scale126 :
+  Theory.KitaevCut.Count.Lift.Estimate (63 / 500) (2711113152660 / 17592186044416) (1157242711 / 17592186044416)
+Checked Theory.KitaevCut.Count.Lift.Estimate.radius with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Estimate.radius {a b h d r m : ℝ} {n N : ℕ}
+  (est : Theory.KitaevCut.Count.Lift.Estimate a h d) (ha : 0 < a) (hd : 0 ≤ d) (hb : 0 < b) (high : b ≤ r)
+  (near : |a - b| ≤ m) (lo : 6 ≤ n) (hi : n + 1 ≤ N) (margin : r ^ 3 / 2 + 8 / 7 * ↑N * m ^ 2 ≤ h - d * (↑N - 7))
+  (v : Theory.KitaevCut.Cube n → ℝ) : b ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.square2227 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.square2227 {b : ℝ} {n : ℕ} (hl : 6217 / 50000 ≤ b) (hu : b ≤ 6383 / 50000)
+  (hn : n + 1 ≤ 2227) (v : Theory.KitaevCut.Cube n → ℝ) :
+  b ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.strict_of_scale_tail with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.strict_of_scale_tail
+  (tail :
+    ∀ (n : ℕ),
+      2228 ≤ n + 1 →
+        ∀ (v : Theory.KitaevCut.Cube n → ℝ),
+          (6383 / 50000) ^ 3 / 16 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (6383 / 50000) n) v) :
+  ∃ p, IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧ p ≤ 50000 / 106383 ∧ p < 47 / 100

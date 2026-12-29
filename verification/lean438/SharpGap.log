@@ -1,0 +1,14 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevGap.gap_bounds with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevGap.gap_bounds (N : ℕ) [NeZero N] (α : ℝ) (h : α ∈ Set.Icc (500 / 1031) (1 / 2)) :
+  (50000 ≤ N → Theory.KitaevPauli.Separated N α 37e-5) ∧
+    (100000 ≤ N → Theory.KitaevPauli.Separated N α 54e-5) ∧
+      (150000 ≤ N → Theory.KitaevPauli.Separated N α 6e-4) ∧
+        (300000 ≤ N → Theory.KitaevPauli.Separated N α 65e-5) ∧
+          (1000000 ≤ N → Theory.KitaevPauli.Separated N α 7e-4) ∧
+            (10000000 ≤ N → Theory.KitaevPauli.Separated N α 74e-5) ∧
+              (10 ^ 8 ≤ N → Theory.KitaevPauli.Separated N α 75e-5) ∧
+                (10 ^ 9 ≤ N → Theory.KitaevPauli.Separated N α 754e-6)
+Checked Theory.KitaevGap.energy_sharp with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevGap.energy_sharp {α : ℝ} (ha : α ∈ Set.Ico (500 / 1031) (1 / 2)) {N : ℕ} [NeZero N] (hN : 10 ^ 8 ≤ N)
+  {E : ℝ} (hE : Theory.KitaevPauli.sumGround N α E) : E ≤ 130 * ↑N ^ 2 * 2 ^ (-(↑((N - 3) / 2) / 9601))

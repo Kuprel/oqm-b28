@@ -1,0 +1,49 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Trial.of_ensembles with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.of_ensembles {e α : ℝ} (he : 0 < e) (ha : 0 < α) (hb : α < 1 / 2) (hr : 1 - α = α * (1 + e))
+  {c δ : ℝ}
+  (h :
+    ∀ (n : ℕ),
+      2 ≤ n → ∃ ι x v, ∑ i, v i ⬝ᵥ v i = 1 ∧ ∑ i, Theory.KitaevCut.q (Theory.KitaevCut.D e n) (v i) ≤ c + δ * ↑n) :
+  Theory.KitaevLimit.densityE α ≤ α ^ 2 / 2 * δ
+Checked Theory.KitaevCut.Trial.Trials.step with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Trials.step {ι : Type} [Fintype ι] [DecidableEq ι] {e c δ : ℝ} {n : ℕ}
+  {A B C X Y U V : Theory.KitaevCut.Trial.Sq ι} (h : Theory.KitaevCut.Trial.Trials e n X Y U c) (he : 0 < e)
+  (gram :
+    ∀ (x y : ι → ℝ),
+      Matrix.mulVec A x ⬝ᵥ Matrix.mulVec A y + Matrix.mulVec B x ⬝ᵥ Matrix.mulVec B y +
+          Matrix.mulVec C x ⬝ᵥ Matrix.mulVec C y =
+        x ⬝ᵥ y)
+  (neg : ∀ (x : ι → ℝ), x ⬝ᵥ Matrix.mulVec U x ≤ 0)
+  (hδ :
+    ∀ (x : ι → ℝ),
+      Theory.KitaevCut.Trial.charge e A B X Y x + Matrix.mulVec A x ⬝ᵥ Matrix.mulVec U (Matrix.mulVec A x) +
+          Matrix.mulVec B x ⬝ᵥ Matrix.mulVec U (Matrix.mulVec B x) ≤
+        δ * x ⬝ᵥ x + x ⬝ᵥ Matrix.mulVec V x) :
+  Theory.KitaevCut.Trial.Trials e (n + 1) (Theory.KitaevCut.Trial.swap A B 1) (Theory.KitaevCut.Trial.swap A B X) V
+    (c + δ)
+Checked Theory.KitaevCut.Trial.variational with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.variational {ι : Type} [Fintype ι] [DecidableEq ι] {e δ : ℝ}
+  {A B U : Theory.KitaevCut.Trial.Sq ι} [Nonempty ι] {α : ℝ} (he : 0 < e) (ha : 0 < α) (hb : α < 1 / 2)
+  (hr : 1 - α = α * (1 + e))
+  (gram : ∀ (x : ι → ℝ), 0 ≤ x ⬝ᵥ (1 - Matrix.transpose A * A - Matrix.transpose B * B).mulVec x)
+  (neg : ∀ (x : ι → ℝ), x ⬝ᵥ Matrix.mulVec U x ≤ 0)
+  (hδ :
+    ∀ (x : ι → ℝ),
+      Theory.KitaevCut.Trial.charge e A B (Theory.KitaevCut.Trial.swap A B 1)
+              (Theory.KitaevCut.Trial.swap A B (Theory.KitaevCut.Trial.swap A B 1)) x +
+            Matrix.mulVec A x ⬝ᵥ Matrix.mulVec U (Matrix.mulVec A x) +
+          Matrix.mulVec B x ⬝ᵥ Matrix.mulVec U (Matrix.mulVec B x) ≤
+        δ * x ⬝ᵥ x + x ⬝ᵥ Matrix.mulVec U x) :
+  Theory.KitaevLimit.densityE α ≤ α ^ 2 / 2 * δ
+Checked Theory.KitaevCut.Trial.E.positive with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.E.positive (w n k : ℕ) (e : Theory.KitaevCut.Trial.E) (hw : 0 < w)
+  (hb : ↑k + Theory.KitaevCut.Trial.E.cost n (Theory.KitaevCut.Trial.E.shifted n k e) 1 < 2 ^ (w - 1))
+  (ho : Theory.KitaevCut.Trial.E.ok w n k (Theory.KitaevCut.Trial.E.shifted n k e) = true) (x : Fin n → ℝ) :
+  0 ≤ x ⬝ᵥ Matrix.mulVec (Theory.KitaevCut.Trial.E.real n e) x
+Checked Theory.KitaevCut.Trial.Ink.bound with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Ink.bound (p q : Theory.KitaevCut.Trial.Ink) (n : ℕ) [NeZero n] {a b z : ℤ} {α : ℝ}
+  (small : n ≤ 1024) (he : 0 < ↑a / ↑b) (ha : 0 < α) (hb : α < 1 / 2) (hr : 1 - α = α * (1 + ↑a / ↑b))
+  (c : p.Checked q n a b z) (d : q.Checked p n a b z) : Theory.KitaevLimit.densityE α ≤ α ^ 2 / 2 * (↑z / 2 ^ 106)
+Checked Theory.KitaevCut.Trial.small with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.small : Theory.KitaevLimit.densityE (50000 / 106383) < 227 / 10 ^ 18

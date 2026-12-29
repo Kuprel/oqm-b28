@@ -1,0 +1,15 @@
+$ python3 -B extensions/arc/verify.py --jobs 1
+W084 passed 584 matrix tests at ε = 21/250
+W082Arc passed 584 matrix tests at ε = 41/500
+W080Arc passed 584 matrix tests at ε = 2/25
+W078Arc passed 584 matrix tests at ε = 39/500
+N084 passed 206 matrix tests at ε = 21/250
+N078 passed 206 matrix tests at ε = 39/500
+N084Plus passed 206 matrix tests at ε = 21/250
+N078Plus passed 206 matrix tests at ε = 39/500
+All 3160 matrix tests passed.
+All three energy intervals and both noise interpolations passed.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 25/131072.
+D_n(ε)² ≥ 1/7000 I for every n and 39/500 ≤ ε ≤ 21/250.

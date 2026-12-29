@@ -1,0 +1,27 @@
+$ python3 -B extensions/lift/verify.py --jobs 4
+W070 passed 584 matrix tests at ε = 7/100
+W072 passed 584 matrix tests at ε = 9/125
+N070 passed 242 matrix tests at ε = 7/100
+N072 passed 212 matrix tests at ε = 9/125
+All 1622 matrices passed.
+Interpolation covers 353/5000 ≤ ε ≤ 3553/50000.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 541209/5120000000.
+D_n(ε)² ≥ 1/16384 I for every n and 353/5000 ≤ ε ≤ 3553/50000.
+
+$ python3 -B extensions/lift/rebuild.py
+Reproduced all 1,640,000 entries, rounding constants and the final fit.
+
+$ python3 -B extensions/lift/test_lift.py -v
+test_corrupted_terminal_cell (__main__.LiftTests.test_corrupted_terminal_cell) ... ok
+test_endpoint (__main__.LiftTests.test_endpoint) ... ok
+test_finite_limits (__main__.LiftTests.test_finite_limits) ... ok
+test_norm (__main__.LiftTests.test_norm) ... ok
+test_wrong_majorant (__main__.LiftTests.test_wrong_majorant) ... ok
+test_zero_neighbors (__main__.LiftTests.test_zero_neighbors) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.294s
+
+OK

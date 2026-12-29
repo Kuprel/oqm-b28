@@ -1,0 +1,37 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Band.betweenW with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.betweenW {a b : Theory.KitaevCut.Count.Lift.NumW} (A : Theory.KitaevCut.Count.Lift.NodeW a)
+  (B : Theory.KitaevCut.Count.Lift.NodeW b) (h : Theory.KitaevCut.Count.Band.PairW a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) :
+  Theory.KitaevCut.Count.Band.HeldW e ↑Theory.KitaevCut.Count.Band.E₀ ↑Theory.KitaevCut.Count.Band.w₁
+    ↑Theory.KitaevCut.Count.Band.w₂ ↑Theory.KitaevCut.Count.Band.d₀
+Checked Theory.KitaevCut.Count.Band.betweenN with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.betweenN {a b : Theory.KitaevCut.Count.Lift.NumN} (A : Theory.KitaevCut.Count.Lift.NodeN a)
+  (B : Theory.KitaevCut.Count.Lift.NodeN b) (h : Theory.KitaevCut.Count.Band.PairN a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) (extra : Theory.KitaevCut.Count.Band.Extra e he) :
+  Theory.KitaevCut.Count.Band.HeldN e he
+Checked Theory.KitaevCut.Count.Band.betweenP with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.betweenP {a b : Theory.KitaevCut.Count.Lift.NumN} (A : Theory.KitaevCut.Count.Band.Plus a)
+  (B : Theory.KitaevCut.Count.Band.Plus b) (h : Theory.KitaevCut.Count.Band.PairP a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) : Theory.KitaevCut.Count.Band.Extra e he
+Checked Theory.KitaevCut.Count.Band.square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.square {e : ℝ} (lo : 71 / 1000 ≤ e) (hi : e ≤ 39 / 500) (n : ℕ)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 500 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Count.Band.limit_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.limit_lower : 39 / 500 ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.Count.Band.zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.zero {α : ℝ} (lo : 500 / 1039 ≤ α) (hi : α ≤ 1 / 2) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Count.Band.bracket with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Band.bracket :
+  39 / 500 ≤ Theory.KitaevCut.rootLimit ∧
+    Theory.KitaevCut.rootLimit ≤ Theory.KitaevCut.lastLimit ∧
+      Theory.KitaevCut.lastLimit < 798 / 4601 ∧
+        ∃ p,
+          IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+            0.4601 + 2 / 10 ^ 28 < p ∧
+              p = 1 / (2 + Theory.KitaevCut.lastLimit) ∧
+                p ≤ 1 / (2 + Theory.KitaevCut.rootLimit) ∧
+                  1 / (2 + Theory.KitaevCut.rootLimit) ≤ 500 / 1039 ∧
+                    500 / 1039 < 0.481232 ∧
+                      (∀ α ∈ Set.Icc (500 / 1039) (1 / 2), Theory.KitaevLimit.densityE α = 0) ∧
+                        ∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α < 48207032721 / 191313974065442

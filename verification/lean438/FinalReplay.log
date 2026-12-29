@@ -1,0 +1,30 @@
+Rechecking Interval98Bracket
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of Interval98Bracket complete.
+Rechecking PrecisionBound
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of PrecisionBound complete.
+Rechecking EnvelopeBound
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of EnvelopeBound complete.
+Rechecking Cut144
+Read 75 declarations from 1 project modules.
+Distinct constants 75. Unsafe or partial entries 0.
+Verified 75 declaration types in the replayed kernel environment.
+Kernel replay of Cut144 complete.
+Rechecking Nine047
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of Nine047 complete.
+Rechecking Kitaev.Cut.Transitions
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of Kitaev.Cut.Transitions complete.

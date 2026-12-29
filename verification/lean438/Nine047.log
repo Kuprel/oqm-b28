@@ -1,0 +1,44 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Lift.from_eight with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.from_eight {a h d : ℝ} {n : ℕ} {w : Theory.KitaevCut.Cert.RawH} (hw : w.Good) (h₇ : w.h = 7)
+  (ha : 0 < a) (eq₁ : w.ε = a) (eq₂ : ↑w.d0 / 2 ^ 44 = d) (eq₃ : -↑w.c' / 2 ^ 44 = h - 2 * d) (hn : 8 ≤ n)
+  (v : Theory.KitaevCut.Cube n → ℝ) : (h - d * (↑n - 6)) * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D a n) v
+Checked Theory.KitaevCut.Count.Lift.nine126 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.nine126 :
+  Theory.KitaevCut.Count.Lift.Estimate (63 / 500) (2669042268556 / 17592186044416) (956616302 / 17592186044416)
+Checked Theory.KitaevCut.Count.Lift.nine1205 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.nine1205 {n : ℕ} (hn : n + 1 ≤ 2662) : 241 / 2000 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.nine12437 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.nine12437 {n : ℕ} (hn : n + 1 ≤ 2662) : 12437 / 100000 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.nine_first with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.nine_first {b : ℝ} {n k : ℕ} (lo : 6 ≤ k) (hi : k + 1 ≤ 2662) (hn : n ≤ k)
+  (small :
+    (↑k + 1) * ((b - 63 / 500) ^ 2 + 956616302 / 17592186044416) <
+      2669042268556 / 17592186044416 + 7 * (956616302 / 17592186044416)) :
+  b < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.sizes_nine with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.sizes_nine :
+  (∀ (n : ℕ), n + 1 ≤ 2662 → 255321 / 2000000 < Theory.KitaevCut.firstRoot n) ∧
+    (∀ (n : ℕ), n + 1 ≤ 2661 → 63833 / 500000 < Theory.KitaevCut.firstRoot n) ∧
+      (∀ (n : ℕ), n + 1 ≤ 2660 → 12767 / 100000 < Theory.KitaevCut.firstRoot n) ∧
+        (∀ (n : ℕ), n + 1 ≤ 2605 → 16 / 125 < Theory.KitaevCut.firstRoot n) ∧
+          (∀ (n : ℕ), n + 1 ≤ 2584 → 602 / 4699 < Theory.KitaevCut.firstRoot n) ∧
+            (∀ (n : ℕ), n + 1 ≤ 2161 → 13 / 100 < Theory.KitaevCut.firstRoot n) ∧
+              (∀ (n : ℕ), n + 1 ≤ 1639 → 62 / 469 < Theory.KitaevCut.firstRoot n) ∧
+                ∀ (n : ℕ), n + 1 ≤ 449 → 1 / 7 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.first2662 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.first2662 {n : ℕ} (hn : n + 1 ≤ 2662) : 6383 / 50000 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.free2662 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.free2662 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 2662) (hb : 0 < b) (hi : b ≤ 6383 / 50000) :
+  (Theory.KitaevCut.D b n).det ≠ 0
+Checked Theory.KitaevCut.Count.Lift.negative2662 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.negative2662 {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 2662) (hb : 0 < b) (hi : b ≤ 6383 / 50000) :
+  ∃ u s, Theory.KitaevCut.Good (Theory.KitaevCut.D b n) u s ∧ s < 0
+Checked Theory.KitaevCut.Count.Lift.strict_of_nine_tail with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.strict_of_nine_tail
+  (tail :
+    ∀ (n : ℕ),
+      2662 ≤ n + 1 →
+        ∀ (v : Theory.KitaevCut.Cube n → ℝ),
+          1 / 33000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (6383 / 50000) n) v) :
+  ∃ p, IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧ p ≤ 50000 / 106383 ∧ p < 47 / 100

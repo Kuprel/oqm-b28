@@ -209,9 +209,9 @@ theorem block_link (ha : 1-α = α*(1+e)) : ∀ n (u : Cube n → ℝ),
     generalize cast n (T n *ᵥ ul) (fun i => x i.succ) = p5
     generalize cast n (T n *ᵥ ur) (fun i => x i.succ) = p6
     obtain rfl | rfl : i = 0 ∨ i = 1 := by revert i; decide
-    · simp [Qubit.σz, one_apply]
+    · simp [Qubit.σz, Matrix.one_apply]
       rw [ac]; ring
-    · simp [Qubit.σz, one_apply]
+    · simp [Qubit.σz, Matrix.one_apply]
       rw [ac]; ring
 
 /-! ## The energy of the open chain -/

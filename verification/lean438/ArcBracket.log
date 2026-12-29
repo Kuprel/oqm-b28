@@ -1,0 +1,37 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Count.Arc.betweenW with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.betweenW {a b : Theory.KitaevCut.Count.Lift.NumW} (A : Theory.KitaevCut.Count.Lift.NodeW a)
+  (B : Theory.KitaevCut.Count.Lift.NodeW b) (h : Theory.KitaevCut.Count.Arc.PairW a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) :
+  Theory.KitaevCut.Count.Front.HeldW e ↑Theory.KitaevCut.Count.Front.E₀ ↑Theory.KitaevCut.Count.Front.w₁
+    ↑Theory.KitaevCut.Count.Front.w₂ ↑Theory.KitaevCut.Count.Front.d₀
+Checked Theory.KitaevCut.Count.Arc.betweenN with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.betweenN {a b : Theory.KitaevCut.Count.Lift.NumN} (A : Theory.KitaevCut.Count.Lift.NodeN a)
+  (B : Theory.KitaevCut.Count.Lift.NodeN b) (h : Theory.KitaevCut.Count.Arc.PairN a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) (extra : Theory.KitaevCut.Count.Front.Extra e he) :
+  Theory.KitaevCut.Count.Front.HeldN e he
+Checked Theory.KitaevCut.Count.Arc.betweenP with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.betweenP {a b : Theory.KitaevCut.Count.Lift.NumN} (A : Theory.KitaevCut.Count.Band.Plus a)
+  (B : Theory.KitaevCut.Count.Band.Plus b) (h : Theory.KitaevCut.Count.Arc.PairP a b) {e : ℝ} (he : 0 < e)
+  (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e) : Theory.KitaevCut.Count.Front.Extra e he
+Checked Theory.KitaevCut.Count.Arc.square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.square {e : ℝ} (lo : 39 / 500 ≤ e) (hi : e ≤ 21 / 250) (n : ℕ)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 7000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Count.Arc.limit_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.limit_lower : 21 / 250 ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.Count.Arc.zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.zero {α : ℝ} (lo : 250 / 521 ≤ α) (hi : α ≤ 1 / 2) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Count.Arc.bracket with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Arc.bracket :
+  21 / 250 ≤ Theory.KitaevCut.rootLimit ∧
+    Theory.KitaevCut.rootLimit ≤ Theory.KitaevCut.lastLimit ∧
+      Theory.KitaevCut.lastLimit < 798 / 4601 ∧
+        ∃ p,
+          IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+            0.4601 + 2 / 10 ^ 28 < p ∧
+              p = 1 / (2 + Theory.KitaevCut.lastLimit) ∧
+                p ≤ 1 / (2 + Theory.KitaevCut.rootLimit) ∧
+                  1 / (2 + Theory.KitaevCut.rootLimit) ≤ 250 / 521 ∧
+                    250 / 521 < 0.479847 ∧
+                      (∀ α ∈ Set.Icc (250 / 521) (1 / 2), Theory.KitaevLimit.densityE α = 0) ∧
+                        ∀ α ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE α < 10584088641 / 47963588177282

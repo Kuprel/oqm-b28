@@ -50,8 +50,10 @@ theorem no_third {A B : Mat ι} {E E' L κ c : ℝ} (hA : A.IsHermitian) (hB : B
     have := Module.End.mem_eigenspace_iff.1 a.2; rwa [toLin'_apply] at this
   set u : ι → ℂ := a.val + y • w with hu
   have Du : D *ᵥ u = 0 := by
-    have := congrArg Subtype.val (LinearMap.mem_ker.1 hk)
-    simpa [T, hu, toLin'_apply] using this
+    have hv := congrArg Subtype.val (LinearMap.mem_ker.1 hk)
+    change D.toLin' ((V.subtype.coprod (LinearMap.toSpanSingleton ℂ _ w)) (a,y)) = 0 at hv
+    rw [LinearMap.coprod_apply, LinearMap.toSpanSingleton_apply, toLin'_apply] at hv
+    exact hv
   have Bu : B *ᵥ u = (E':ℂ) • a.val + (y*L) • w := by
     rw [hu, mulVec_add, ha, mulVec_smul, hw1, smul_smul]
   have u0 : u ≠ 0 := by
@@ -109,7 +111,7 @@ theorem no_third {A B : Mat ι} {E E' L κ c : ℝ} (hA : A.IsHermitian) (hB : B
   have lo := psdR (sub_nonneg.2 G.gap)
   have up :=
     psdR (sub_nonneg.2 (show A - B ≤ algebraMap ℝ (Mat ι) ‖A
-      - B‖ from IsSelfAdjoint.le_algebraMap_norm_self (hA.sub hB)))
+      - B‖ from IsSelfAdjoint.le_algebraMap_norm_self (A - B) (hA.sub hB)))
   have su := pos_sum u0
   have e1 : (star u ⬝ᵥ ((A - E • (1:Mat ι) - (c-E) • (1-D)) *ᵥ u)).re
       = (star u ⬝ᵥ (A *ᵥ u)).re - c * ∑ x, ‖u x‖^2 := by
@@ -127,7 +129,7 @@ theorem no_third {A B : Mat ι} {E E' L κ c : ℝ} (hA : A.IsHermitian) (hB : B
   have b2 : L*(‖y‖^2*q) ≤ κ*(‖y‖^2*q) := mul_le_mul_of_nonneg_right hL (by positivity)
   have b3 : ‖A - B‖ * ∑ x, ‖u x‖^2 < (c-κ) * ∑ x, ‖u x‖^2 := mul_lt_mul_of_pos_right close su
   rw [nu] at lo up b3
-  linarith
+  linarith only [lo, up, b1, b2, b3]
 
 variable {N : ℕ} [NeZero N]
 

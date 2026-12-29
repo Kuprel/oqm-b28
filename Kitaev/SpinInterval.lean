@@ -42,12 +42,13 @@ private theorem matrix_norm {A : Register n} (ha : Aᴴ = A)
     (fun i j => by rw [Matrix.neg_apply, norm_neg]; exact hb i j)
   rw [neg_smul, neg_le_neg_iff] at hi
   rw [← Algebra.algebraMap_eq_smul_one] at lo hi
-  rcases CStarAlgebra.norm_or_neg_norm_mem_spectrum hh with h|h
+  rcases CStarAlgebra.norm_or_neg_norm_mem_spectrum A hh with h|h
   · exact (le_algebraMap_iff_spectrum_le (ha := hh)).mp hi _ h
   · exact neg_le_neg_iff.mp ((algebraMap_le_iff_le_spectrum (ha := hh)).mp lo _ h)
 
 def entryCap : ℝ := 3 * 2^71
 
+set_option maxRecDepth 4096 in
 theorem of_tests {x y : ℝ} {W : Register (n+1)} {X Y : Register n}
     (hd : n ≤ 14) (hw : Admissible W) (hb : ∀ i j, ‖W i j‖ ≤ entryCap)
     (hX : Xᴴ = X) (hY : Yᴴ = Y) (hx : Test x W X) (hy : Test y W Y)
@@ -60,7 +61,7 @@ theorem of_tests {x y : ℝ} {W : Register (n+1)} {X Y : Register n}
     refine (matrix_norm hw.herm hc.le hb).trans (mul_le_mul_of_nonneg_right ?_ hc.le)
     exact_mod_cast (show 2^(n+1) ≤ 32768 from Nat.pow_le_pow_right (by decide) (show n+1 ≤ 15 by omega))
   refine lt_of_lt_of_le ?_ (KitaevPauli.density_unit hw hB ht hα hv' (by positivity))
-  apply one_div_lt_one_div_of_lt (by positivity)
+  refine one_div_lt_one_div_of_lt (by positivity) ?_
   have he' : ((2*n+1 : ℕ) : ℝ) ≤ 29 := by exact_mod_cast (show 2*n+1 ≤ 29 by omega)
   calc
     _ ≤ 2 * 29 * (32768 * entryCap)^2 := by gcongr

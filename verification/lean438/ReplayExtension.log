@@ -1,0 +1,92 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.L._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Φ._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Cube._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.cubeFintype._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.D._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.vac._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.cubeDec._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevBound.zeroProj._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Ring.Bm._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Ring.Am._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Ring.pb._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Join.pack._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevPauli.cut._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Ring.av._unsafe_rec
+Generated in two modules: Theory.KitaevGap.Window.chain.congr_simp
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Window.con._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Ring.spn._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Window.con._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.Window.wd._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevStrict.Cells.V._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevStrict.stack._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.SoftLeft.B._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.SoftLeft.S._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Soft.S._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevGap.Soft.B._unsafe_rec
+Read 4344 declarations from 100 project modules.
+Distinct constants 4343. Unsafe or partial entries 24.
+Verified 4319 declaration types in the replayed kernel environment.
+Kernel replay verified Theory.KitaevLimit.density_sqrt_compare
+Kernel replay verified Theory.KitaevLimit.density_reciprocal
+Kernel replay verified Theory.KitaevLimit.density_at_zero
+Kernel replay verified Theory.KitaevLimit.density_upper
+Kernel replay verified Theory.KitaevLimit.density_between_zeros
+Kernel replay verified Theory.KitaevLimit.density_sum_between_zeros
+Kernel replay verified Theory.KitaevLimit.density_return
+Kernel replay verified Theory.KitaevLimit.zero_margin
+Kernel replay verified Theory.KitaevCut.signed_strictMono
+Kernel replay verified Theory.KitaevCut.crossing_bound
+Kernel replay verified Theory.KitaevCut.density_zero_cubic
+Kernel replay verified Theory.KitaevCut.target_4699
+Kernel replay verified Theory.KitaevCut.density_zero_of_cofinal_sign
+Kernel replay verified Theory.KitaevCut.density_zero_of_no_roots
+Kernel replay verified Theory.KitaevCut.short_lower
+Kernel replay verified Theory.KitaevCut.firstRoot_least
+Kernel replay verified Theory.KitaevCut.firstRoot_strictAnti
+Kernel replay verified Theory.KitaevCut.firstRoot_tendsto
+Kernel replay verified Theory.KitaevCut.density_zero_root_interval
+Kernel replay verified Theory.KitaevCut.le_rootLimit_iff
+Kernel replay verified Theory.KitaevCut.le_rootLimit_of_square
+Kernel replay verified Theory.KitaevCut.first_zero_le_root_endpoint
+Kernel replay verified Theory.KitaevCut.eventually_singular
+Kernel replay verified Theory.KitaevCut.Join.Test.double
+Kernel replay verified Theory.KitaevCut.Join.Test.lower
+Kernel replay verified Theory.KitaevCut.cut_attained
+Kernel replay verified Theory.KitaevCut.density_of_test
+Kernel replay verified Theory.KitaevCut.positive_of_signed
+Kernel replay verified Theory.KitaevCut.positive_of_singular
+Kernel replay verified Theory.KitaevCut.zero_iff_negative
+Kernel replay verified Theory.KitaevCut.root_energy
+Kernel replay verified Theory.KitaevCut.bulk_zero_of_roots
+Kernel replay verified Theory.KitaevCut.lastRoot_greatest
+Kernel replay verified Theory.KitaevCut.lastRoot_strictAnti
+Kernel replay verified Theory.KitaevCut.lastRoot_tendsto
+Kernel replay verified Theory.KitaevCut.first_zero_from_roots
+Kernel replay verified Theory.KitaevCut.target_iff
+Kernel replay verified Theory.KitaevCut.transition_of_roots
+Kernel replay verified Theory.KitaevCut.transition_iff
+Kernel replay verified Theory.KitaevCut.maximal_zero_interval
+Kernel replay verified Theory.KitaevCut.single_iff_limits
+Kernel replay verified Theory.KitaevCut.single_iff_width
+Kernel replay verified Theory.KitaevCut.third_root
+Kernel replay verified Theory.KitaevCut.single_of_at_most_two
+Kernel replay verified Theory.KitaevCut.single_iff_separation
+Kernel replay verified Theory.KitaevCut.target_iff_roots
+Kernel replay verified Theory.KitaevCut.single_of_two_in_window
+Kernel replay verified Theory.KitaevGap.Ring.dd_weighted
+Kernel replay verified Theory.KitaevGap.Ring.transfer_of_dd
+Kernel replay verified Theory.KitaevGap.Ring.window_of_transfer
+Kernel replay verified Theory.KitaevGap.Ring.cnt_blocked
+Kernel replay verified Theory.KitaevGap.Ring.cnt_pair
+Kernel replay verified Theory.KitaevGap.Ring.runTransfer16
+Kernel replay verified Theory.KitaevGap.Ring.weighted_single
+Kernel replay verified Theory.KitaevGap.Ring.norm_energy
+Kernel replay verified Theory.KitaevGap.Ring.dd_noise
+Kernel replay verified Theory.KitaevGap.Ring.noise_uniform
+Kernel replay verified Theory.KitaevGap.Ring.transfer_noise
+Kernel replay verified Theory.KitaevGap.Ring.count_interpolate
+Kernel replay verified Theory.KitaevGap.Ring.GapWindow.interior
+Kernel replay verified Theory.KitaevGap.Ring.GapWindow.gap
+Kernel replay verified Theory.KitaevGap.Ring.windows
+Kernel replay of the extension and its B28 dependencies complete.

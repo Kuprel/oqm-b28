@@ -1,0 +1,15 @@
+$ python3 -B extensions/field/verify.py --jobs 1
+W092 passed 584 matrix tests at ε = 23/250
+N092 passed 206 matrix tests at ε = 23/250
+B092 passed 206 matrix tests at ε = 23/250
+G092 passed 206 matrix tests at ε = 23/250
+W090Final passed 584 matrix tests at ε = 9/100
+N090 passed 206 matrix tests at ε = 9/100
+B090 passed 206 matrix tests at ε = 9/100
+G090 passed 206 matrix tests at ε = 9/100
+All 2404 matrices passed.
+Energy and all three noise interpolations passed on the full interval.
+All 801 norms, 10,322 count pairs and 160,200 first-table bounds passed.
+The first table and 20 doublings are correct for all cells.
+The long-chain lower bound is 223/32768.
+D_n(ε)² ≥ 1/7000 I for every n and 9/100 ≤ ε ≤ 23/250.

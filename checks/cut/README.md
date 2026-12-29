@@ -22,13 +22,15 @@ lake build
 lake env python3 -B checks/theorem1.py --only upper --jobs 3
 ```
 
-The [driver](../theorem1.py) writes 210 Lean files to `.lake/theorem1/` and checks them. This takes about two hours of processor time. The largest process needs about 18 GiB of RAM. Without `--only upper` the driver also checks the [lower bound](../spin/README.md) and the [gap](../gap/README.md) and proves Theorem 1.
+The [driver](../theorem1.py) checks 212 Lean files in `.lake/theorem1/`, including [ProofAudit](../ProofAudit.lean). This takes about two hours of processor time. The largest process needs about 18 GiB of RAM. Without `--only upper` the driver also checks the [lower bound](../spin/README.md) and the [gap](../gap/README.md) and proves Theorem 1.
 
 * [certificates.py](certificates.py) turns the matrices into Lean sources with one kernel computation for each of the 2,208 matrix inequalities. [tables.py](tables.py) does the same for the tables. Neither script has to be trusted, because Lean checks every statement they write.
 * [Cert](../../Kitaev/Cut/Cert.lean) proves that the integer test implies positivity. [RawW](../../Kitaev/Cut/RawW.lean) and [RawN](../../Kitaev/Cut/RawN.lean) derive the inequalities of Appendix A from the tests. [RampSum](../../Kitaev/Cut/RampSum.lean) and [Noise](../../Kitaev/Cut/Noise.lean) add them up along the chain.
 * [Range](../../Kitaev/Cut/Range.lean) gives a certificate at every coupling between two stored ones.
 * [Pack](../../Kitaev/Cut/Pack.lean) and [Level](../../Kitaev/Cut/Level.lean) justify the table tests. Rows of 200 cells are compared at once by a single subtraction. [Top](../../Kitaev/Cut/Top.lean) treats all scales above the last table.
 * [Zero](lean/Zero.lean) joins everything. It proves `square_lower`, which is Theorem B, and `density_zero_range`.
+* [Return](../Return.lean) uses the zero at $500/1031$ and the [two-coupling inequality](../../Kitaev/Modulus.lean) to bound the density after any zero above $0.4601$.
+* [FiniteReturn](../FiniteReturn.lean) bounds any return to positive density using root spacing at one size. It also proves the [criterion that discards the largest root](../../extensions/roots/README.md#a-test-at-one-finite-size).
 * [RejectCut](lean/RejectCut.lean) changes couplings, constants, matrix entries and table entries and confirms that the tests fail.
 
 ## Checking without Lean

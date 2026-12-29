@@ -1,0 +1,11 @@
+$ python3 -B extensions/wide/verify.py
+W100K64 passed 584 matrix tests.
+H122A passed 563 matrix tests.
+First root exceeds 12767/100000 through 772 sites.
+First root exceeds 16/125 through 758 sites.
+First root exceeds 13/100 through 673 sites.
+First root exceeds 62/469 through 580 sites.
+First root exceeds 1/7 through 270 sites.
+At 6383/50000 the bound for 755 sites is 1137628497073285211/8246337208320000000000 > 260060583887/2000000000000000.
+At 12767/100000 the bound for 755 sites is 363533853373194953/2748779069440000000000 > 2080973621663/16000000000000000.
+Cubic criterion checked for 1 through 755 sites on [1/20, 12767/100000].

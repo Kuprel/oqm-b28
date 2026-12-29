@@ -1,0 +1,44 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.crossing_quartic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.crossing_quartic {ι : Type} [Fintype ι] [DecidableEq ι] {e : ℝ} {D T J : Matrix ι ι ℝ}
+  (h : Theory.KitaevCut.Site e D T J) (he : 0 < e) {κ : ℝ} (hk : 0 < κ) (hL : 0 < 2 * (1 + e) - e ^ 2)
+  (low0 : ∀ (v : ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q D v)
+  (low1 : ∀ (v : ι ⊕ ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.P e 1 D T) v) {t : ℝ}
+  (ht : t ∈ Set.Icc 0 1) {v : ι ⊕ ι → ℝ} (hv : v ⬝ᵥ v = 1) (hz : (Theory.KitaevCut.P e t D T).mulVec v = 0) :
+  κ * (2 * (1 + e) - e ^ 2) ≤ e ^ 4 / 4
+Checked Theory.KitaevCut.step_sign_quartic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.step_sign_quartic {ι : Type} [Fintype ι] [DecidableEq ι] {e : ℝ} {D T J : Matrix ι ι ℝ} [Nonempty ι]
+  (h : Theory.KitaevCut.Site e D T J) (he : 0 < e) {κ : ℝ} (hk : 0 < κ) (hκ : e ^ 4 / 4 < κ * (2 * (1 + e) - e ^ 2))
+  (low0 : ∀ (v : ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q D v)
+  (low1 : ∀ (v : ι ⊕ ι → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.P e 1 D T) v)
+  (h0 : ∃ u s, Theory.KitaevCut.Good D u s ∧ s < 0) :
+  ∃ u s, Theory.KitaevCut.Good (Theory.KitaevCut.P e 1 D T) u s ∧ s < 0
+Checked Theory.KitaevCut.ground_sign_quartic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.ground_sign_quartic {e : ℝ} (he : 0 < e) (h1 : e < 1) {κ : ℝ}
+  (hκ : e ^ 4 / 4 < κ * (2 * (1 + e) - e ^ 2))
+  (low : ∀ (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ), κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v)
+  (n : ℕ) : ∃ u s, Theory.KitaevCut.Good (Theory.KitaevCut.D e n) u s ∧ s < 0
+Checked Theory.KitaevCut.density_zero_quartic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.density_zero_quartic {α : ℝ} (ha : 1 / 3 < α) (hb : α < 1 / 2) {κ : ℝ}
+  (hκ : ((1 - 2 * α) / α) ^ 4 / 4 < κ * (2 * (1 + (1 - 2 * α) / α) - ((1 - 2 * α) / α) ^ 2))
+  (low :
+    ∀ (n : ℕ) (v : Theory.KitaevCut.Cube n → ℝ),
+      κ * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D ((1 - 2 * α) / α) n) v) :
+  Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Count.Lift.Estimate.quartic with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.Estimate.quartic {a b h d m : ℝ} {n N : ℕ}
+  (est : Theory.KitaevCut.Count.Lift.Estimate a h d) (ha : 0 < a) (hd : 0 ≤ d) (hb : 0 < b) (near : |a - b| ≤ m)
+  (lo : 6 ≤ n) (hi : n + 1 ≤ N) (margin : 15 / 33000 + 15 / 14 * ↑N * m ^ 2 ≤ h - d * (↑N - 7))
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 33000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.square2242 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.square2242 {b : ℝ} {n : ℕ} (hl : 6217 / 50000 ≤ b) (hu : b ≤ 6383 / 50000)
+  (hn : n + 1 ≤ 2242) (v : Theory.KitaevCut.Cube n → ℝ) :
+  1 / 33000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.strict_of_quartic_tail with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.strict_of_quartic_tail
+  (tail :
+    ∀ (n : ℕ),
+      2243 ≤ n + 1 →
+        ∀ (v : Theory.KitaevCut.Cube n → ℝ),
+          1 / 33000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (6383 / 50000) n) v) :
+  ∃ p, IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧ p ≤ 50000 / 106383 ∧ p < 47 / 100

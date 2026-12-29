@@ -196,6 +196,7 @@ theorem fl1 {α β : ℕ} : (2*β = (2*α) ^^^ 2) ↔ β = α ^^^ 1 := by
     simpa using this
   rw [e]; omega
 
+set_option maxRecDepth 4096 in
 /-- **The certificate of the odd chain from the kernel tests.** -/
 noncomputable def Good.small (G : r.Good) :
     SmallW (h := 5) (lfam (by norm_num) (by norm_num) G.ten G.ends) r.K 5 600 200 r.ε (r.E/2^44)

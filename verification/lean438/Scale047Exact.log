@@ -1,0 +1,4 @@
+$ python3 -B extensions/scale/verify.py
+H126Tri passed 451 matrix tests.
+At 2,227 sites the scalar inequality has slack 2358106963575276299/117440512000000000000000.
+Cubic criterion checked for 1 through 2227 sites on [6217/50000, 6383/50000].

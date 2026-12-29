@@ -1,0 +1,159 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+
+Read 88 declarations from 1 project modules.
+Distinct constants 88. Unsafe or partial entries 0.
+Verified 88 declaration types in the replayed kernel environment.
+Kernel replay of Flat complete.
+Read 111 declarations from 1 project modules.
+Distinct constants 111. Unsafe or partial entries 0.
+Verified 111 declaration types in the replayed kernel environment.
+Kernel replay of RawH complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of H122ATensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122AShift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of H122ARows complete.
+Read 562 declarations from 1 project modules.
+Distinct constants 562. Unsafe or partial entries 0.
+Verified 562 declaration types in the replayed kernel environment.
+Kernel replay of H122AData complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122AEnds0 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122AEnds1 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of H122AEnds2 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel0 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel1 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel2 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel3 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel4 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel5 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel6 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel7 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel8 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel9 complete.
+Read 96 declarations from 1 project modules.
+Distinct constants 96. Unsafe or partial entries 0.
+Verified 96 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel10 complete.
+Read 64 declarations from 1 project modules.
+Distinct constants 64. Unsafe or partial entries 0.
+Verified 64 declaration types in the replayed kernel environment.
+Kernel replay of H122ALevel11 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of H122AGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Tensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Shift complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Rows complete.
+Read 586 declarations from 1 project modules.
+Distinct constants 586. Unsafe or partial entries 0.
+Verified 586 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Data complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level0 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level1 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level2 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level3 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level4 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level5 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level6 complete.
+Read 144 declarations from 1 project modules.
+Distinct constants 144. Unsafe or partial entries 0.
+Verified 144 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Level7 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Ends0 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Ends1 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Ends2 complete.
+Read 34 declarations from 1 project modules.
+Distinct constants 34. Unsafe or partial entries 0.
+Verified 34 declaration types in the replayed kernel environment.
+Kernel replay of W100K64Good complete.
+Read 27 declarations from 1 project modules.
+Distinct constants 27. Unsafe or partial entries 0.
+Verified 27 declaration types in the replayed kernel environment.
+Kernel replay of Wide047 complete.
+Kernel replay passed for 39 modules and 3762 declarations.

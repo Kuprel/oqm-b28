@@ -1,13 +1,16 @@
+import Kitaev.Cut.Transitions
 import Kitaev.Cut.Final
 import Kitaev.Cut.Range
 import Kitaev.Cut.Tab
 import Kitaev.Exponential
 import Kitaev.Gap.Final
+import Kitaev.Gap.FiniteWindow
 import Kitaev.Gap.NData
 import Kitaev.Gap.Nodes
 import Kitaev.Gap.RawI
 import Kitaev.Gap.RingMix
 import Kitaev.Gapless
+import Kitaev.Modulus
 import Kitaev.Reduced
 import Kitaev.SpinBase
 
@@ -27,6 +30,10 @@ This root library holds the general arguments.
 * `Kitaev/Cut` reduces zero density to finite matrix inequalities and integer tables.
   `Theory.KitaevCut.chain_lower` joins them at one coupling, and `Kitaev/Cut/Range.lean`
   passes from a few couplings to all couplings between them.
+* `Theory.KitaevCut.zero_iff_negative` detects vanishing density by the signs of
+  finite ground eigenvalues. `first_zero_from_roots` locates the first zero via the
+  largest determinant roots. `single_iff_width` characterizes a single transition
+  by the limiting distance between the smallest and largest roots.
 * `Kitaev/Gap` reduces the uniform gap to finite matrix inequalities and integer tables.
   `Theory.KitaevGap.Ring.window` is the condition on an eigenvalue that follows from a bound
   for chains between two empty runs and two bounds for whole rings. `gap_of_window` derives

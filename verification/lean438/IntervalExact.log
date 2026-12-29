@@ -1,0 +1,26 @@
+$ python3 -B extensions/interval/verify.py --jobs 6
+W064 passed 368 matrix tests at ε = 8/125
+W062 passed 368 matrix tests at ε = 31/500
+N064 passed 119 matrix tests at ε = 8/125
+N062 passed 122 matrix tests at ε = 31/500
+Interpolation covers 31/500 ≤ ε ≤ 8/125.
+The first table and 12 doublings are correct for all cells.
+977 matrices passed. The long-chain lower bound is 1827/409600.
+D_n(ε)² ≥ 1827/409600 I for every n and 31/500 ≤ ε ≤ 8/125.
+
+$ python3 -B extensions/interval/rebuild.py
+Reproduced all 1,000,000 table entries, the rounding constants and the final fit.
+
+$ python3 -B -m unittest -v extensions.interval.test_interval
+test_energy_matrix (extensions.interval.test_interval.IntervalTests.test_energy_matrix) ... ok
+test_first_cell (extensions.interval.test_interval.IntervalTests.test_first_cell) ... ok
+test_last_step (extensions.interval.test_interval.IntervalTests.test_last_step) ... ok
+test_noise_matrix (extensions.interval.test_interval.IntervalTests.test_noise_matrix) ... ok
+test_overstated_fit (extensions.interval.test_interval.IntervalTests.test_overstated_fit) ... ok
+test_two_units_of_end_cost (extensions.interval.test_interval.IntervalTests.test_two_units_of_end_cost) ... ok
+test_understated_tail (extensions.interval.test_interval.IntervalTests.test_understated_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.426s
+
+OK

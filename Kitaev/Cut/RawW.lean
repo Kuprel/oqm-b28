@@ -3,6 +3,7 @@ import Kitaev.Cut.Bottom
 /-! The cut certificate as a list of kernel tests. -/
 
 set_option autoImplicit false
+set_option maxRecDepth 4096
 set_option linter.unusedVariables false
 namespace Theory.KitaevCut.Cert
 open Finset Block Window

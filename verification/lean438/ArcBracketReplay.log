@@ -1,0 +1,323 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcShift complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcRows complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcWord complete.
+Read 586 declarations from 1 project modules.
+Distinct constants 586. Unsafe or partial entries 0.
+Verified 586 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcData complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel0 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel1 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel2 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel3 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel4 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel5 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel6 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel7 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel8 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel9 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel10 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel11 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel12 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel13 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel14 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcLevel15 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcEnds0 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcEnds1 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcEnds2 complete.
+Read 36 declarations from 1 project modules.
+Distinct constants 36. Unsafe or partial entries 0.
+Verified 36 declaration types in the replayed kernel environment.
+Kernel replay of W078ArcGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcShift complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcRows complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcWord complete.
+Read 586 declarations from 1 project modules.
+Distinct constants 586. Unsafe or partial entries 0.
+Verified 586 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcData complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel0 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel1 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel2 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel3 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel4 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel5 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel6 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel7 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel8 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel9 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel10 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel11 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel12 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel13 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel14 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcLevel15 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcEnds0 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcEnds1 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcEnds2 complete.
+Read 36 declarations from 1 project modules.
+Distinct constants 36. Unsafe or partial entries 0.
+Verified 36 declaration types in the replayed kernel environment.
+Kernel replay of W080ArcGood complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcTensors complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcShift complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcRows complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcWord complete.
+Read 586 declarations from 1 project modules.
+Distinct constants 586. Unsafe or partial entries 0.
+Verified 586 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcData complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel0 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel1 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel2 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel3 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel4 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel5 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel6 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel7 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel8 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel9 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel10 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel11 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel12 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel13 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel14 complete.
+Read 72 declarations from 1 project modules.
+Distinct constants 72. Unsafe or partial entries 0.
+Verified 72 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcLevel15 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcEnds0 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcEnds1 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcEnds2 complete.
+Read 36 declarations from 1 project modules.
+Distinct constants 36. Unsafe or partial entries 0.
+Verified 36 declaration types in the replayed kernel environment.
+Kernel replay of W082ArcGood complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of ArcMix complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of ArcExtra complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of ArcNoise complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArcEnergy complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArcBracket complete.
+Kernel replay passed for 80 modules and 5517 declarations.

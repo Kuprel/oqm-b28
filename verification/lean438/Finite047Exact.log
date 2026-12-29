@@ -1,0 +1,12 @@
+$ python3 -B extensions/finite/verify.py --jobs 3
+W072 passed 584 matrix tests at ε = 9/125.
+W110 passed 584 matrix tests at ε = 11/100.
+W120 passed 584 matrix tests at ε = 3/25.
+First root exceeds 61/500 through 615 sites.
+First root exceeds 6/47 through 512 sites at α = 47/100.
+First root exceeds 12769/100000 through 512 sites at α = 100000/212769.
+First root exceeds 16/125 through 505 sites at α = 125/266.
+First root exceeds 62/469 through 414 sites at α = 469/1000.
+First root exceeds 1/7 through 230 sites at α = 7/15.
+Uniform lower bound at 502 sites is 2725826739165765961/20615843020800000000000 > 260060583887/2000000000000000.
+Cubic criterion checked for 1 through 502 sites on [3/25, 6383/50000].

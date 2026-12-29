@@ -148,6 +148,10 @@ def endpoints(out, m, lo, hi):
             # that restoring the omitted zero prefixes gives the same product.
             body = begin("Tails\nimport BatchW" + str(hi), hi)
             body += f"""
+-- The mask in valid_of_quick shifts 1 by 160 bits per row.
+-- Keep shifts up to that width reducible in the two reflexivity proofs.
+set_option shiftLeft.threshold {160 * d}
+
 private def pair{kind} : Sections × Cache := by_elab Tails.read "data{hi}/{side}G.bin" {d} 5
 private def bd{kind} : KitaevBatch.Code := by_elab Data.read "data{hi}/{side}B.bin" {d // 2} false
 
