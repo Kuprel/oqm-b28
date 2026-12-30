@@ -21,6 +21,13 @@ At $u=50000/106383$ the earlier estimate was $0\le e(u)<1.95\cdot10^{-22}$. We n
 
 The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three concluding modules](extensions/below/records/replay.log) cover the results above. The original preprint's uniform gap bound continues to apply on $[500/1031,1/2]$.
 
+## Progress on the single-transition question
+
+This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8.0). The existence of a single transition remains open.
+
+* The [neighborhood theorem](extensions/neighborhood/README.md) proves zero density on an open interval about the certified point. It makes the upper bound [strict](extensions/neighborhood/OpenBracket635.lean), giving $0.460135<p<50000/106383$.
+* The [one-pin criterion](extensions/splice/README.md) detects positive density from a single cut whose least squared charge reaches $1/2$. The [comparison theorem](extensions/splice/SpliceInterval.lean) reduces the interval question to a bound on ratios of ground-state amplitudes at two couplings. The comparison must hold uniformly in the length.
+
 ## Reading the proof
 
 - **The new upper bound** comes from an exact solution of a nonlinear equation for trial amplitudes. One series supplies states at all lengths. The [proof guide](extensions/below/README.md) explains how Lean verifies the residual, the two inverse bounds and the convergence argument. A [second calculation](extensions/strict/README.md) uses the same starting series with different radii and separate numerical checks.
