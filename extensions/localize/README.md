@@ -1,6 +1,6 @@
 # Confining all positive roots by a single test vector
 
-The signed charge on $n$ free bits has exactly one positive determinant root for each $0\le n\le 29$. Here $n+1$ counts the cut sites. For $n=0$ and $1$ the roots are $1$ and $1/\sqrt2$, respectively. The [determinant calculation](../krylov/README.md) previously reached 16 free bits. The method below avoids forming a determinant. The largest calculation used 536,870,912 coordinates.
+The signed charge on $n$ free bits has exactly one positive determinant root for each $0\le n\le 30$. Here $n+1$ counts the cut sites. For $n=0$ and $1$ the roots are $1$ and $1/\sqrt2$, respectively. The [determinant calculation](../krylov/README.md) previously reached 16 free bits. The method below avoids forming a determinant. The largest calculation used 1,073,741,824 coordinates.
 
 [Integer results](roots.log) · [Lean replay](records/replay.log) · [Axiom lists](records/axioms.txt)
 
@@ -40,6 +40,7 @@ The parameter is $t=1/\alpha-2$. Each row follows from a separate enclosure with
 | 27 | 28 | 0.2416673902585311 | 0.2416673902590149 | 18 |
 | 28 | 29 | 0.2395082023736304 | 0.2395082023743014 | 20 |
 | 29 | 30 | 0.2374751163139685 | 0.2374751163149009 | 21 |
+| 30 | 31 | 0.2355570056488708 | 0.2355570056501634 | 23 |
 
 ## A certificate for every root at a given size
 
@@ -127,14 +128,14 @@ From the project root, [build the pinned Lean dependencies](../../README.md#veri
 ~~~sh
 nice -n 19 lake env python3 -B extensions/localize/check.py
 nice -n 19 python3 -B extensions/localize/dense.py
-nice -n 19 python3 -B extensions/localize/cross.py --last 29
+nice -n 19 python3 -B extensions/localize/cross.py
 ~~~
 
 The [small tests](dense.py) form the integer matrices by the original block recursion, evaluate the reflection directly and check rejection of malformed inputs. The [comparison](cross.py) checks strict containment in all 15 overlapping determinant intervals and strict ordering of the new intervals. The [independent Lean replay](records/replay.log) covers 117 declaration types across eight modules with no skipped entries. All 44 [audited theorems](records/axioms.txt) depend only on `propext`, `Classical.choice` and `Quot.sound`.
 
-To generate new proposals and check every size, use a 64-bit Linux environment with GCC supporting signed 128-bit integers. The final size requires about 24 GiB of vector storage plus overhead. Choose a smaller last size for a faster run. The exact endpoints can vary slightly with floating-point compilation.
+To generate new proposals and check every size, use a 64-bit Linux environment with GCC supporting signed 128-bit integers. The final size requires about 48 GiB of vector storage plus overhead. Choose a smaller last size for a faster run. The exact endpoints can vary slightly with floating-point compilation.
 
 ~~~sh
-nice -n 19 bash extensions/localize/assay.sh 2 29 > /tmp/b30-localize.log
-nice -n 19 python3 -B extensions/localize/cross.py /tmp/b30-localize.log --last 29
+nice -n 19 bash extensions/localize/assay.sh 2 30 > /tmp/b30-localize.log
+nice -n 19 python3 -B extensions/localize/cross.py /tmp/b30-localize.log
 ~~~

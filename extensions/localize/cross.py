@@ -44,6 +44,6 @@ if __name__ == "__main__":
     src = Path(__file__).resolve().parent
     ap.add_argument("record", nargs="?", type=Path, default=src/"roots.log")
     ap.add_argument("table", nargs="?", type=Path, default=src.parent/"krylov"/"README.md")
-    ap.add_argument("--last", type=int, default=29)
+    ap.add_argument("--last", type=int, default=30)
     args = ap.parse_args()
     cross(args.table.read_text(), read_rows(args.record.read_text(), last=args.last))
