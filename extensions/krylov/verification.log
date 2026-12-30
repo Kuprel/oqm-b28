@@ -1,0 +1,46 @@
+n=1 degree=2 changes=1 first_positive=2 707106781186 < 10^12 epsilon <= 707106781187
+Full polynomial SHA-256 b62bd35dc1905f58dc3b9ce00f100d35785ea5ad3ddc7aab9f7ed46817048425
+n=2 degree=4 changes=1 first_positive=2 577350269189 < 10^12 epsilon <= 577350269190
+Full polynomial SHA-256 61fc18bb535e4e73b9b0ae15441aca5cf27da79cc7ca7385a2f485cf80eeb882
+n=3 degree=8 changes=1 first_positive=3 502332797818 < 10^12 epsilon <= 502332797819
+Full polynomial SHA-256 8cc228ac084f2ecb82d5de6cb32e3c4470f4f2fb7640a43e501e79a347dfed09
+n=4 degree=16 changes=1 first_positive=5 452630897788 < 10^12 epsilon <= 452630897789
+Full polynomial SHA-256 340b888f2e6a06cd160cc039175e113569bc2b3d3649cabfa6ad343147825c3f
+n=5 degree=32 changes=1 first_positive=9 416955642545 < 10^12 epsilon <= 416955642546
+Full polynomial SHA-256 464defc2ead4e512b64fbaa8ab45631627b51522466a9069e0b3a67a9b62809a
+n=6 degree=64 changes=1 first_positive=16 389936593337 < 10^12 epsilon <= 389936593338
+Full polynomial SHA-256 cb81e6a5ea4277a9ead8cdffc1f04571797ebd3bd33790f9ea20362073301c3f
+n=7 degree=128 changes=1 first_positive=28 368670619584 < 10^12 epsilon <= 368670619585
+Full polynomial SHA-256 182c0d562e1d6e2e21e869af9a6690d473e7c77e9c95185475207b2728a15842
+n=8 degree=256 changes=1 first_positive=52 351440238401 < 10^12 epsilon <= 351440238402
+Full polynomial SHA-256 fe9ca5dfdd19c82fecae0676f529e11f6f2bd6e47d6959d47977d944496e5967
+n=9 degree=512 changes=1 first_positive=98 337159685979 < 10^12 epsilon <= 337159685980
+Full polynomial SHA-256 d820533004fef6c22acb19d33e8f988c801da889bc18d62d99dd0cee20991f2b
+n=10 degree=1024 changes=1 first_positive=186 325106516231 < 10^12 epsilon <= 325106516232
+Full polynomial SHA-256 56b394164aafeacfab38d7d42bee67999f522c8ed3d8631bf96513f9440fdd22
+n=11 degree=2048 changes=1 first_positive=354 314780051922 < 10^12 epsilon <= 314780051923
+Full polynomial SHA-256 eca76186677d1cf2b34f2ffa3e441a90ae29b96f3d78aedf498e25d247af8737
+n=12 degree=4096 changes=1 first_positive=680 305821594321 < 10^12 epsilon <= 305821594322
+Full polynomial SHA-256 77ac1f76692c965320e7477220248124cea5600200c6f8dcf6248f2e04b04f18
+n=13 degree=8192 changes=1 first_positive=1312 297966966965 < 10^12 epsilon <= 297966966966
+Full polynomial SHA-256 bd5136f7e7af265d1a3317ba261ce6ade8664b449c6428b88b514d5f9612db64
+n=14 degree=16384 changes=1 first_positive=2541 291017013564 < 10^12 epsilon <= 291017013565
+Full polynomial SHA-256 2532d581cd14909b617b0c1f8787b2f20ffc26a67ec2f4b57c1c60c299308548
+n=15 degree=32768 changes=1 first_positive=4939 284818563163 < 10^12 epsilon <= 284818563164
+Full polynomial SHA-256 09365a54bbfc86557b5c5a354c54c030bb3714b9d7e6889389166fc0880f3214
+n=2 degree=2 changes=1 first_positive=2 577350269189 < 10^12 epsilon <= 577350269190
+Full polynomial SHA-256 3ad6cb947131324cf80999c10dbf70fa10081f837332590f02b7f9d9e868400e
+n=4 degree=8 changes=1 first_positive=3 452630897788 < 10^12 epsilon <= 452630897789
+Full polynomial SHA-256 3d4793f0b5a18d5e0301642b303b294050f392b29173eb2daee8682947582163
+n=6 degree=32 changes=1 first_positive=8 389936593337 < 10^12 epsilon <= 389936593338
+Full polynomial SHA-256 66ec3cafe0affd71f1380a43c9752d06106df79424ec59cf318129b3a488da30
+n=8 degree=128 changes=1 first_positive=26 351440238401 < 10^12 epsilon <= 351440238402
+Full polynomial SHA-256 7b644910f9ff81b6f55231d5d03b720012fcad9bb211302f29f0e126d2196f48
+n=10 degree=512 changes=1 first_positive=93 325106516231 < 10^12 epsilon <= 325106516232
+Full polynomial SHA-256 9726ae133164c868c350d00cde29db9299ce38820795208508f72a36f9f2aedc
+n=12 degree=2048 changes=1 first_positive=340 305821594321 < 10^12 epsilon <= 305821594322
+Full polynomial SHA-256 111cc8b3c88d6e97d0d168859a035740a3abe695f0c1e9b9ae590303d1612982
+n=14 degree=8192 changes=1 first_positive=1271 291017013564 < 10^12 epsilon <= 291017013565
+Full polynomial SHA-256 8348aeef7810b6a9c986d9e6cb0bc795825b1917b75e5d4df664181ad36af51b
+n=16 degree=32768 changes=1 first_positive=4813 279251753636 < 10^12 epsilon <= 279251753637
+Full polynomial SHA-256 83d775ea3693572e270a8201c95c07ed0f60f60572c9d39f6ff06db84b1a24be

@@ -28,6 +28,7 @@ This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8
 * The [neighborhood theorem](extensions/neighborhood/README.md) proves zero density on an open interval about the certified point. It makes the upper bound [strict](extensions/neighborhood/OpenBracket635.lean), giving $0.460135<p<50000/106383$.
 * The [one-pin criterion](extensions/splice/README.md) detects positive density from a single cut whose least squared charge reaches $1/2$. The [comparison theorem](extensions/splice/SpliceInterval.lean) reduces the interval question to a bound on ratios of ground-state amplitudes at two couplings. The comparison must hold uniformly in the length.
 * A [finite-ring test](extensions/surface/README.md) and [two trial states](extensions/closure/README.md) bound the total periodic energy at every zero. Using [both trials together](extensions/interference/README.md) gives $E_N<0.1529962621$ for $N\ge4$ at $p$ and at $50000/106383$. At the latter coupling, [the energy per site](extensions/interference/CrossBelow.lean) is below $0.0003041675191$ for $N\ge503$.
+* The [positive-root test](extensions/localize/README.md) gives a sufficient condition for the signed cut determinant to have exactly one positive root. Lean verifies the criterion. [Integer calculations](extensions/localize/roots.log) check it through 28 free bits (29 sites), extending the [exact determinant calculation](extensions/krylov/README.md) through 16 bits.
 
 ## Reading the proof
 
