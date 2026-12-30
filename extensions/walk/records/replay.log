@@ -1,0 +1,145 @@
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutPin complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of SpliceArm complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceEigen complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of SpliceTwin complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of SpliceProduct complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCross complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SpliceBound complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCriterion complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceRate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of SpliceSignal complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceInterval complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of FallEnergy complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of FallPair complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of FallWindow complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of FallTest complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of FallSign complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of MomentPower complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of MomentTest complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of MomentPoly complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of MomentSigns complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of MomentCompact complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of MomentInterval complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of MomentPair complete.
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 0.
+Verified 26 declaration types in the replayed kernel environment.
+Kernel replay of CutLocation complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of CutWalsh complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WalkSeed complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of WalkNorm complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of WalkPower complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WalkRatio complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of WalkRate complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WalkPair complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WalkTest complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of WalkPencil complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of WalkInteger complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WalkSigns complete.
+Replayed 36 modules and 393 declaration types. No skipped entries. Checked 54 axiom lists.

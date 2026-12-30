@@ -1,0 +1,14 @@
+n=0 sites=1 steps=0 degree=0 radix_bits=2 positive=1 sha256=4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865
+n=1 sites=2 steps=1 degree=2 radix_bits=14 positive=3 sha256=84552a2d499167dcd89ba671f74b5c1addb2774b049d8aa5fd43827a40642cee
+n=2 sites=3 steps=4 degree=8 radix_bits=52 positive=9 sha256=91901245dac8e93539c45af0984ee16532dee0b9a5ed3f68e4cfc008c91b7b35
+n=3 sites=4 steps=9 degree=18 radix_bits=120 positive=19 sha256=262760ea80dca2602106da3a7a4a1f691e0ec9ce713765ee6623d8525cb76762
+n=4 sites=5 steps=16 degree=32 radix_bits=220 positive=33 sha256=31739068e9f0b2f8543c2bc17a62abe156b1a46a0dfc80190e84fd749ccd6ce9
+n=5 sites=6 steps=25 degree=50 radix_bits=354 positive=51 sha256=ec5a8b3ac5be8ead8aed341e6cd6222d07a214c4dc5a76c6c71fd7e946e0f0bd
+n=6 sites=7 steps=36 degree=72 radix_bits=524 positive=73 sha256=668017c56537fc1e21d581c4de99405821c57ad05a631459de7771ec502335b3
+n=7 sites=8 steps=49 degree=98 radix_bits=729 positive=99 sha256=99a6866a3eea0dab7aea6fbfcff73e00833a6f351ecd26609f447a4a4846ec71
+n=8 sites=9 steps=64 degree=128 radix_bits=972 positive=129 sha256=9f7eeb4704575ae5c182402b1c3c05f39ebc88a53f5b0022bbeedb5254f03d9e
+n=9 sites=10 steps=81 degree=162 radix_bits=1252 positive=163 sha256=220e2f97492df172f5347994519f1cdb4f7c6c247c11f6b38608ae08ba55b5f1
+n=10 sites=11 steps=100 degree=200 radix_bits=1571 positive=201 sha256=6abbffd2814c2c6f7c31af3658e8fc4e056304296cbef13a3b16c6ce63868df5
+n=11 sites=12 steps=121 degree=242 radix_bits=1930 positive=243 sha256=db8f82b25adee9bbe03c59136b6649af5a95493118137e4e89c1a9c80f23e5da
+n=12 sites=13 steps=144 degree=288 radix_bits=2328 positive=289 sha256=d245e4a7e42ebc738df3f7bacc3e28dbf42174ed1cdcb9b2ec06fc1fb16b80e4
+n=13 sites=14 steps=169 degree=338 radix_bits=2766 positive=339 sha256=96b960273d28ac3b16e7d7073569295080ce6695b5684b707ab92a2b4cb3e7e1
