@@ -53,7 +53,7 @@ static i64 sqrt_floor(Big x) {
 }
 static void verify_one(){
     i64 bits=take(),p=take();
-    require(2<=bits && bits<=28,"size outside proof range");
+    require(2<=bits && bits<=30,"size outside proof range");
     require(denom/5<=p && p<=denom,"invalid center");
     const int n=int(bits),m=1<<n;
     Vec w(m);
@@ -85,7 +85,9 @@ static void verify_one(){
     // The auxiliary vector a may be changed freely. It is checked
     // via its exact Walsh transform before drawing any conclusion.
     Vec g(m),a(m),err(m);
-    std::vector<Big> r(m);
+    // The coarse radius also works with denom*err[i] as an upper
+    // bound on r[i]. At the two largest sizes this saves 8 or 16 GiB.
+    std::vector<Big> r(n<=28 ? m : 0);
     Big form=0,err2=0;
     for(int i=0;i<m;++i) {
         Big u=0,v=0,y=0;
@@ -99,8 +101,9 @@ static void verify_one(){
         }
         u+=sign*w[i];v+=(2*prev-1)*sign*w[i];
         g[i]=narrow(u);a[i]=narrow(y);
-        r[i]=mag(p*u+denom*v);
-        err[i]=narrow(ceil_div(r[i],denom));
+        Big residual=mag(p*u+denom*v);
+        if(n<=28) r[i]=residual;
+        err[i]=narrow(ceil_div(residual,denom));
         require(err[i]<(i64(1)<<36),"large residual");
         err2+=Big(err[i])*err[i];
         form+=u*w[i];
@@ -128,7 +131,8 @@ static void verify_one(){
                 a[i]=narrow(Big(a[i])+ceil_div(w[i],4)-z);
                 ++corrected;
             }else{
-                radius=std::max(radius,ceil_div(2*r[i],z));
+                Big upper=n<=28 ? r[i] : Big(denom)*err[i];
+                radius=std::max(radius,ceil_div(2*upper,z));
             }
         }
         if(corrected==0) {

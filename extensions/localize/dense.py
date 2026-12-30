@@ -133,7 +133,7 @@ def main():
         print("Dense integer checks passed for 2 through 7 free bits.")
         def edit(i,value):
             return data[:8*i]+struct.pack("=q",value)+data[8*i+8:]
-        corrupt = [b"",data[:-1],data+b"0",edit(0,29),edit(1,DEN//6),edit(1,DEN),
+        corrupt = [b"",data[:-1],data+b"0",edit(0,31),edit(1,DEN//6),edit(1,DEN),
                    edit(2,0),edit(2,1<<57),edit(2,1),edit(3,1<<55),edit(7,-1)]
         for case in corrupt:
             q = subprocess.run([verify],input=case,capture_output=True)

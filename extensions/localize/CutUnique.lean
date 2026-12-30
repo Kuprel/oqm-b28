@@ -4,7 +4,7 @@ import CutAngle
 # A sufficient test for a unique positive determinant root
 
 The first part applies at any size. The last part instantiates the error
-budget used by the integer implementation for up to 28 bits.
+budget used by the integer implementation for up to 30 bits.
 -/
 set_option autoImplicit false
 set_option maxHeartbeats 1800000
@@ -55,12 +55,12 @@ theorem Angle.refine_radius (h : Angle n c d b w) (hg : 1/2+b ≤ w ⬝ᵥ (dire
   refine le_min (h.width t ht hr) ?_
   linarith [mul_le_mul_of_nonneg_left h₁ (abs_nonneg (t-c))]
 
-theorem certificate28 (hn : n ≤ 28) (hc : 0 < c)
+theorem certificate30 (hn : n ≤ 30) (hc : 0 < c)
     (hd : 0 ≤ d) (hd' : d ≤ 1/100000)
     (hw : ∀ i, 0 < w i) (hu : w ⬝ᵥ w = 1)
     (hg : 1 ≤ w ⬝ᵥ (direction n *ᵥ w))
     (enc : Enclosure c d H w a)
-    (v : Flow (D c n * D c n) w 28 320 (vac n))
+    (v : Flow (D c n * D c n) w 30 320 (vac n))
     (hrow : ∀ i, -(1/10000000 : ℝ) * w i ≤ ((D c n * D c n) *ᵥ w) i)
     (he : 0 ≤ e) (herr : q (D c n) w ≤ e^2) :
     (∃! t : ℝ, 0 < t ∧ (D t n).det = 0) ∧
@@ -69,7 +69,7 @@ theorem certificate28 (hn : n ≤ 28) (hc : 0 < c)
        1/5 ≤ u ⬝ᵥ (direction n *ᵥ u)) := by
   have hθ : Angle n c d (2/5) w := by
     refine angle_of_flow enc hc hw hu (by norm_num) (by norm_num) v hrow ?_
-    have hn₁ : (n:ℝ)+1 ≤ 29 := by exact_mod_cast (show n+1 ≤ 29 by omega)
+    have hn₁ : (n:ℝ)+1 ≤ 31 := by exact_mod_cast (show n+1 ≤ 31 by omega)
     have ha := mul_le_mul hn₁ (pow_le_pow_left₀ hd hd' 2) (sq_nonneg d) (by norm_num)
     have hb := mul_le_mul (add_le_add_left ha (1/10000000 : ℝ)) hn₁
       (by positivity) (by norm_num)

@@ -12,27 +12,42 @@ using Stamp=std::chrono::steady_clock;
 struct Ground {
     const int n, dim, mask;
     int calls=0;
-    Vec w, diagonal, r, p, y;
-    explicit Ground(int n): n(n), dim(1<<n), mask(dim-1),w(dim),diagonal(dim),r(dim),p(dim),y(dim) {
+    Vec w, r, p, y;
+    double table[2][32];
+    explicit Ground(int n): n(n), dim(1<<n), mask(dim-1),w(dim),r(dim),p(dim),y(dim) {
         w[0]=1;
     }
     void set(double t) {
         // H = D^2. Delete the vacuum row and solve with w[vacuum] fixed at 1.
         double c=1+(n+1)*t*t-2*t;
-        for(int i=0;i<dim;++i)
-            diagonal[i]=c+4*(1+t)*__builtin_popcount(i&(mask>>1))+4*t*(i>>(n-1));
+        for(int b=0;b<2;++b)
+            for(int k=0;k<n;++k)
+                table[b][k]=c+4*(1+t)*k+4*t*b;
+    }
+    inline double diagonal(int i) const {
+        return table[i>>(n-1)][__builtin_popcount(i&(mask>>1))];
     }
     void square(double t, const double* __restrict v,double* __restrict out) {
         ++calls;
         const int d=dim;
-        // Applying the first k terms while the block fits in cache
-        int size=std::min(d,1<<13);
-        for(int l=0;l<d;l+=size){
-            for(int i=l;i<l+size;++i) out[i]=diagonal[i]*v[i];
-            for(int k=0;4*(1<<k)<=size;k++)
-                edges(t,k,l,l+size,v,out);
+        // Each output tile is completed in cache. The high-bit
+        // neighbors connect it to contiguous stripes in other tiles.
+        const int block=std::min(d,1<<11);
+        const int start=__builtin_ctz(block);
+        for(int l=0;l<d;l+=block){
+            for(int i=l;i<l+block;++i) out[i]=diagonal(i)*v[i];
+            for(int j=0;j<start-1;++j)edges(t,j,l,l+block,v,out);
+            for(int j=std::max(0,start-1);j<n;++j) {
+                int flip=(3u<<j)&unsigned(mask);
+                int part=j ? 1<<(j-1) : 1;
+                int span=std::min(part,block);
+                for(int u=l;u<l+block;u+=span){
+                    int a=u^flip;
+                    double coeff=2*t+(j && (u&part) ? 4 : 0);
+                    for(int k=0;k<span;++k)out[u+k]-=coeff*v[a+k];
+                }
+            }
         }
-        for(int j=0;j<n;++j)if(4*(1<<j)>size)edges(t,j,0,d,v,out);
         out[0]=0;
     }
     inline void edges(double t,int j,int lo,int hi,const double* __restrict v,double* __restrict out) const {
@@ -60,7 +75,7 @@ struct Ground {
         square(t,w.data(),r.data());
         double error=0;
         for(int i=0;i<dim;++i){
-            r[i]=-r[i];p[i]=r[i]/diagonal[i];error+=p[i]*r[i];
+            r[i]=-r[i];p[i]=r[i]/diagonal(i);error+=p[i]*r[i];
         }
         for(int it=0;it<1600 && error>tolerance*tolerance;++it) {
             square(t,p.data(),y.data());
@@ -71,10 +86,10 @@ struct Ground {
             for(int i=0;i<dim;++i){
                 w[i]+=a*p[i];
                 r[i]-=a*y[i];
-                next+=r[i]*r[i]/diagonal[i];
+                next+=r[i]*r[i]/diagonal(i);
             }
             double b=next/error;
-            for(int i=0;i<dim;++i)p[i]=r[i]/diagonal[i]+b*p[i];
+            for(int i=0;i<dim;++i)p[i]=r[i]/diagonal(i)+b*p[i];
             error=next;
         }
         return error;
@@ -119,7 +134,7 @@ int main(int argc,char**argv) {
     try{
         if(argc<3||argc>4)throw std::invalid_argument("usage: proposal n start [iterations]");
         int n=std::atoi(argv[1]);
-        if(n<2||n>28)throw std::invalid_argument("choose 2 to 28 bits");
+        if(n<2||n>30)throw std::invalid_argument("choose 2 to 30 bits");
         Ground g(n);
         g.propose(std::atof(argv[2]),argc>3?std::atoi(argv[3]):6);
     }catch(const std::exception&e){std::fprintf(stderr,"proposal failed: %s\n",e.what());return 1;}

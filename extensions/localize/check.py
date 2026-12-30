@@ -26,7 +26,7 @@ STATEMENTS = [
     'arc_nonneg', 'Flow.bound', 'weighted_energy', 'arc_bound',
     'Flow.poincare', 'dot_cauchy', 'close_of_projected', 'compare_direction',
     'angle_of_flow', 'Angle.cross', 'Angle.direction_lower', 'Angle.unique',
-    'Angle.refine_radius', 'certificate28', 'Ray.unique', 'single_of_rays',
+    'Angle.refine_radius', 'certificate30', 'Ray.unique', 'single_of_rays',
 ]
 
 

@@ -1,6 +1,6 @@
 # Confining all positive roots by a single test vector
 
-The signed charge on $n$ free bits has exactly one positive determinant root for each $0\le n\le 28$. Here $n+1$ counts the cut sites. For $n=0$ and $1$ the roots are $1$ and $1/\sqrt2$, respectively. The [determinant calculation](../krylov/README.md) previously reached 16 free bits. The method below avoids forming a determinant. The largest calculation used 268,435,456 coordinates.
+The signed charge on $n$ free bits has exactly one positive determinant root for each $0\le n\le 29$. Here $n+1$ counts the cut sites. For $n=0$ and $1$ the roots are $1$ and $1/\sqrt2$, respectively. The [determinant calculation](../krylov/README.md) previously reached 16 free bits. The method below avoids forming a determinant. The largest calculation used 536,870,912 coordinates.
 
 [Integer results](roots.log) · [Lean replay](records/replay.log) · [Axiom lists](records/axioms.txt)
 
@@ -39,6 +39,7 @@ The parameter is $t=1/\alpha-2$. Each row follows from a separate enclosure with
 | 26 | 27 | 0.2439653243824233 | 0.2439653243827725 | 17 |
 | 27 | 28 | 0.2416673902585311 | 0.2416673902590149 | 18 |
 | 28 | 29 | 0.2395082023736304 | 0.2395082023743014 | 20 |
+| 29 | 30 | 0.2374751163139685 | 0.2374751163149009 | 21 |
 
 ## A certificate for every root at a given size
 
@@ -89,8 +90,8 @@ $$
 Hence $m_i\le320(-M_{i,p(i)})w_iw_{p(i)}$ at every nonroot vertex. For any real vector $x$, put $f_i=x_i/w_i$. Summing the squared path estimate from the root to each vertex gives
 $$
 \sum_i w_i^2(f_i-f_0)^2\le
-28\sum_{i\ne0}m_i(f_i-f_{p(i)})^2
-\le 28\cdot320\sum_{i,j}(-M_{ij})w_i w_j(f_i-f_j)^2 .
+30\sum_{i\ne0}m_i(f_i-f_{p(i)})^2
+\le 30\cdot320\sum_{i,j}(-M_{ij})w_i w_j(f_i-f_j)^2 .
 $$
 The [Lean proof](CutTree.lean) uses mass conservation and telescopes the squared difference divided by the depth. It includes both directions of every edge in the last sum. Expanding that sum gives [the identity](CutEnergy.lean)
 $$
@@ -100,7 +101,7 @@ $$
 
 Normalize $w$ to unit length, scaling $a$ by the same factor and the masses by its square. At any root in the coarse interval with $d\le10^{-5}$, take $x=u$. Then $u^\top M u=(n+1)(t-c)^2$. The squared distance to the span of $w$ is at most
 $$
-B=2\cdot28\cdot320\big(29\cdot10^{-10}+10^{-7}\big).
+B=2\cdot30\cdot320\big(31\cdot10^{-10}+10^{-7}\big).
 $$
 Since $u^\top w\ge0$, $\|u-w\|^2\le 2B$. Thus $\sqrt{n+1}\,\|u-w\|\le2/5$. The checker requires $w^\top\Gamma w\ge1$ after normalization. For unit positive kernel vectors $u,v$ at parameters $t,s$ this gives
 $$
@@ -108,16 +109,16 @@ u^\top\Gamma v\ge1-2(2/5)=1/5.
 $$
 Pairing $D(t)-D(s)$ against $u,v$ proves $t=s$. The root is simple as well. The kernel is one-dimensional and its derivative pairing $u^\top\Gamma u$ is positive, so expanding the determinant in an orthonormal basis starting with $u$ gives a nonzero linear term. The Lean conclusion records uniqueness and the positive derivative pairing. This last determinant expansion is a mathematical consequence.
 
-Finally $u^\top\Gamma w\ge3/5>1/2$. The same pairing bounds $|t-c|$ by $2\|D(c)w\|$ for the normalized vector. See [angle_of_flow](CutAngle.lean) and [certificate28](CutUnique.lean).
+Finally $u^\top\Gamma w\ge3/5>1/2$. The same pairing bounds $|t-c|$ by $2\|D(c)w\|$ for the normalized vector. See [angle_of_flow](CutAngle.lean) and [certificate30](CutUnique.lean).
 
 ## Integer implementation
 
-The [proposal](proposal.cpp) uses a preconditioned conjugate gradient solve with the vacuum coordinate fixed and a correction from the signed Rayleigh quotient. Its floating-point results have no authority in the proof. The [verifier](verify.cpp) accepts a native-endian stream consisting of signed 64-bit integers $n,p,w_0,\ldots,w_{2^n-1}$. It checks the length and requires $2\le n\le28$, $T/5\le p\le T$, $T=10^{16}$, $1\le w_i\le2^{56}$ and $\sum_i w_i^2<2^{119}$. Use $c=p/T$.
+The [proposal](proposal.cpp) uses a preconditioned conjugate gradient solve with the vacuum coordinate fixed and a correction from the signed Rayleigh quotient. Its floating-point results have no authority in the proof. The [verifier](verify.cpp) accepts a native-endian stream consisting of signed 64-bit integers $n,p,w_0,\ldots,w_{2^n-1}$. It checks the length and requires $2\le n\le30$, $T/5\le p\le T$, $T=10^{16}$, $1\le w_i\le2^{56}$ and $\sum_i w_i^2<2^{119}$. Use $c=p/T$.
 
 * Compute $r_i=|(TD(c)w)_i|$ and $e_i=\lceil r_i/T\rceil$. A row of $D(c)$ has at most $n+1$ entries, each of magnitude at most 3, on the same vertex and its one-bit neighbors. Checking $3\sum e_j\le10^{-7}w_i$ on that set gives the row inequality for $M$. Check the slope before normalization against $\sum_i w_i^2$.
 * The initial correction $a_i$ is the sum over flips in $\Gamma w$ with an extra factor $2x_j-1$. A Walsh transform followed by reversed prefix parity indexing gives the unnormalized transform $b=2^{n/2}Fa$. Put $k=\lfloor\sqrt{2^{n+64}}\rfloor$. Round $b_i 2^{32}/k$ upward for nonnegative $b_i$, using $k+1$ for negative $b_i$. This bounds $(Fa)_i$ from above and $z_i$ from below. When a lower bound is too small the verifier adjusts the proposed correction and restarts the transform. No partially adjusted pass is accepted.
-* If the lower bounds $\ell_i$ all exceed or equal $w_i/16$, the coarse numerator is $1+\max_i\lceil 2r_i/\ell_i\rceil$. The refined numerator also allows $1+\lceil 2T(\lfloor\|e\|\rfloor+1)/\lfloor\|w\|\rfloor\rceil$. The added unit makes each reported endpoint strict.
-* All large products use signed 128-bit arithmetic with overflow traps enabled. Subtree masses are bounded by the checked total mass. Each signed direction entry has magnitude at most $29\cdot2^{56}$, and each scaled residual is less than $2^{117}$. Partial sums of the slope are checked below $2^{125}$ after each addition of magnitude below $2^{117}$. Each $e_i<2^{36}$, so $\sum e_i^2<2^{100}$. Every correction entry is checked below $2^{62}$ in magnitude, keeping the transform below $2^{90}$ and its shifted numerator below $2^{122}$. Each square root is checked against both adjacent squares. The bit permutation uses 32-bit unsigned operations.
+* If the lower bounds $\ell_i$ all exceed or equal $w_i/16$, the coarse numerator is $1+\max_i\lceil 2r_i/\ell_i\rceil$. For $n=29,30$ we use the upper bound $T e_i$ in place of $r_i$ so the verifier can discard the exact residuals. The refined numerator also allows $1+\lceil 2T(\lfloor\|e\|\rfloor+1)/\lfloor\|w\|\rfloor\rceil$. The added unit makes each reported endpoint strict.
+* All large products use signed 128-bit arithmetic with overflow traps enabled. Subtree masses are bounded by the checked total mass. Each signed direction entry has magnitude at most $31\cdot2^{56}$, and each scaled residual is less than $2^{117}$. Partial sums of the slope are checked below $2^{125}$ after each addition of magnitude below $2^{117}$. Each $e_i<2^{36}$, so $\sum e_i^2<2^{102}$. Every correction entry is checked below $2^{62}$ in magnitude, keeping the transform below $2^{92}$ and its shifted numerator below $2^{124}$. Each square root is checked against both adjacent squares. The bit permutation uses 32-bit unsigned operations.
 
 ## Reproduction
 
@@ -126,14 +127,14 @@ From the project root, [build the pinned Lean dependencies](../../README.md#veri
 ~~~sh
 nice -n 19 lake env python3 -B extensions/localize/check.py
 nice -n 19 python3 -B extensions/localize/dense.py
-nice -n 19 python3 -B extensions/localize/cross.py
+nice -n 19 python3 -B extensions/localize/cross.py --last 29
 ~~~
 
 The [small tests](dense.py) form the integer matrices by the original block recursion, evaluate the reflection directly and check rejection of malformed inputs. The [comparison](cross.py) checks strict containment in all 15 overlapping determinant intervals and strict ordering of the new intervals. The [independent Lean replay](records/replay.log) covers 117 declaration types across eight modules with no skipped entries. All 44 [audited theorems](records/axioms.txt) depend only on `propext`, `Classical.choice` and `Quot.sound`.
 
-To generate new proposals and check every size, use a 64-bit Linux environment with GCC supporting signed 128-bit integers. The final size requires about 16 GiB of vector storage plus overhead. Choose a smaller last size for a faster run. The exact endpoints can vary slightly with floating-point compilation.
+To generate new proposals and check every size, use a 64-bit Linux environment with GCC supporting signed 128-bit integers. The final size requires about 24 GiB of vector storage plus overhead. Choose a smaller last size for a faster run. The exact endpoints can vary slightly with floating-point compilation.
 
 ~~~sh
-nice -n 19 bash extensions/localize/assay.sh 2 28 > /tmp/b28-localize.log
-nice -n 19 python3 -B extensions/localize/cross.py /tmp/b28-localize.log
+nice -n 19 bash extensions/localize/assay.sh 2 29 > /tmp/b30-localize.log
+nice -n 19 python3 -B extensions/localize/cross.py /tmp/b30-localize.log --last 29
 ~~~
