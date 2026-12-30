@@ -5,7 +5,7 @@ Let $p$ be the least coupling in $[0,1/2]$ at which the limiting energy density 
 > For every integer $n\ge0$ there exist an integer $m>n$ and a rational $0<r<1$ such that
 > $$P_n(t)<0\quad\text{on }[1/(2(n+1)),r],\qquad P_m(t)>0\quad\text{on }[r,1].$$
 
-Each proposed pair can be checked using just two integer polynomials on rational intervals. The statement for **all** $n$ is open. The [finite calculation](records/coefficients.log) gives witnesses for $0\le n\le7$ with $m=n+1$. This calculation is separate from the general Lean proof.
+Each proposed pair can be checked using just two integer polynomials on rational intervals. The statement for **all** $n$ is open. The [finite calculation](records/coefficients.log) gives witnesses for $0\le n\le8$ with $m=n+1$. This calculation is separate from the general Lean proof.
 
 ## The polynomial
 
@@ -57,7 +57,7 @@ nice -n 10 lake env python3 -B extensions/momentsum/check.py
 The separate [calculation](finite.py) uses Python and python-flint. A small run can end at any earlier size.
 
 ~~~sh
-nice -n 10 python3 -B extensions/momentsum/finite.py --last 8 > /tmp/b28-coefficients.log
+nice -n 10 python3 -B extensions/momentsum/finite.py --last 9 > /tmp/b28-coefficients.log
 cmp extensions/momentsum/records/coefficients.log /tmp/b28-coefficients.log
 ~~~
 
