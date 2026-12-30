@@ -34,11 +34,12 @@ struct Ring {
     vector<unsigned char> weight;
     vector<Id> edges;
     explicit Ring(int length) : n(length) {
-        check(3 <= n && n <= 30, "size");
-        const Id end = Id(1) << n;
+        check(3 <= n && n <= 32, "size");
+        const uint64_t end = uint64_t(1) << n;
         const Id empty = std::numeric_limits<Id>::max();
         vector<Id> lookup(end/2, empty), rep;
-        for (Id x=1; x<end; ++x) {
+        for (uint64_t k=1; k<end; ++k) {
+            const Id x=static_cast<Id>(k);
             if (!__builtin_parity(x) || lookup[x/2] != empty) continue;
             Id y=x;
             do {
@@ -71,7 +72,7 @@ struct Ring {
     int propose(int h, vector<double> &x) const {
         double t=double(h)/D;
         vector<double> older=x;
-        double d[31]={}, scale[31]={};
+        double d[33]={}, scale[33]={};
         for (int k=1;k<=n;++k) {
             d[k]=4*(1+t)*k;
             scale[k]=0.95/(d[k]+n*t*t);
@@ -105,7 +106,7 @@ struct Ring {
     }
 
     // Check H-ne^2 I with e=h/D. The products D (H-ne^2 I) v
-    // use only integers. Each row has at most 30 terms in either sum.
+    // use only integers. Each row has at most 32 terms in either sum.
     Bound certify(int h, const vector<double> &x) const {
         check(h>=START && h<=850, "parameter range");
         vector<I> v(m);
@@ -135,7 +136,7 @@ struct Ring {
 static void run(int n) {
     Ring R(n);
     vector<double> v(R.m,1.);
-    int a=START, step=(n<=18 ? 16 : n<=21 ? 12 : n<=24 ? 8 : n<=27 ? 6 : 5);
+    int a=START, step=(n<=18 ? 16 : n<=21 ? 12 : n<=24 ? 8 : n<=27 ? 6 : n<=30 ? 5 : 4);
     int passes=0, iters=0;
     I margin=I(1)<<60;
     int b=a+step;
@@ -143,7 +144,12 @@ static void run(int n) {
     iters+=R.propose(b,v);
     Bound u=R.certify(b,v);
     for (;;) {
-        step=std::min(24,(step*11+5)/10);
+        if (n<=30) {
+            step=std::min(24,(step*11+5)/10);
+        } else {
+            static constexpr int steps[] = {5,5,6,6,7,7,8,9,10,11,12,14,16,18,21};
+            step = passes < 15 ? steps[passes] : 24;
+        }
         int c=b+step;
         iters+=R.propose(c,v);
         Bound w=R.certify(c,v);

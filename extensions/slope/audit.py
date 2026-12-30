@@ -48,6 +48,6 @@ if __name__ == "__main__":
         raise RuntimeError("Assertions are required")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("log", type=Path, nargs="?", default=Path(__file__).with_name("verification.log"))
-    parser.add_argument("--last", type=int, default=30)
+    parser.add_argument("--last", type=int, default=31)
     args = parser.parse_args()
     check(args.log, args.last)
