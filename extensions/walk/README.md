@@ -78,7 +78,7 @@ The radix exceeds twice this bound. Each coefficient is therefore determined uni
 
 ## A faster exact calculation
 
-The [GMP implementation](packed.cpp) checks all 2,045 coefficients through 15 sites ($0\le n\le 14$). Each is strictly positive. [The digests](records/packed.log) agree with the separate calculation above at every shared length.
+The [GMP implementation](packed.cpp) checks all 2,496 coefficients through 16 sites ($0\le n\le 15$). Each is strictly positive. [The digests](records/packed.log) agree with the separate calculation above at every shared length.
 
 For a short comparison, build with a C++17 compiler and GMP development headers. The [driver](packed.py) uses Python 3.9 or later with NumPy.
 
@@ -89,7 +89,7 @@ nice -n 10 python3 -B packed.py /tmp/b28-packed --last 9 > /tmp/b28-short.log
 head -n 10 records/packed.log | cmp - /tmp/b28-short.log
 ~~~
 
-For the full run use `--last 14` and compare against all of `records/packed.log`. The largest rows need several gigabytes of memory. Each row can be checked separately by setting `--first` and `--last` to the same $n$.
+For the full run use `--last 15` and compare against all of `records/packed.log`. The largest rows need several gigabytes of memory. Each row can be checked separately by setting `--first` and `--last` to the same $n$.
 
 ### Recurrence and radix
 
