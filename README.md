@@ -31,6 +31,7 @@ This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8
 * The [positive-root test](extensions/localize/README.md) gives a sufficient condition for the signed cut determinant to have exactly one positive root. Lean verifies the criterion. [Integer calculations](extensions/localize/roots.log) check it through 28 free bits (29 sites), extending the [exact determinant calculation](extensions/krylov/README.md) through 16 bits.
 * If a second transition exists, [a whole interval of couplings](extensions/descent/README.md) must have negative energy response on every sufficiently long cut, even for nearly minimizing trial vectors. [The resulting test](extensions/descent/FallTest.lean) only asks for trials at rational couplings and allows a different sequence of lengths for each coupling and tolerance.
 * [An inverse matrix comparison](extensions/green/README.md) bounds the scaled periodic energies at two couplings. The Lean implication works at all sizes under its matrix hypotheses. The [exact polynomial tests](extensions/green/verification.log) cover 3 through 16 sites and the full open parameter range.
+* On 3 through 30 sites, a [secant test](extensions/slope/README.md) gives strict increase of $2E_N/\alpha^2$ in $t=1/\alpha-2$ for $0.129\le t\le0.174$. Lean verifies the implication from the integer inequalities. The numerical check covers 300 intervals.
 
 ## Reading the proof
 
