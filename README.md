@@ -41,6 +41,8 @@ The [determinant criterion](extensions/roots/README.md) identifies the first zer
 
 ## Verify the proofs
 
+This branch fixes a collision between two generated Lean module names on case-insensitive file systems. It also reads UTF-8 source files consistently across platforms. The [source tests](extensions/below/test_sources.py) cover name collisions, CRLF line endings and detection of modified inputs. Start a fresh work directory when switching from the tagged release.
+
 Use the pinned Lean 4.38.0-rc2 and [Mathlib revision](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). From the project root on Linux, these three quick checks need only the usual hash utility and Python 3.11 or newer.
 
 ~~~sh

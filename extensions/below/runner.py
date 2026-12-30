@@ -21,9 +21,9 @@ def env_for(work):
 
 
 def launch(command, folder, env, record):
-    result = subprocess.run(command, cwd=folder, env=env, text=True,
+    result = subprocess.run(command, cwd=folder, env=env, text=True, encoding="utf-8",
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    record.write_text(result.stdout)
+    record.write_text(result.stdout, encoding="utf-8", newline="\n")
     if result.returncode or re.search(r"\berror:|\bsorryAx\b", result.stdout, re.I):
         raise RuntimeError(f"Failed with code {result.returncode}, see {record}\n" +
                            result.stdout[-1600:])
@@ -33,7 +33,7 @@ def launch(command, folder, env, record):
 def available_memory():
     path = Path("/proc/meminfo")
     if path.exists():
-        m = re.search(r"MemAvailable:\s+(\d+)", path.read_text())
+        m = re.search(r"MemAvailable:\s+(\d+)", path.read_text(encoding="utf-8"))
         if m:
             return int(m[1]) / 1048576
     return float("inf")
@@ -92,7 +92,7 @@ class Run:
         jobs = {}
         start = time.monotonic()
         log = self.log / (label + ".tsv")
-        with ThreadPoolExecutor(max_workers=self.jobs) as pool, log.open("a") as report:
+        with ThreadPoolExecutor(max_workers=self.jobs) as pool, log.open("a", encoding="utf-8", newline="\n") as report:
             while todo or jobs:
                 if jobs:
                     ready, _ = wait(jobs, timeout=3, return_when=FIRST_COMPLETED)
@@ -107,7 +107,7 @@ class Run:
                 limit = self.jobs
                 control = self.work / "workers"
                 if control.is_file():
-                    limit = min(limit, max(1, int(control.read_text())))
+                    limit = min(limit, max(1, int(control.read_text(encoding="utf-8"))))
                 if self.reserve and jobs:
                     new = sum(time.monotonic() - born < 25 for name, born in jobs.values())
                     limit = min(limit, len(jobs) + max(0, int(

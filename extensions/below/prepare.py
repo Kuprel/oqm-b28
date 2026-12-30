@@ -26,7 +26,7 @@ def under(root, relative):
 
 
 def read_list(name):
-    return json.loads((HERE / (name + ".json")).read_text())
+    return json.loads((HERE / (name + ".json")).read_text(encoding="utf-8"))
 
 
 def module(path):
@@ -39,6 +39,8 @@ def module(path):
 def required_sources(root, work):
     """Expand the batched tests and the existing coefficient specializations."""
     sources = read_list("sources")
+    if len({key.casefold() for key in sources}) != len(sources):
+        raise ValueError("Module names must be unique on case-insensitive file systems")
     dest = work / "src"
     dest.mkdir(exist_ok=True)
     ext = root / "extensions"
@@ -51,7 +53,7 @@ def required_sources(root, work):
 
     batches = set()
     for item in sorted({p for p, _, _ in sources.values() if p.startswith('batches/')}):
-        text = under(HERE, item).read_text()
+        text = under(HERE, item).read_text(encoding="utf-8")
         body = re.split(r"^-- begin module (\w+)\n", text, flags=re.MULTILINE)
         if body.pop(0) or len(body) % 2:
             raise ValueError(f"Bad batch layout in {item}")
@@ -59,7 +61,7 @@ def required_sources(root, work):
             if key in batches or sources[key][0] != item:
                 raise ValueError(f"Inconsistent batch index for {key}")
             batches.add(key)
-            (dest / (key + ".lean")).write_text(raw)
+            (dest / (key + ".lean")).write_text(raw, encoding="utf-8", newline="\n")
     graph = {}
     for key, (path, expected, _) in sources.items():
         if not re.fullmatch(r'\w+', key):
@@ -70,10 +72,11 @@ def required_sources(root, work):
                 raise ValueError(f"Missing batch {key}")
         elif path != "generate":
             parent = root if path.startswith('extensions/') else HERE
-            target.write_bytes(under(parent, path).read_bytes())
+            # Git can check out CRLF even when the committed source uses LF.
+            target.write_bytes(under(parent, path).read_bytes().replace(b"\r\n", b"\n"))
         if digest(target) != expected:
             raise ValueError(f"Lean source mismatch for {key}")
-        imports = re.findall(r"^import ([\w.]+)", target.read_text(), re.MULTILINE)
+        imports = re.findall(r"^import ([\w.]+)", target.read_text(encoding="utf-8"), re.MULTILINE)
         deps = [p for p in imports if p in sources]
         if any(d not in graph for d in deps):
             raise ValueError(f"Unexpected dependency order at {key}")

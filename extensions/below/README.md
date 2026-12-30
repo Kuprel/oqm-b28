@@ -42,6 +42,8 @@ $$
 
 ## Reproduce the proof
 
+To check the sources without a Lean build, run `python -B extensions/below/check.py --sources-only` from the repository root with Python 3.11 or later. This also works with CRLF checkouts. The generator writes UTF-8 with LF endings and keeps `InsetEndPositivity` distinct from `InsetEndpoint` on case-insensitive file systems. Use a fresh work directory after changing verifier versions. The [regression tests](test_sources.py) run with `python -B extensions/below/test_sources.py`.
+
 Run from the B28 root after [building the pinned Lean library](../../README.md#verify-the-proofs). The verifier uses Python 3.11 or later, NumPy and python-flint. The data preparation was tested with Python 3.12.3, NumPy 2.5.4 and python-flint 0.9.0. Use a 64-bit system with ample memory and about 50 GiB of free temporary space.
 
 ~~~sh

@@ -65,7 +65,7 @@ def vacuum(s, x):
 class Inputs:
     def __init__(self, folder):
         self.folder = folder
-        self.info = json.loads((folder / 'format.json').read_text())
+        self.info = json.loads((folder / 'format.json').read_text(encoding="utf-8"))
 
     def get(self, key):
         shape, width, shift = self.info[key]

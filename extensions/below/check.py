@@ -19,7 +19,7 @@ EXPECTED = "[propext, Classical.choice, Quot.sound]"
 
 def audit(root, work, env, name):
     source = HERE / (name + ".lean")
-    keys = re.findall(r"^#print axioms (\S+)$", source.read_text(), re.M)
+    keys = re.findall(r"^#print axioms (\S+)$", source.read_text(encoding="utf-8"), re.M)
     if not keys or len(keys) != len(set(keys)):
         raise ValueError("Incomplete name list")
     text = runner.launch(["lean", "-j1", str(source)], root, env, work / "log" / name)
@@ -53,7 +53,7 @@ def report(work, names):
     stats = Counter()
     for name in names:
         path = work / "log" / (name + ".replay")
-        text = path.read_text()
+        text = path.read_text(encoding="utf-8")
         m = re.search(r"Distinct constants (\d+)\. Unsafe or partial entries (\d+)\.", text)
         v = re.search(r"Verified (\d+) declaration types in the replayed kernel environment", text)
         if not m or not v or int(v[1]) + int(m[2]) != int(m[1]) or f"Kernel replay of {name} complete." not in text:
@@ -66,7 +66,7 @@ def report(work, names):
         stats["skipped"] += int(m[2])
     msg = (f"Replayed {stats['modules']} modules and verified {stats['declarations']} "
            f"declaration types. Unsafe or partial entries {stats['skipped']}.")
-    (work / "log" / "summary.txt").write_text(msg + "\n")
+    (work / "log" / "summary.txt").write_text(msg + "\n", encoding="utf-8", newline="\n")
     print(msg, flush=True)
     return stats
 
@@ -76,7 +76,7 @@ def previous(work, graph, replay):
     record = work / "log" / ("replay.tsv" if replay else "build.tsv")
     keys = set()
     if record.exists():
-        for row in record.read_text().splitlines():
+        for row in record.read_text(encoding="utf-8").splitlines():
             name, elapsed = row.split("\t")
             if name not in graph or name in keys or float(elapsed) < 0:
                 raise ValueError(f"Invalid build record for {name}")
@@ -85,7 +85,7 @@ def previous(work, graph, replay):
             if not (work / "out" / (name + ".olean")).is_file():
                 raise ValueError(f"Missing object file for {name}")
             if replay:
-                log = (work / "log" / (name + ".replay")).read_text()
+                log = (work / "log" / (name + ".replay")).read_text(encoding="utf-8")
                 if f"Kernel replay of {name} complete." not in log:
                     raise ValueError(f"Missing replay for {name}")
             keys.add(name)
@@ -102,7 +102,7 @@ def run(root, work, args):
     for name in ("sources.json", "witness.json", "tables.json"):
         h.update((HERE / name).read_bytes())
     h.update((root / "lean-toolchain").read_bytes())
-    if args.resume and marker.read_text().strip() != h.hexdigest():
+    if args.resume and marker.read_text(encoding="utf-8").strip() != h.hexdigest():
         raise ValueError("The proof inputs or toolchain changed. Use a fresh work directory.")
     graph = prepare.required_sources(root, work)
     if len(graph) != 3101 or list(graph)[-1] != "InsetWaveResult":
@@ -115,10 +115,10 @@ def run(root, work, args):
         prepare.verify_data(data)
     else:
         prepare.prepare_data(data)
-        marker.write_text(h.hexdigest() + "\n")
+        marker.write_text(h.hexdigest() + "\n", encoding="utf-8", newline="\n")
     if args.inputs_only:
         return
-    print(subprocess.check_output(["lean", "--version"], text=True).strip(), flush=True)
+    print(subprocess.check_output(["lean", "--version"], text=True, encoding="utf-8").strip(), flush=True)
     check = runner.Run(root, work, graph, args.jobs, args.reserve)
     check.phase(False, previous(work, graph, False))
     conclusion(root, work, check.env, "B28Quantitative", "Audit")

@@ -4,7 +4,7 @@ import re
 import sys
 
 def source(root, part, short):
-    return (root/part/f"Renewal{short}.lean").read_text()
+    return (root/part/f"Renewal{short}.lean").read_text(encoding="utf-8")
 
 
 def part(text, start, stop):
@@ -25,7 +25,7 @@ def variants(ext):
     def add(name):
         if name in sources:
             return
-        text = paths[name].read_text()
+        text = paths[name].read_text(encoding="utf-8")
         if name == "Thirds":
             text = text.replace("import RenewalFitted","import RenewalTreePoint")
         if name == "TreePoint":
@@ -55,7 +55,7 @@ def write(ext, dest):
     out=variants(ext)
     dest.mkdir(parents=True,exist_ok=True)
     for name,text in out.items():
-        (dest/(name+".lean")).write_text(text)
+        (dest/(name+".lean")).write_text(text, encoding="utf-8", newline="\n")
     return list(out)
 
 if __name__=="__main__":

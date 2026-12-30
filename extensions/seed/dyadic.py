@@ -112,7 +112,7 @@ theorem {code}_positive : 0 < {code}.tally {n} := by
 end Theory.KitaevCut.Inset.Machine.Dyadic
 """
     target = out / ("InsetSeed"+name+"Data.lean")
-    target.write_text(text)
+    target.write_text(text, encoding="utf-8", newline="\n")
     print(directory, n, "states,", n*n, "active entries, numerator", total, flush=True)
     return target
 
