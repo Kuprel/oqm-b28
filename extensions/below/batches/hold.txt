@@ -1,0 +1,592 @@
+-- begin module InsetHoldL0AData
+import InsetHoldTest
+import InsetRelayGL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hL0A : Metal.Hold where
+  P := metalRows% "tiles/L0AP.bin" size 1872 count 26
+  Q := metalRows% "tiles/L0AQ.bin" size 1872 count 26
+  D := metalRows% "tiles/L0AD.bin" size 1872 count 26
+  E := metalRows% "tiles/L0AE.bin" size 1872 count 26
+  X := fun d => if d then metalRows% "tiles/L0AX1.bin" size 1872 count 26 else metalRows% "tiles/L0AX0.bin" size 1872 count 26
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL0APass
+import InsetHoldL0AData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneL0Ainput0 : KitaevCheck.every (fun j => (hL0A.input 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Ainput24 : KitaevCheck.every (fun j => (hL0A.input 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL0Azero0 : KitaevCheck.every (fun j => (hL0A.walk rGL0.A 26 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Azero24 : KitaevCheck.every (fun j => (hL0A.walk rGL0.A 26 false) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL0Aone0 : KitaevCheck.every (fun j => (hL0A.walk rGL0.A 26 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Aone24 : KitaevCheck.every (fun j => (hL0A.walk rGL0.A 26 true) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL0Acombined0 : KitaevCheck.every (fun j => (hL0A.combine rGL0.A 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Acombined24 : KitaevCheck.every (fun j => (hL0A.combine rGL0.A 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL0Ainitial0 : KitaevCheck.every (fun j => (hL0A.initial 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Ainitial24 : KitaevCheck.every (fun j => (hL0A.initial 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL0Afinal0 : KitaevCheck.every (fun j => (hL0A.final 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Afinal24 : KitaevCheck.every (fun j => (hL0A.final 26) (j+24)) 2 = true := by decide +kernel
+
+theorem goodL0A : hL0A.Checked rGL0.A 26 where
+  input := Guard.complete (hL0A.input 26) 26 (Guard.join (hL0A.input 26) 0 24 2 doneL0Ainput0 doneL0Ainput24)
+  zero := Guard.complete (hL0A.walk rGL0.A 26 false) 26 (Guard.join (hL0A.walk rGL0.A 26 false) 0 24 2 doneL0Azero0 doneL0Azero24)
+  one := Guard.complete (hL0A.walk rGL0.A 26 true) 26 (Guard.join (hL0A.walk rGL0.A 26 true) 0 24 2 doneL0Aone0 doneL0Aone24)
+  combined := Guard.complete (hL0A.combine rGL0.A 26) 26 (Guard.join (hL0A.combine rGL0.A 26) 0 24 2 doneL0Acombined0 doneL0Acombined24)
+  initial := Guard.complete (hL0A.initial 26) 26 (Guard.join (hL0A.initial 26) 0 24 2 doneL0Ainitial0 doneL0Ainitial24)
+  final := Guard.complete (hL0A.final 26) 26 (Guard.join (hL0A.final 26) 0 24 2 doneL0Afinal0 doneL0Afinal24)
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR0AData
+import InsetHoldTest
+import InsetRelayGR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hR0A : Metal.Hold where
+  P := metalRows% "tiles/R0AP.bin" size 2736 count 38
+  Q := metalRows% "tiles/R0AQ.bin" size 2736 count 38
+  D := metalRows% "tiles/R0AD.bin" size 2736 count 38
+  E := metalRows% "tiles/R0AE.bin" size 2736 count 38
+  X := fun d => if d then metalRows% "tiles/R0AX1.bin" size 2736 count 38 else metalRows% "tiles/R0AX0.bin" size 2736 count 38
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR0APass
+import InsetHoldR0AData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneR0Ainput0 : KitaevCheck.every (fun j => (hR0A.input 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Ainput24 : KitaevCheck.every (fun j => (hR0A.input 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR0Azero0 : KitaevCheck.every (fun j => (hR0A.walk rGR0.A 38 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Azero24 : KitaevCheck.every (fun j => (hR0A.walk rGR0.A 38 false) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR0Aone0 : KitaevCheck.every (fun j => (hR0A.walk rGR0.A 38 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Aone24 : KitaevCheck.every (fun j => (hR0A.walk rGR0.A 38 true) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR0Acombined0 : KitaevCheck.every (fun j => (hR0A.combine rGR0.A 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Acombined24 : KitaevCheck.every (fun j => (hR0A.combine rGR0.A 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR0Ainitial0 : KitaevCheck.every (fun j => (hR0A.initial 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Ainitial24 : KitaevCheck.every (fun j => (hR0A.initial 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR0Afinal0 : KitaevCheck.every (fun j => (hR0A.final 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Afinal24 : KitaevCheck.every (fun j => (hR0A.final 38) (j+24)) 14 = true := by decide +kernel
+
+theorem goodR0A : hR0A.Checked rGR0.A 38 where
+  input := Guard.complete (hR0A.input 38) 38 (Guard.join (hR0A.input 38) 0 24 14 doneR0Ainput0 doneR0Ainput24)
+  zero := Guard.complete (hR0A.walk rGR0.A 38 false) 38 (Guard.join (hR0A.walk rGR0.A 38 false) 0 24 14 doneR0Azero0 doneR0Azero24)
+  one := Guard.complete (hR0A.walk rGR0.A 38 true) 38 (Guard.join (hR0A.walk rGR0.A 38 true) 0 24 14 doneR0Aone0 doneR0Aone24)
+  combined := Guard.complete (hR0A.combine rGR0.A 38) 38 (Guard.join (hR0A.combine rGR0.A 38) 0 24 14 doneR0Acombined0 doneR0Acombined24)
+  initial := Guard.complete (hR0A.initial 38) 38 (Guard.join (hR0A.initial 38) 0 24 14 doneR0Ainitial0 doneR0Ainitial24)
+  final := Guard.complete (hR0A.final 38) 38 (Guard.join (hR0A.final 38) 0 24 14 doneR0Afinal0 doneR0Afinal24)
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL0BData
+import InsetHoldTest
+import InsetRelayGL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hL0B : Metal.Hold where
+  P := metalRows% "tiles/L0BP.bin" size 8208 count 114
+  Q := metalRows% "tiles/L0BQ.bin" size 8208 count 114
+  D := metalRows% "tiles/L0BD.bin" size 8208 count 114
+  E := metalRows% "tiles/L0BE.bin" size 8208 count 114
+  X := fun d => if d then metalRows% "tiles/L0BX1.bin" size 8208 count 114 else metalRows% "tiles/L0BX0.bin" size 8208 count 114
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL0BPass
+import InsetHoldL0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneL0Binput0 : KitaevCheck.every (fun j => (hL0B.input 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Binput24 : KitaevCheck.every (fun j => (hL0B.input 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Binput48 : KitaevCheck.every (fun j => (hL0B.input 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Binput72 : KitaevCheck.every (fun j => (hL0B.input 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Binput96 : KitaevCheck.every (fun j => (hL0B.input 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL0Bzero0 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Bzero24 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 false) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Bzero48 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 false) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Bzero72 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 false) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Bzero96 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 false) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL0Bone0 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Bone24 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 true) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Bone48 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 true) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Bone72 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 true) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Bone96 : KitaevCheck.every (fun j => (hL0B.walk rGL0.B 114 true) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL0Bcombined0 : KitaevCheck.every (fun j => (hL0B.combine rGL0.B 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Bcombined24 : KitaevCheck.every (fun j => (hL0B.combine rGL0.B 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Bcombined48 : KitaevCheck.every (fun j => (hL0B.combine rGL0.B 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Bcombined72 : KitaevCheck.every (fun j => (hL0B.combine rGL0.B 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Bcombined96 : KitaevCheck.every (fun j => (hL0B.combine rGL0.B 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL0Binitial0 : KitaevCheck.every (fun j => (hL0B.initial 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Binitial24 : KitaevCheck.every (fun j => (hL0B.initial 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Binitial48 : KitaevCheck.every (fun j => (hL0B.initial 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Binitial72 : KitaevCheck.every (fun j => (hL0B.initial 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Binitial96 : KitaevCheck.every (fun j => (hL0B.initial 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL0Bfinal0 : KitaevCheck.every (fun j => (hL0B.final 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL0Bfinal24 : KitaevCheck.every (fun j => (hL0B.final 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL0Bfinal48 : KitaevCheck.every (fun j => (hL0B.final 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL0Bfinal72 : KitaevCheck.every (fun j => (hL0B.final 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL0Bfinal96 : KitaevCheck.every (fun j => (hL0B.final 114) (j+96)) 18 = true := by decide +kernel
+
+theorem goodL0B : hL0B.Checked rGL0.B 114 where
+  input := Guard.complete (hL0B.input 114) 114 (Guard.join (hL0B.input 114) 0 48 66 (Guard.join (hL0B.input 114) 0 24 24 doneL0Binput0 doneL0Binput24) (Guard.join (hL0B.input 114) 48 24 42 doneL0Binput48 (Guard.join (hL0B.input 114) 72 24 18 doneL0Binput72 doneL0Binput96)))
+  zero := Guard.complete (hL0B.walk rGL0.B 114 false) 114 (Guard.join (hL0B.walk rGL0.B 114 false) 0 48 66 (Guard.join (hL0B.walk rGL0.B 114 false) 0 24 24 doneL0Bzero0 doneL0Bzero24) (Guard.join (hL0B.walk rGL0.B 114 false) 48 24 42 doneL0Bzero48 (Guard.join (hL0B.walk rGL0.B 114 false) 72 24 18 doneL0Bzero72 doneL0Bzero96)))
+  one := Guard.complete (hL0B.walk rGL0.B 114 true) 114 (Guard.join (hL0B.walk rGL0.B 114 true) 0 48 66 (Guard.join (hL0B.walk rGL0.B 114 true) 0 24 24 doneL0Bone0 doneL0Bone24) (Guard.join (hL0B.walk rGL0.B 114 true) 48 24 42 doneL0Bone48 (Guard.join (hL0B.walk rGL0.B 114 true) 72 24 18 doneL0Bone72 doneL0Bone96)))
+  combined := Guard.complete (hL0B.combine rGL0.B 114) 114 (Guard.join (hL0B.combine rGL0.B 114) 0 48 66 (Guard.join (hL0B.combine rGL0.B 114) 0 24 24 doneL0Bcombined0 doneL0Bcombined24) (Guard.join (hL0B.combine rGL0.B 114) 48 24 42 doneL0Bcombined48 (Guard.join (hL0B.combine rGL0.B 114) 72 24 18 doneL0Bcombined72 doneL0Bcombined96)))
+  initial := Guard.complete (hL0B.initial 114) 114 (Guard.join (hL0B.initial 114) 0 48 66 (Guard.join (hL0B.initial 114) 0 24 24 doneL0Binitial0 doneL0Binitial24) (Guard.join (hL0B.initial 114) 48 24 42 doneL0Binitial48 (Guard.join (hL0B.initial 114) 72 24 18 doneL0Binitial72 doneL0Binitial96)))
+  final := Guard.complete (hL0B.final 114) 114 (Guard.join (hL0B.final 114) 0 48 66 (Guard.join (hL0B.final 114) 0 24 24 doneL0Bfinal0 doneL0Bfinal24) (Guard.join (hL0B.final 114) 48 24 42 doneL0Bfinal48 (Guard.join (hL0B.final 114) 72 24 18 doneL0Bfinal72 doneL0Bfinal96)))
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR0BData
+import InsetHoldTest
+import InsetRelayGR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hR0B : Metal.Hold where
+  P := metalRows% "tiles/R0BP.bin" size 6336 count 88
+  Q := metalRows% "tiles/R0BQ.bin" size 6336 count 88
+  D := metalRows% "tiles/R0BD.bin" size 6336 count 88
+  E := metalRows% "tiles/R0BE.bin" size 6336 count 88
+  X := fun d => if d then metalRows% "tiles/R0BX1.bin" size 6336 count 88 else metalRows% "tiles/R0BX0.bin" size 6336 count 88
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR0BPass
+import InsetHoldR0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneR0Binput0 : KitaevCheck.every (fun j => (hR0B.input 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Binput24 : KitaevCheck.every (fun j => (hR0B.input 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Binput48 : KitaevCheck.every (fun j => (hR0B.input 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Binput72 : KitaevCheck.every (fun j => (hR0B.input 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR0Bzero0 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Bzero24 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 false) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Bzero48 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 false) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Bzero72 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 false) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR0Bone0 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Bone24 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 true) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Bone48 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 true) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Bone72 : KitaevCheck.every (fun j => (hR0B.walk rGR0.B 88 true) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR0Bcombined0 : KitaevCheck.every (fun j => (hR0B.combine rGR0.B 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Bcombined24 : KitaevCheck.every (fun j => (hR0B.combine rGR0.B 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Bcombined48 : KitaevCheck.every (fun j => (hR0B.combine rGR0.B 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Bcombined72 : KitaevCheck.every (fun j => (hR0B.combine rGR0.B 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR0Binitial0 : KitaevCheck.every (fun j => (hR0B.initial 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Binitial24 : KitaevCheck.every (fun j => (hR0B.initial 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Binitial48 : KitaevCheck.every (fun j => (hR0B.initial 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Binitial72 : KitaevCheck.every (fun j => (hR0B.initial 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR0Bfinal0 : KitaevCheck.every (fun j => (hR0B.final 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR0Bfinal24 : KitaevCheck.every (fun j => (hR0B.final 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR0Bfinal48 : KitaevCheck.every (fun j => (hR0B.final 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR0Bfinal72 : KitaevCheck.every (fun j => (hR0B.final 88) (j+72)) 16 = true := by decide +kernel
+
+theorem goodR0B : hR0B.Checked rGR0.B 88 where
+  input := Guard.complete (hR0B.input 88) 88 (Guard.join (hR0B.input 88) 0 48 40 (Guard.join (hR0B.input 88) 0 24 24 doneR0Binput0 doneR0Binput24) (Guard.join (hR0B.input 88) 48 24 16 doneR0Binput48 doneR0Binput72))
+  zero := Guard.complete (hR0B.walk rGR0.B 88 false) 88 (Guard.join (hR0B.walk rGR0.B 88 false) 0 48 40 (Guard.join (hR0B.walk rGR0.B 88 false) 0 24 24 doneR0Bzero0 doneR0Bzero24) (Guard.join (hR0B.walk rGR0.B 88 false) 48 24 16 doneR0Bzero48 doneR0Bzero72))
+  one := Guard.complete (hR0B.walk rGR0.B 88 true) 88 (Guard.join (hR0B.walk rGR0.B 88 true) 0 48 40 (Guard.join (hR0B.walk rGR0.B 88 true) 0 24 24 doneR0Bone0 doneR0Bone24) (Guard.join (hR0B.walk rGR0.B 88 true) 48 24 16 doneR0Bone48 doneR0Bone72))
+  combined := Guard.complete (hR0B.combine rGR0.B 88) 88 (Guard.join (hR0B.combine rGR0.B 88) 0 48 40 (Guard.join (hR0B.combine rGR0.B 88) 0 24 24 doneR0Bcombined0 doneR0Bcombined24) (Guard.join (hR0B.combine rGR0.B 88) 48 24 16 doneR0Bcombined48 doneR0Bcombined72))
+  initial := Guard.complete (hR0B.initial 88) 88 (Guard.join (hR0B.initial 88) 0 48 40 (Guard.join (hR0B.initial 88) 0 24 24 doneR0Binitial0 doneR0Binitial24) (Guard.join (hR0B.initial 88) 48 24 16 doneR0Binitial48 doneR0Binitial72))
+  final := Guard.complete (hR0B.final 88) 88 (Guard.join (hR0B.final 88) 0 48 40 (Guard.join (hR0B.final 88) 0 24 24 doneR0Bfinal0 doneR0Bfinal24) (Guard.join (hR0B.final 88) 48 24 16 doneR0Bfinal48 doneR0Bfinal72))
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL1AData
+import InsetHoldTest
+import InsetRelayGL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hL1A : Metal.Hold where
+  P := metalRows% "tiles/L1AP.bin" size 1872 count 26
+  Q := metalRows% "tiles/L1AQ.bin" size 1872 count 26
+  D := metalRows% "tiles/L1AD.bin" size 1872 count 26
+  E := metalRows% "tiles/L1AE.bin" size 1872 count 26
+  X := fun d => if d then metalRows% "tiles/L1AX1.bin" size 1872 count 26 else metalRows% "tiles/L1AX0.bin" size 1872 count 26
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL1APass
+import InsetHoldL1AData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneL1Ainput0 : KitaevCheck.every (fun j => (hL1A.input 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Ainput24 : KitaevCheck.every (fun j => (hL1A.input 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL1Azero0 : KitaevCheck.every (fun j => (hL1A.walk rGL1.A 26 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Azero24 : KitaevCheck.every (fun j => (hL1A.walk rGL1.A 26 false) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL1Aone0 : KitaevCheck.every (fun j => (hL1A.walk rGL1.A 26 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Aone24 : KitaevCheck.every (fun j => (hL1A.walk rGL1.A 26 true) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL1Acombined0 : KitaevCheck.every (fun j => (hL1A.combine rGL1.A 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Acombined24 : KitaevCheck.every (fun j => (hL1A.combine rGL1.A 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL1Ainitial0 : KitaevCheck.every (fun j => (hL1A.initial 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Ainitial24 : KitaevCheck.every (fun j => (hL1A.initial 26) (j+24)) 2 = true := by decide +kernel
+
+theorem doneL1Afinal0 : KitaevCheck.every (fun j => (hL1A.final 26) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Afinal24 : KitaevCheck.every (fun j => (hL1A.final 26) (j+24)) 2 = true := by decide +kernel
+
+theorem goodL1A : hL1A.Checked rGL1.A 26 where
+  input := Guard.complete (hL1A.input 26) 26 (Guard.join (hL1A.input 26) 0 24 2 doneL1Ainput0 doneL1Ainput24)
+  zero := Guard.complete (hL1A.walk rGL1.A 26 false) 26 (Guard.join (hL1A.walk rGL1.A 26 false) 0 24 2 doneL1Azero0 doneL1Azero24)
+  one := Guard.complete (hL1A.walk rGL1.A 26 true) 26 (Guard.join (hL1A.walk rGL1.A 26 true) 0 24 2 doneL1Aone0 doneL1Aone24)
+  combined := Guard.complete (hL1A.combine rGL1.A 26) 26 (Guard.join (hL1A.combine rGL1.A 26) 0 24 2 doneL1Acombined0 doneL1Acombined24)
+  initial := Guard.complete (hL1A.initial 26) 26 (Guard.join (hL1A.initial 26) 0 24 2 doneL1Ainitial0 doneL1Ainitial24)
+  final := Guard.complete (hL1A.final 26) 26 (Guard.join (hL1A.final 26) 0 24 2 doneL1Afinal0 doneL1Afinal24)
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR1AData
+import InsetHoldTest
+import InsetRelayGR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hR1A : Metal.Hold where
+  P := metalRows% "tiles/R1AP.bin" size 2736 count 38
+  Q := metalRows% "tiles/R1AQ.bin" size 2736 count 38
+  D := metalRows% "tiles/R1AD.bin" size 2736 count 38
+  E := metalRows% "tiles/R1AE.bin" size 2736 count 38
+  X := fun d => if d then metalRows% "tiles/R1AX1.bin" size 2736 count 38 else metalRows% "tiles/R1AX0.bin" size 2736 count 38
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR1APass
+import InsetHoldR1AData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneR1Ainput0 : KitaevCheck.every (fun j => (hR1A.input 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Ainput24 : KitaevCheck.every (fun j => (hR1A.input 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR1Azero0 : KitaevCheck.every (fun j => (hR1A.walk rGR1.A 38 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Azero24 : KitaevCheck.every (fun j => (hR1A.walk rGR1.A 38 false) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR1Aone0 : KitaevCheck.every (fun j => (hR1A.walk rGR1.A 38 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Aone24 : KitaevCheck.every (fun j => (hR1A.walk rGR1.A 38 true) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR1Acombined0 : KitaevCheck.every (fun j => (hR1A.combine rGR1.A 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Acombined24 : KitaevCheck.every (fun j => (hR1A.combine rGR1.A 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR1Ainitial0 : KitaevCheck.every (fun j => (hR1A.initial 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Ainitial24 : KitaevCheck.every (fun j => (hR1A.initial 38) (j+24)) 14 = true := by decide +kernel
+
+theorem doneR1Afinal0 : KitaevCheck.every (fun j => (hR1A.final 38) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Afinal24 : KitaevCheck.every (fun j => (hR1A.final 38) (j+24)) 14 = true := by decide +kernel
+
+theorem goodR1A : hR1A.Checked rGR1.A 38 where
+  input := Guard.complete (hR1A.input 38) 38 (Guard.join (hR1A.input 38) 0 24 14 doneR1Ainput0 doneR1Ainput24)
+  zero := Guard.complete (hR1A.walk rGR1.A 38 false) 38 (Guard.join (hR1A.walk rGR1.A 38 false) 0 24 14 doneR1Azero0 doneR1Azero24)
+  one := Guard.complete (hR1A.walk rGR1.A 38 true) 38 (Guard.join (hR1A.walk rGR1.A 38 true) 0 24 14 doneR1Aone0 doneR1Aone24)
+  combined := Guard.complete (hR1A.combine rGR1.A 38) 38 (Guard.join (hR1A.combine rGR1.A 38) 0 24 14 doneR1Acombined0 doneR1Acombined24)
+  initial := Guard.complete (hR1A.initial 38) 38 (Guard.join (hR1A.initial 38) 0 24 14 doneR1Ainitial0 doneR1Ainitial24)
+  final := Guard.complete (hR1A.final 38) 38 (Guard.join (hR1A.final 38) 0 24 14 doneR1Afinal0 doneR1Afinal24)
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL1BData
+import InsetHoldTest
+import InsetRelayGL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hL1B : Metal.Hold where
+  P := metalRows% "tiles/L1BP.bin" size 8208 count 114
+  Q := metalRows% "tiles/L1BQ.bin" size 8208 count 114
+  D := metalRows% "tiles/L1BD.bin" size 8208 count 114
+  E := metalRows% "tiles/L1BE.bin" size 8208 count 114
+  X := fun d => if d then metalRows% "tiles/L1BX1.bin" size 8208 count 114 else metalRows% "tiles/L1BX0.bin" size 8208 count 114
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldL1BPass
+import InsetHoldL1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneL1Binput0 : KitaevCheck.every (fun j => (hL1B.input 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Binput24 : KitaevCheck.every (fun j => (hL1B.input 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Binput48 : KitaevCheck.every (fun j => (hL1B.input 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Binput72 : KitaevCheck.every (fun j => (hL1B.input 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Binput96 : KitaevCheck.every (fun j => (hL1B.input 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL1Bzero0 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Bzero24 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 false) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Bzero48 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 false) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Bzero72 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 false) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Bzero96 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 false) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL1Bone0 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Bone24 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 true) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Bone48 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 true) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Bone72 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 true) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Bone96 : KitaevCheck.every (fun j => (hL1B.walk rGL1.B 114 true) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL1Bcombined0 : KitaevCheck.every (fun j => (hL1B.combine rGL1.B 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Bcombined24 : KitaevCheck.every (fun j => (hL1B.combine rGL1.B 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Bcombined48 : KitaevCheck.every (fun j => (hL1B.combine rGL1.B 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Bcombined72 : KitaevCheck.every (fun j => (hL1B.combine rGL1.B 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Bcombined96 : KitaevCheck.every (fun j => (hL1B.combine rGL1.B 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL1Binitial0 : KitaevCheck.every (fun j => (hL1B.initial 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Binitial24 : KitaevCheck.every (fun j => (hL1B.initial 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Binitial48 : KitaevCheck.every (fun j => (hL1B.initial 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Binitial72 : KitaevCheck.every (fun j => (hL1B.initial 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Binitial96 : KitaevCheck.every (fun j => (hL1B.initial 114) (j+96)) 18 = true := by decide +kernel
+
+theorem doneL1Bfinal0 : KitaevCheck.every (fun j => (hL1B.final 114) (j+0)) 24 = true := by decide +kernel
+
+theorem doneL1Bfinal24 : KitaevCheck.every (fun j => (hL1B.final 114) (j+24)) 24 = true := by decide +kernel
+
+theorem doneL1Bfinal48 : KitaevCheck.every (fun j => (hL1B.final 114) (j+48)) 24 = true := by decide +kernel
+
+theorem doneL1Bfinal72 : KitaevCheck.every (fun j => (hL1B.final 114) (j+72)) 24 = true := by decide +kernel
+
+theorem doneL1Bfinal96 : KitaevCheck.every (fun j => (hL1B.final 114) (j+96)) 18 = true := by decide +kernel
+
+theorem goodL1B : hL1B.Checked rGL1.B 114 where
+  input := Guard.complete (hL1B.input 114) 114 (Guard.join (hL1B.input 114) 0 48 66 (Guard.join (hL1B.input 114) 0 24 24 doneL1Binput0 doneL1Binput24) (Guard.join (hL1B.input 114) 48 24 42 doneL1Binput48 (Guard.join (hL1B.input 114) 72 24 18 doneL1Binput72 doneL1Binput96)))
+  zero := Guard.complete (hL1B.walk rGL1.B 114 false) 114 (Guard.join (hL1B.walk rGL1.B 114 false) 0 48 66 (Guard.join (hL1B.walk rGL1.B 114 false) 0 24 24 doneL1Bzero0 doneL1Bzero24) (Guard.join (hL1B.walk rGL1.B 114 false) 48 24 42 doneL1Bzero48 (Guard.join (hL1B.walk rGL1.B 114 false) 72 24 18 doneL1Bzero72 doneL1Bzero96)))
+  one := Guard.complete (hL1B.walk rGL1.B 114 true) 114 (Guard.join (hL1B.walk rGL1.B 114 true) 0 48 66 (Guard.join (hL1B.walk rGL1.B 114 true) 0 24 24 doneL1Bone0 doneL1Bone24) (Guard.join (hL1B.walk rGL1.B 114 true) 48 24 42 doneL1Bone48 (Guard.join (hL1B.walk rGL1.B 114 true) 72 24 18 doneL1Bone72 doneL1Bone96)))
+  combined := Guard.complete (hL1B.combine rGL1.B 114) 114 (Guard.join (hL1B.combine rGL1.B 114) 0 48 66 (Guard.join (hL1B.combine rGL1.B 114) 0 24 24 doneL1Bcombined0 doneL1Bcombined24) (Guard.join (hL1B.combine rGL1.B 114) 48 24 42 doneL1Bcombined48 (Guard.join (hL1B.combine rGL1.B 114) 72 24 18 doneL1Bcombined72 doneL1Bcombined96)))
+  initial := Guard.complete (hL1B.initial 114) 114 (Guard.join (hL1B.initial 114) 0 48 66 (Guard.join (hL1B.initial 114) 0 24 24 doneL1Binitial0 doneL1Binitial24) (Guard.join (hL1B.initial 114) 48 24 42 doneL1Binitial48 (Guard.join (hL1B.initial 114) 72 24 18 doneL1Binitial72 doneL1Binitial96)))
+  final := Guard.complete (hL1B.final 114) 114 (Guard.join (hL1B.final 114) 0 48 66 (Guard.join (hL1B.final 114) 0 24 24 doneL1Bfinal0 doneL1Bfinal24) (Guard.join (hL1B.final 114) 48 24 42 doneL1Bfinal48 (Guard.join (hL1B.final 114) 72 24 18 doneL1Bfinal72 doneL1Bfinal96)))
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR1BData
+import InsetHoldTest
+import InsetRelayGR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+def hR1B : Metal.Hold where
+  P := metalRows% "tiles/R1BP.bin" size 6336 count 88
+  Q := metalRows% "tiles/R1BQ.bin" size 6336 count 88
+  D := metalRows% "tiles/R1BD.bin" size 6336 count 88
+  E := metalRows% "tiles/R1BE.bin" size 6336 count 88
+  X := fun d => if d then metalRows% "tiles/R1BX1.bin" size 6336 count 88 else metalRows% "tiles/R1BX0.bin" size 6336 count 88
+
+end Theory.KitaevCut.Inset.Machine.Iron.Flows
+-- begin module InsetHoldR1BPass
+import InsetHoldR1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Flows
+
+theorem doneR1Binput0 : KitaevCheck.every (fun j => (hR1B.input 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Binput24 : KitaevCheck.every (fun j => (hR1B.input 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Binput48 : KitaevCheck.every (fun j => (hR1B.input 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Binput72 : KitaevCheck.every (fun j => (hR1B.input 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR1Bzero0 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 false) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Bzero24 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 false) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Bzero48 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 false) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Bzero72 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 false) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR1Bone0 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 true) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Bone24 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 true) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Bone48 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 true) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Bone72 : KitaevCheck.every (fun j => (hR1B.walk rGR1.B 88 true) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR1Bcombined0 : KitaevCheck.every (fun j => (hR1B.combine rGR1.B 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Bcombined24 : KitaevCheck.every (fun j => (hR1B.combine rGR1.B 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Bcombined48 : KitaevCheck.every (fun j => (hR1B.combine rGR1.B 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Bcombined72 : KitaevCheck.every (fun j => (hR1B.combine rGR1.B 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR1Binitial0 : KitaevCheck.every (fun j => (hR1B.initial 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Binitial24 : KitaevCheck.every (fun j => (hR1B.initial 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Binitial48 : KitaevCheck.every (fun j => (hR1B.initial 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Binitial72 : KitaevCheck.every (fun j => (hR1B.initial 88) (j+72)) 16 = true := by decide +kernel
+
+theorem doneR1Bfinal0 : KitaevCheck.every (fun j => (hR1B.final 88) (j+0)) 24 = true := by decide +kernel
+
+theorem doneR1Bfinal24 : KitaevCheck.every (fun j => (hR1B.final 88) (j+24)) 24 = true := by decide +kernel
+
+theorem doneR1Bfinal48 : KitaevCheck.every (fun j => (hR1B.final 88) (j+48)) 24 = true := by decide +kernel
+
+theorem doneR1Bfinal72 : KitaevCheck.every (fun j => (hR1B.final 88) (j+72)) 16 = true := by decide +kernel
+
+theorem goodR1B : hR1B.Checked rGR1.B 88 where
+  input := Guard.complete (hR1B.input 88) 88 (Guard.join (hR1B.input 88) 0 48 40 (Guard.join (hR1B.input 88) 0 24 24 doneR1Binput0 doneR1Binput24) (Guard.join (hR1B.input 88) 48 24 16 doneR1Binput48 doneR1Binput72))
+  zero := Guard.complete (hR1B.walk rGR1.B 88 false) 88 (Guard.join (hR1B.walk rGR1.B 88 false) 0 48 40 (Guard.join (hR1B.walk rGR1.B 88 false) 0 24 24 doneR1Bzero0 doneR1Bzero24) (Guard.join (hR1B.walk rGR1.B 88 false) 48 24 16 doneR1Bzero48 doneR1Bzero72))
+  one := Guard.complete (hR1B.walk rGR1.B 88 true) 88 (Guard.join (hR1B.walk rGR1.B 88 true) 0 48 40 (Guard.join (hR1B.walk rGR1.B 88 true) 0 24 24 doneR1Bone0 doneR1Bone24) (Guard.join (hR1B.walk rGR1.B 88 true) 48 24 16 doneR1Bone48 doneR1Bone72))
+  combined := Guard.complete (hR1B.combine rGR1.B 88) 88 (Guard.join (hR1B.combine rGR1.B 88) 0 48 40 (Guard.join (hR1B.combine rGR1.B 88) 0 24 24 doneR1Bcombined0 doneR1Bcombined24) (Guard.join (hR1B.combine rGR1.B 88) 48 24 16 doneR1Bcombined48 doneR1Bcombined72))
+  initial := Guard.complete (hR1B.initial 88) 88 (Guard.join (hR1B.initial 88) 0 48 40 (Guard.join (hR1B.initial 88) 0 24 24 doneR1Binitial0 doneR1Binitial24) (Guard.join (hR1B.initial 88) 48 24 16 doneR1Binitial48 doneR1Binitial72))
+  final := Guard.complete (hR1B.final 88) 88 (Guard.join (hR1B.final 88) 0 48 40 (Guard.join (hR1B.final 88) 0 24 24 doneR1Bfinal0 doneR1Bfinal24) (Guard.join (hR1B.final 88) 48 24 16 doneR1Bfinal48 doneR1Bfinal72))
+end Theory.KitaevCut.Inset.Machine.Iron.Flows

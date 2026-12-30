@@ -1,0 +1,94 @@
+-- begin module InsetShellInput0
+import InsetShellReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Shell
+
+def l0 : Side where
+  unit := 36452135383936794624
+  scale := 2796508872289245000559245341901673898764995067406871391890238760258839217691988470733595917773228968015554727887680647342658327717317329244526995645986104604667985898590417823978232278135291047471040303276006662885325187983916748740967445014106253748127554945992298767337522929298033438488568791040
+  vacuum := 25
+  seed := fun i => ((guardRows% "base/0lb.bin" size 1 count 26) i : ℤ)
+  odd := fun i => (guardRows% "base/0lodd.bin" size 1 count 26) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "base/0l1.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127) else (fun i j => ((guardRows% "base/0l0.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127)
+  gram := fun i j => ((guardRows% "base/0lg.bin" size 160 count 676) (i*26+j) : ℤ) - 2^1279
+  weight := fun i j => ((guardRows% "base/0lwt.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127
+  diag := (guardRows% "base/0ld.bin" size 8 count 26)
+  axis := (guardRows% "base/0laxis.bin" size 4 count 26)
+
+def r0 : Side where
+  unit := 72904270767873589248
+  scale := 56289436234916997322570105913203398173405679559004216993742308680222147612406482991849435284903266181636343394342814062253229904623928022885781194035303254830131204094570450424123269567426852906015320935511539334028226876078162405050765989586013515370047344760868593108598409187242817878119515431120740868086784118216458240
+  vacuum := 0
+  seed := fun i => ((guardRows% "base/0rb.bin" size 1 count 38) i : ℤ)
+  odd := fun i => (guardRows% "base/0rodd.bin" size 1 count 38) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "base/0r1.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127) else (fun i j => ((guardRows% "base/0r0.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127)
+  gram := fun i j => ((guardRows% "base/0rg.bin" size 160 count 1444) (i*38+j) : ℤ) - 2^1279
+  weight := fun i j => ((guardRows% "base/0rwt.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127
+  diag := (guardRows% "base/0rd.bin" size 8 count 38)
+  axis := (guardRows% "base/0raxis.bin" size 4 count 38)
+
+def input0 : Data where
+  left := l0
+  right := r0
+  unit := 2135223974462919337205723031996159879321080668850127961693142706959381131679528376830485362158346860584015127294597877967204804934659915438769873496689738086608421813901367549807558971921341737356672167802883027732375073385506691678533084329178113465823069603933853782443496966250415129028564176959164476423183909220513301221321697835734778099187375670527053058446238867625258348882896946038087765943274274397131492839975835479866968969209446400
+  primary := fun i j => (shellGrid% "base/0prim.bin" size 208) (i*26+j)
+  other := fun i j => (shellGrid% "base/0other.bin" size 208) (i*38+j)
+  column := fun i j => (shellGrid% "base/0cols.bin" size 20) (i*38+j)
+  index := fun i j => (guardRows% "base/0idx.bin" size 2 count 988) (i*38+j)
+  place := fun o i =>
+    let k := if o then (guardRows% "base/0odd.bin" size 2 count 492) i else (guardRows% "base/0even.bin" size 2 count 496) i
+    (k/38,k%38)
+  correction := (guardRows% "base/0D.bin" size 17360 count 492)
+
+end Theory.KitaevCut.Inset.Machine.Shell
+-- begin module InsetShellInput1
+import InsetShellReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Shell
+
+def l1 : Side where
+  unit := 729583139634020352
+  scale := 17209387082080260983186570253901029912956620659879064619677272142773328418858385295926073148606015252057789580129164524263282079018992328354698173952928562730026642121897723233931185281693065828729496455136499529253144916536071106548143109338650837326276346351717189942152931129410736619520
+  vacuum := 25
+  seed := fun i => ((guardRows% "base/1lb.bin" size 1 count 26) i : ℤ)
+  odd := fun i => (guardRows% "base/1lodd.bin" size 1 count 26) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "base/1l1.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127) else (fun i j => ((guardRows% "base/1l0.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127)
+  gram := fun i j => ((guardRows% "base/1lg.bin" size 160 count 676) (i*26+j) : ℤ) - 2^1279
+  weight := fun i j => ((guardRows% "base/1lwt.bin" size 16 count 676) (i*26+j) : ℤ) - 2^127
+  diag := (guardRows% "base/1ld.bin" size 8 count 26)
+  axis := (guardRows% "base/1laxis.bin" size 4 count 26)
+
+def r1 : Side where
+  unit := 1459166279268040704
+  scale := 283449142039335871367735347556251135015794555058354819652421934892033705505953030949238298740391575510447937443736455550984502888226561809399143139684027577492552303390670950325607910758960952375831093348780843974830643150800225574424313806934294586254076538426033883851645265112338571072047145663606407823360
+  vacuum := 0
+  seed := fun i => ((guardRows% "base/1rb.bin" size 1 count 38) i : ℤ)
+  odd := fun i => (guardRows% "base/1rodd.bin" size 1 count 38) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "base/1r1.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127) else (fun i j => ((guardRows% "base/1r0.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127)
+  gram := fun i j => ((guardRows% "base/1rg.bin" size 160 count 1444) (i*38+j) : ℤ) - 2^1279
+  weight := fun i j => ((guardRows% "base/1rwt.bin" size 16 count 1444) (i*38+j) : ℤ) - 2^127
+  diag := (guardRows% "base/1rd.bin" size 8 count 38)
+  axis := (guardRows% "base/1raxis.bin" size 4 count 38)
+
+def input1 : Data where
+  left := l1
+  right := r1
+  unit := 321437194971892874978343078195150662939014137197779578461862961682914182672034649431888302862404045189184659293478302811436867813520949811196304174090001558418714210198757832727285698126797346835744514822134396906602339637618881210521145080435844516845276569466272552518178424885329487313264536059039952703608855919906396818436935091054688387380234373492871433192646506160197341664052801206890592568213025033961294466493343334400
+  primary := fun i j => (shellGrid% "base/1prim.bin" size 208) (i*26+j)
+  other := fun i j => (shellGrid% "base/1other.bin" size 208) (i*38+j)
+  column := fun i j => (shellGrid% "base/1cols.bin" size 20) (i*38+j)
+  index := fun i j => (guardRows% "base/1idx.bin" size 2 count 988) (i*38+j)
+  place := fun o i =>
+    let k := if o then (guardRows% "base/1odd.bin" size 2 count 492) i else (guardRows% "base/1even.bin" size 2 count 496) i
+    (k/38,k%38)
+  correction := (guardRows% "base/1D.bin" size 17360 count 492)
+
+end Theory.KitaevCut.Inset.Machine.Shell

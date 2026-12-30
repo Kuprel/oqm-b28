@@ -1,0 +1,78 @@
+-- begin module InsetLightInput1
+import InsetShellReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Light
+open Shell
+
+def l1 : Side where
+  unit := 729583139634020352
+  scale := 17331404763909361401111809312911761588802869144253207006220118970895732417008068280658956983774896670182997020864510309158717158409351632741801813305287266055543147945198932203595033649522256913340137233813902092472349223923123158921751666729680798907918485693885880395911564316681175040
+  vacuum := 25
+  seed := fun i => ((guardRows% "values/l1b.bin" size 1 count 26) i : ℤ)
+  odd := fun i => (guardRows% "values/l1odd.bin" size 1 count 26) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "values/l11.bin" size 8 count 676) (i*26+j):ℤ) - 2^63) else (fun i j => ((guardRows% "values/l10.bin" size 8 count 676) (i*26+j):ℤ) - 2^63)
+  gram := fun i j => ((guardRows% "values/l1g.bin" size 121 count 676) (i*26+j):ℤ) - 2^967
+  weight := fun i j => ((guardRows% "values/l1Y.bin" size 11 count 676) (i*26+j):ℤ) - 2^87
+  diag := (guardRows% "values/l1d.bin" size 8 count 26)
+  axis := (guardRows% "values/l1axis.bin" size 4 count 26)
+
+def z1 : Rect := fun i j => ((guardRows% "values/l1Z.bin" size 11 count 676) (i*26+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Light
+-- begin module InsetLightData
+import InsetOddRaw
+import InsetLightInput1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Light
+open Shell
+
+open Machine.Odd
+def pieces : Pieces where
+  pot := fun i j => ((guardRows% "values/odd_pot.bin" size 12 count 2704) (i*52+j):ℤ) - 2^95
+  root := fun i j => ((guardRows% "values/odd_root.bin" size 18 count 4108) (i*79+j):ℤ) - 2^143
+  left := fun i j => ((guardRows% "values/odd_left.bin" size 18 count 4108) (i*79+j):ℤ) - 2^143
+  right := fun i j => ((guardRows% "values/odd_right.bin" size 18 count 4108) (i*79+j):ℤ) - 2^143
+  init := fun i j => ((guardRows% "values/odd_init.bin" size 18 count 1352) (i*26+j):ℤ) - 2^143
+  rP := fun i j => ((guardRows% "values/odd_rP.bin" size 29 count 4108) (i*79+j):ℤ) - 2^231
+  lQ := fun i j => ((guardRows% "values/odd_lQ.bin" size 29 count 4108) (i*79+j):ℤ) - 2^231
+  vQ := fun i j => ((guardRows% "values/odd_vQ.bin" size 29 count 4108) (i*79+j):ℤ) - 2^231
+  iP := fun i j => ((guardRows% "values/odd_iP.bin" size 29 count 1352) (i*26+j):ℤ) - 2^231
+  bulk := fun i j => ((guardRows% "values/odd_bulk.bin" size 46 count 6241) (i*79+j):ℤ) - 2^367
+  bound := fun i j => ((guardRows% "values/odd_bound.bin" size 46 count 676) (i*26+j):ℤ) - 2^367
+  fbulk := fun i j => ((guardRows% "values/odd_fbulk.bin" size 11 count 6241) (i*79+j):ℤ) - 2^87
+  fbound := fun i j => ((guardRows% "values/odd_fbound.bin" size 11 count 676) (i*26+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Light
+-- begin module InsetLightInput0
+import InsetShellReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Light
+open Shell
+
+def l0 : Side where
+  unit := 36452135383936794624
+  scale := 441936151425945679182901435912974357627218832309731904721897296350434416091283585378105185094860808326950023626582049969603254285249049212076416934925929982136272004241218256502674340582660154792351130794531908717505463993160859615043672154766011028915730376270034501038071749706185478685444632739840
+  vacuum := 25
+  seed := fun i => ((guardRows% "values/l0b.bin" size 1 count 26) i : ℤ)
+  odd := fun i => (guardRows% "values/l0odd.bin" size 1 count 26) i == 1
+  trans := fun t => if t then (fun i j => ((guardRows% "values/l01.bin" size 9 count 676) (i*26+j):ℤ) - 2^71) else (fun i j => ((guardRows% "values/l00.bin" size 9 count 676) (i*26+j):ℤ) - 2^71)
+  gram := fun i j => ((guardRows% "values/l0g.bin" size 126 count 676) (i*26+j):ℤ) - 2^1007
+  weight := fun i j => ((guardRows% "values/l0Y.bin" size 11 count 676) (i*26+j):ℤ) - 2^87
+  diag := (guardRows% "values/l0d.bin" size 8 count 26)
+  axis := (guardRows% "values/l0axis.bin" size 4 count 26)
+
+def z0 : Rect := fun i j => ((guardRows% "values/l0Z.bin" size 11 count 676) (i*26+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Light

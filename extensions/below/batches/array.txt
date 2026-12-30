@@ -1,0 +1,76 @@
+-- begin module InsetArrayMatch01
+import InsetArrayMatch
+import InsetMetal01Base
+import InsetIronUnitL0BData
+import InsetIronUnitR0SData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fuel
+
+open Tables
+
+theorem match01 : b01.Matches unitL0B unitR0S 270 38 1000 where
+  cost := Guard.complete (fun i => decide (b01.D i = unitL0B.D i)) 270 (by decide +kernel)
+  form := Guard.complete (b01.rescale unitR0S 38 1000) 77 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fuel
+-- begin module InsetArrayMatch00
+import InsetArrayMatch
+import InsetMetal00Base
+import InsetIronUnitR0BData
+import InsetIronUnitL0SData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fuel
+
+open Tables
+
+theorem match00 : b00.Matches unitR0B unitL0S 278 26 307 where
+  cost := Guard.complete (fun i => decide (b00.D i = unitR0B.D i)) 278 (by decide +kernel)
+  form := Guard.complete (b00.rescale unitL0S 26 307) 53 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fuel
+-- begin module InsetArrayMatch11
+import InsetArrayMatch
+import InsetMetal11Base
+import InsetIronUnitL1BData
+import InsetIronUnitR1SData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fuel
+
+open Tables
+
+theorem match11 : b11.Matches unitL1B unitR1S 270 38 1000 where
+  cost := Guard.complete (fun i => decide (b11.D i = unitL1B.D i)) 270 (by decide +kernel)
+  form := Guard.complete (b11.rescale unitR1S 38 1000) 77 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fuel
+-- begin module InsetArrayMatch10
+import InsetArrayMatch
+import InsetMetal10Base
+import InsetIronUnitR1BData
+import InsetIronUnitL1SData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fuel
+
+open Tables
+
+theorem match10 : b10.Matches unitR1B unitL1S 278 26 299 where
+  cost := Guard.complete (fun i => decide (b10.D i = unitR1B.D i)) 278 (by decide +kernel)
+  form := Guard.complete (b10.rescale unitL1S 26 299) 53 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fuel

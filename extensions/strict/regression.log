@@ -1,0 +1,8 @@
+Checked 8128 word and multiplier pairs at 81/80
+Checked 8128 word and multiplier pairs at 4053/4000
+Checked rank updates, factors and corrupted inputs at 10 sizes.
+
+Radius 1.0125 parity 1 inputs 10 largest difference 4.575984036137015e-11
+Radius 1.0125 parity -1 inputs 10 largest difference 3.19362314371574e-11
+Radius 1.01325 parity 1 inputs 10 largest difference 1.8425705405888948e-11
+Radius 1.01325 parity -1 inputs 10 largest difference 3.268141313128581e-11

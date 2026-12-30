@@ -1,0 +1,820 @@
+-- begin module InsetCovecove0AP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def cove0AP00000 : Nat → Nat := metalRows% "tiles/cove0AP00000.bin" size 37800 count 525
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCovecove0CP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def cove0CP00000 : Nat → Nat := metalRows% "tiles/cove0CP00000.bin" size 37800 count 525
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Base
+import InsetCoveTest
+import InsetMist0Base
+import InsetMistL0Base
+import InsetMistR0Base
+import InsetMetalF01MP00000
+import InsetMetalF01GP00000
+import InsetMetalF00MP00000
+import InsetMetalF00GP00000
+import InsetCovecove0AP00000
+import InsetCovecove0CP00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+def cove0A : Guard.Rows := fun i => cove0AP00000 i
+def cove0C : Guard.Rows := fun i => cove0CP00000 i
+
+def cove0 : Cove where
+  A := cove0A
+  C := cove0C
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Read00000
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0read0 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+0)) 50 = true := by decide +kernel
+
+theorem coveChecked0read50 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+50)) 50 = true := by decide +kernel
+
+theorem coveChecked0read100 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+100)) 50 = true := by decide +kernel
+
+theorem coveChecked0read150 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+150)) 50 = true := by decide +kernel
+
+theorem coveChecked0read200 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+200)) 50 = true := by decide +kernel
+
+theorem coveChecked0read250 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+250)) 50 = true := by decide +kernel
+
+theorem coveChecked0read300 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+300)) 50 = true := by decide +kernel
+
+theorem coveChecked0read350 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+350)) 50 = true := by decide +kernel
+
+theorem coveChecked0read400 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+400)) 50 = true := by decide +kernel
+
+theorem coveChecked0read450 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+450)) 50 = true := by decide +kernel
+
+theorem coveChecked0read500 : KitaevCheck.every (fun i => (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) (i+500)) 25 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00000
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square0 : KitaevCheck.every (fun i => (cove0.square 525) (i+0)) 5 = true := by decide +kernel
+
+theorem coveChecked0square5 : KitaevCheck.every (fun i => (cove0.square 525) (i+5)) 5 = true := by decide +kernel
+
+theorem coveChecked0square10 : KitaevCheck.every (fun i => (cove0.square 525) (i+10)) 5 = true := by decide +kernel
+
+theorem coveChecked0square15 : KitaevCheck.every (fun i => (cove0.square 525) (i+15)) 5 = true := by decide +kernel
+
+theorem coveChecked0square20 : KitaevCheck.every (fun i => (cove0.square 525) (i+20)) 5 = true := by decide +kernel
+
+theorem coveChecked0square25 : KitaevCheck.every (fun i => (cove0.square 525) (i+25)) 5 = true := by decide +kernel
+
+theorem coveChecked0square30 : KitaevCheck.every (fun i => (cove0.square 525) (i+30)) 5 = true := by decide +kernel
+
+theorem coveChecked0square35 : KitaevCheck.every (fun i => (cove0.square 525) (i+35)) 5 = true := by decide +kernel
+
+theorem coveChecked0square40 : KitaevCheck.every (fun i => (cove0.square 525) (i+40)) 5 = true := by decide +kernel
+
+theorem coveChecked0square45 : KitaevCheck.every (fun i => (cove0.square 525) (i+45)) 5 = true := by decide +kernel
+
+theorem coveChecked0square50 : KitaevCheck.every (fun i => (cove0.square 525) (i+50)) 5 = true := by decide +kernel
+
+theorem coveChecked0square55 : KitaevCheck.every (fun i => (cove0.square 525) (i+55)) 5 = true := by decide +kernel
+
+theorem coveChecked0square60 : KitaevCheck.every (fun i => (cove0.square 525) (i+60)) 5 = true := by decide +kernel
+
+theorem coveChecked0square65 : KitaevCheck.every (fun i => (cove0.square 525) (i+65)) 5 = true := by decide +kernel
+
+theorem coveChecked0square70 : KitaevCheck.every (fun i => (cove0.square 525) (i+70)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00075
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square75 : KitaevCheck.every (fun i => (cove0.square 525) (i+75)) 5 = true := by decide +kernel
+
+theorem coveChecked0square80 : KitaevCheck.every (fun i => (cove0.square 525) (i+80)) 5 = true := by decide +kernel
+
+theorem coveChecked0square85 : KitaevCheck.every (fun i => (cove0.square 525) (i+85)) 5 = true := by decide +kernel
+
+theorem coveChecked0square90 : KitaevCheck.every (fun i => (cove0.square 525) (i+90)) 5 = true := by decide +kernel
+
+theorem coveChecked0square95 : KitaevCheck.every (fun i => (cove0.square 525) (i+95)) 5 = true := by decide +kernel
+
+theorem coveChecked0square100 : KitaevCheck.every (fun i => (cove0.square 525) (i+100)) 5 = true := by decide +kernel
+
+theorem coveChecked0square105 : KitaevCheck.every (fun i => (cove0.square 525) (i+105)) 5 = true := by decide +kernel
+
+theorem coveChecked0square110 : KitaevCheck.every (fun i => (cove0.square 525) (i+110)) 5 = true := by decide +kernel
+
+theorem coveChecked0square115 : KitaevCheck.every (fun i => (cove0.square 525) (i+115)) 5 = true := by decide +kernel
+
+theorem coveChecked0square120 : KitaevCheck.every (fun i => (cove0.square 525) (i+120)) 5 = true := by decide +kernel
+
+theorem coveChecked0square125 : KitaevCheck.every (fun i => (cove0.square 525) (i+125)) 5 = true := by decide +kernel
+
+theorem coveChecked0square130 : KitaevCheck.every (fun i => (cove0.square 525) (i+130)) 5 = true := by decide +kernel
+
+theorem coveChecked0square135 : KitaevCheck.every (fun i => (cove0.square 525) (i+135)) 5 = true := by decide +kernel
+
+theorem coveChecked0square140 : KitaevCheck.every (fun i => (cove0.square 525) (i+140)) 5 = true := by decide +kernel
+
+theorem coveChecked0square145 : KitaevCheck.every (fun i => (cove0.square 525) (i+145)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00150
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square150 : KitaevCheck.every (fun i => (cove0.square 525) (i+150)) 5 = true := by decide +kernel
+
+theorem coveChecked0square155 : KitaevCheck.every (fun i => (cove0.square 525) (i+155)) 5 = true := by decide +kernel
+
+theorem coveChecked0square160 : KitaevCheck.every (fun i => (cove0.square 525) (i+160)) 5 = true := by decide +kernel
+
+theorem coveChecked0square165 : KitaevCheck.every (fun i => (cove0.square 525) (i+165)) 5 = true := by decide +kernel
+
+theorem coveChecked0square170 : KitaevCheck.every (fun i => (cove0.square 525) (i+170)) 5 = true := by decide +kernel
+
+theorem coveChecked0square175 : KitaevCheck.every (fun i => (cove0.square 525) (i+175)) 5 = true := by decide +kernel
+
+theorem coveChecked0square180 : KitaevCheck.every (fun i => (cove0.square 525) (i+180)) 5 = true := by decide +kernel
+
+theorem coveChecked0square185 : KitaevCheck.every (fun i => (cove0.square 525) (i+185)) 5 = true := by decide +kernel
+
+theorem coveChecked0square190 : KitaevCheck.every (fun i => (cove0.square 525) (i+190)) 5 = true := by decide +kernel
+
+theorem coveChecked0square195 : KitaevCheck.every (fun i => (cove0.square 525) (i+195)) 5 = true := by decide +kernel
+
+theorem coveChecked0square200 : KitaevCheck.every (fun i => (cove0.square 525) (i+200)) 5 = true := by decide +kernel
+
+theorem coveChecked0square205 : KitaevCheck.every (fun i => (cove0.square 525) (i+205)) 5 = true := by decide +kernel
+
+theorem coveChecked0square210 : KitaevCheck.every (fun i => (cove0.square 525) (i+210)) 5 = true := by decide +kernel
+
+theorem coveChecked0square215 : KitaevCheck.every (fun i => (cove0.square 525) (i+215)) 5 = true := by decide +kernel
+
+theorem coveChecked0square220 : KitaevCheck.every (fun i => (cove0.square 525) (i+220)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00225
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square225 : KitaevCheck.every (fun i => (cove0.square 525) (i+225)) 5 = true := by decide +kernel
+
+theorem coveChecked0square230 : KitaevCheck.every (fun i => (cove0.square 525) (i+230)) 5 = true := by decide +kernel
+
+theorem coveChecked0square235 : KitaevCheck.every (fun i => (cove0.square 525) (i+235)) 5 = true := by decide +kernel
+
+theorem coveChecked0square240 : KitaevCheck.every (fun i => (cove0.square 525) (i+240)) 5 = true := by decide +kernel
+
+theorem coveChecked0square245 : KitaevCheck.every (fun i => (cove0.square 525) (i+245)) 5 = true := by decide +kernel
+
+theorem coveChecked0square250 : KitaevCheck.every (fun i => (cove0.square 525) (i+250)) 5 = true := by decide +kernel
+
+theorem coveChecked0square255 : KitaevCheck.every (fun i => (cove0.square 525) (i+255)) 5 = true := by decide +kernel
+
+theorem coveChecked0square260 : KitaevCheck.every (fun i => (cove0.square 525) (i+260)) 5 = true := by decide +kernel
+
+theorem coveChecked0square265 : KitaevCheck.every (fun i => (cove0.square 525) (i+265)) 5 = true := by decide +kernel
+
+theorem coveChecked0square270 : KitaevCheck.every (fun i => (cove0.square 525) (i+270)) 5 = true := by decide +kernel
+
+theorem coveChecked0square275 : KitaevCheck.every (fun i => (cove0.square 525) (i+275)) 5 = true := by decide +kernel
+
+theorem coveChecked0square280 : KitaevCheck.every (fun i => (cove0.square 525) (i+280)) 5 = true := by decide +kernel
+
+theorem coveChecked0square285 : KitaevCheck.every (fun i => (cove0.square 525) (i+285)) 5 = true := by decide +kernel
+
+theorem coveChecked0square290 : KitaevCheck.every (fun i => (cove0.square 525) (i+290)) 5 = true := by decide +kernel
+
+theorem coveChecked0square295 : KitaevCheck.every (fun i => (cove0.square 525) (i+295)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00300
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square300 : KitaevCheck.every (fun i => (cove0.square 525) (i+300)) 5 = true := by decide +kernel
+
+theorem coveChecked0square305 : KitaevCheck.every (fun i => (cove0.square 525) (i+305)) 5 = true := by decide +kernel
+
+theorem coveChecked0square310 : KitaevCheck.every (fun i => (cove0.square 525) (i+310)) 5 = true := by decide +kernel
+
+theorem coveChecked0square315 : KitaevCheck.every (fun i => (cove0.square 525) (i+315)) 5 = true := by decide +kernel
+
+theorem coveChecked0square320 : KitaevCheck.every (fun i => (cove0.square 525) (i+320)) 5 = true := by decide +kernel
+
+theorem coveChecked0square325 : KitaevCheck.every (fun i => (cove0.square 525) (i+325)) 5 = true := by decide +kernel
+
+theorem coveChecked0square330 : KitaevCheck.every (fun i => (cove0.square 525) (i+330)) 5 = true := by decide +kernel
+
+theorem coveChecked0square335 : KitaevCheck.every (fun i => (cove0.square 525) (i+335)) 5 = true := by decide +kernel
+
+theorem coveChecked0square340 : KitaevCheck.every (fun i => (cove0.square 525) (i+340)) 5 = true := by decide +kernel
+
+theorem coveChecked0square345 : KitaevCheck.every (fun i => (cove0.square 525) (i+345)) 5 = true := by decide +kernel
+
+theorem coveChecked0square350 : KitaevCheck.every (fun i => (cove0.square 525) (i+350)) 5 = true := by decide +kernel
+
+theorem coveChecked0square355 : KitaevCheck.every (fun i => (cove0.square 525) (i+355)) 5 = true := by decide +kernel
+
+theorem coveChecked0square360 : KitaevCheck.every (fun i => (cove0.square 525) (i+360)) 5 = true := by decide +kernel
+
+theorem coveChecked0square365 : KitaevCheck.every (fun i => (cove0.square 525) (i+365)) 5 = true := by decide +kernel
+
+theorem coveChecked0square370 : KitaevCheck.every (fun i => (cove0.square 525) (i+370)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00375
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square375 : KitaevCheck.every (fun i => (cove0.square 525) (i+375)) 5 = true := by decide +kernel
+
+theorem coveChecked0square380 : KitaevCheck.every (fun i => (cove0.square 525) (i+380)) 5 = true := by decide +kernel
+
+theorem coveChecked0square385 : KitaevCheck.every (fun i => (cove0.square 525) (i+385)) 5 = true := by decide +kernel
+
+theorem coveChecked0square390 : KitaevCheck.every (fun i => (cove0.square 525) (i+390)) 5 = true := by decide +kernel
+
+theorem coveChecked0square395 : KitaevCheck.every (fun i => (cove0.square 525) (i+395)) 5 = true := by decide +kernel
+
+theorem coveChecked0square400 : KitaevCheck.every (fun i => (cove0.square 525) (i+400)) 5 = true := by decide +kernel
+
+theorem coveChecked0square405 : KitaevCheck.every (fun i => (cove0.square 525) (i+405)) 5 = true := by decide +kernel
+
+theorem coveChecked0square410 : KitaevCheck.every (fun i => (cove0.square 525) (i+410)) 5 = true := by decide +kernel
+
+theorem coveChecked0square415 : KitaevCheck.every (fun i => (cove0.square 525) (i+415)) 5 = true := by decide +kernel
+
+theorem coveChecked0square420 : KitaevCheck.every (fun i => (cove0.square 525) (i+420)) 5 = true := by decide +kernel
+
+theorem coveChecked0square425 : KitaevCheck.every (fun i => (cove0.square 525) (i+425)) 5 = true := by decide +kernel
+
+theorem coveChecked0square430 : KitaevCheck.every (fun i => (cove0.square 525) (i+430)) 5 = true := by decide +kernel
+
+theorem coveChecked0square435 : KitaevCheck.every (fun i => (cove0.square 525) (i+435)) 5 = true := by decide +kernel
+
+theorem coveChecked0square440 : KitaevCheck.every (fun i => (cove0.square 525) (i+440)) 5 = true := by decide +kernel
+
+theorem coveChecked0square445 : KitaevCheck.every (fun i => (cove0.square 525) (i+445)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Square00450
+import InsetCove0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0square450 : KitaevCheck.every (fun i => (cove0.square 525) (i+450)) 5 = true := by decide +kernel
+
+theorem coveChecked0square455 : KitaevCheck.every (fun i => (cove0.square 525) (i+455)) 5 = true := by decide +kernel
+
+theorem coveChecked0square460 : KitaevCheck.every (fun i => (cove0.square 525) (i+460)) 5 = true := by decide +kernel
+
+theorem coveChecked0square465 : KitaevCheck.every (fun i => (cove0.square 525) (i+465)) 5 = true := by decide +kernel
+
+theorem coveChecked0square470 : KitaevCheck.every (fun i => (cove0.square 525) (i+470)) 5 = true := by decide +kernel
+
+theorem coveChecked0square475 : KitaevCheck.every (fun i => (cove0.square 525) (i+475)) 5 = true := by decide +kernel
+
+theorem coveChecked0square480 : KitaevCheck.every (fun i => (cove0.square 525) (i+480)) 5 = true := by decide +kernel
+
+theorem coveChecked0square485 : KitaevCheck.every (fun i => (cove0.square 525) (i+485)) 5 = true := by decide +kernel
+
+theorem coveChecked0square490 : KitaevCheck.every (fun i => (cove0.square 525) (i+490)) 5 = true := by decide +kernel
+
+theorem coveChecked0square495 : KitaevCheck.every (fun i => (cove0.square 525) (i+495)) 5 = true := by decide +kernel
+
+theorem coveChecked0square500 : KitaevCheck.every (fun i => (cove0.square 525) (i+500)) 5 = true := by decide +kernel
+
+theorem coveChecked0square505 : KitaevCheck.every (fun i => (cove0.square 525) (i+505)) 5 = true := by decide +kernel
+
+theorem coveChecked0square510 : KitaevCheck.every (fun i => (cove0.square 525) (i+510)) 5 = true := by decide +kernel
+
+theorem coveChecked0square515 : KitaevCheck.every (fun i => (cove0.square 525) (i+515)) 5 = true := by decide +kernel
+
+theorem coveChecked0square520 : KitaevCheck.every (fun i => (cove0.square 525) (i+520)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove0Pass
+import InsetCove0Read00000
+import InsetCove0Square00000
+import InsetCove0Square00075
+import InsetCove0Square00150
+import InsetCove0Square00225
+import InsetCove0Square00300
+import InsetCove0Square00375
+import InsetCove0Square00450
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked0 : cove0.Checked 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000 where
+  cap := by decide +kernel
+  read := Guard.complete (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 525 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 0 250 275 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 0 100 150 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 0 50 50 coveChecked0read0 coveChecked0read50) (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 100 50 100 coveChecked0read100 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 150 50 50 coveChecked0read150 coveChecked0read200))) (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 250 150 125 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 250 50 100 coveChecked0read250 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 300 50 50 coveChecked0read300 coveChecked0read350)) (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 400 50 75 coveChecked0read400 (Guard.join (cove0.read 525 (Setting.net mist0 wingL0 wingR0 525) F01MP00000 F00MP00000 F01GP00000 F00GP00000) 450 50 25 coveChecked0read450 coveChecked0read500))))
+  square := Guard.complete (cove0.square 525) 525 (Guard.join (cove0.square 525) 0 260 265 (Guard.join (cove0.square 525) 0 130 130 (Guard.join (cove0.square 525) 0 65 65 (Guard.join (cove0.square 525) 0 30 35 (Guard.join (cove0.square 525) 0 15 15 (Guard.join (cove0.square 525) 0 5 10 coveChecked0square0 (Guard.join (cove0.square 525) 5 5 5 coveChecked0square5 coveChecked0square10)) (Guard.join (cove0.square 525) 15 5 10 coveChecked0square15 (Guard.join (cove0.square 525) 20 5 5 coveChecked0square20 coveChecked0square25))) (Guard.join (cove0.square 525) 30 15 20 (Guard.join (cove0.square 525) 30 5 10 coveChecked0square30 (Guard.join (cove0.square 525) 35 5 5 coveChecked0square35 coveChecked0square40)) (Guard.join (cove0.square 525) 45 10 10 (Guard.join (cove0.square 525) 45 5 5 coveChecked0square45 coveChecked0square50) (Guard.join (cove0.square 525) 55 5 5 coveChecked0square55 coveChecked0square60)))) (Guard.join (cove0.square 525) 65 30 35 (Guard.join (cove0.square 525) 65 15 15 (Guard.join (cove0.square 525) 65 5 10 coveChecked0square65 (Guard.join (cove0.square 525) 70 5 5 coveChecked0square70 coveChecked0square75)) (Guard.join (cove0.square 525) 80 5 10 coveChecked0square80 (Guard.join (cove0.square 525) 85 5 5 coveChecked0square85 coveChecked0square90))) (Guard.join (cove0.square 525) 95 15 20 (Guard.join (cove0.square 525) 95 5 10 coveChecked0square95 (Guard.join (cove0.square 525) 100 5 5 coveChecked0square100 coveChecked0square105)) (Guard.join (cove0.square 525) 110 10 10 (Guard.join (cove0.square 525) 110 5 5 coveChecked0square110 coveChecked0square115) (Guard.join (cove0.square 525) 120 5 5 coveChecked0square120 coveChecked0square125))))) (Guard.join (cove0.square 525) 130 65 65 (Guard.join (cove0.square 525) 130 30 35 (Guard.join (cove0.square 525) 130 15 15 (Guard.join (cove0.square 525) 130 5 10 coveChecked0square130 (Guard.join (cove0.square 525) 135 5 5 coveChecked0square135 coveChecked0square140)) (Guard.join (cove0.square 525) 145 5 10 coveChecked0square145 (Guard.join (cove0.square 525) 150 5 5 coveChecked0square150 coveChecked0square155))) (Guard.join (cove0.square 525) 160 15 20 (Guard.join (cove0.square 525) 160 5 10 coveChecked0square160 (Guard.join (cove0.square 525) 165 5 5 coveChecked0square165 coveChecked0square170)) (Guard.join (cove0.square 525) 175 10 10 (Guard.join (cove0.square 525) 175 5 5 coveChecked0square175 coveChecked0square180) (Guard.join (cove0.square 525) 185 5 5 coveChecked0square185 coveChecked0square190)))) (Guard.join (cove0.square 525) 195 30 35 (Guard.join (cove0.square 525) 195 15 15 (Guard.join (cove0.square 525) 195 5 10 coveChecked0square195 (Guard.join (cove0.square 525) 200 5 5 coveChecked0square200 coveChecked0square205)) (Guard.join (cove0.square 525) 210 5 10 coveChecked0square210 (Guard.join (cove0.square 525) 215 5 5 coveChecked0square215 coveChecked0square220))) (Guard.join (cove0.square 525) 225 15 20 (Guard.join (cove0.square 525) 225 5 10 coveChecked0square225 (Guard.join (cove0.square 525) 230 5 5 coveChecked0square230 coveChecked0square235)) (Guard.join (cove0.square 525) 240 10 10 (Guard.join (cove0.square 525) 240 5 5 coveChecked0square240 coveChecked0square245) (Guard.join (cove0.square 525) 250 5 5 coveChecked0square250 coveChecked0square255)))))) (Guard.join (cove0.square 525) 260 130 135 (Guard.join (cove0.square 525) 260 65 65 (Guard.join (cove0.square 525) 260 30 35 (Guard.join (cove0.square 525) 260 15 15 (Guard.join (cove0.square 525) 260 5 10 coveChecked0square260 (Guard.join (cove0.square 525) 265 5 5 coveChecked0square265 coveChecked0square270)) (Guard.join (cove0.square 525) 275 5 10 coveChecked0square275 (Guard.join (cove0.square 525) 280 5 5 coveChecked0square280 coveChecked0square285))) (Guard.join (cove0.square 525) 290 15 20 (Guard.join (cove0.square 525) 290 5 10 coveChecked0square290 (Guard.join (cove0.square 525) 295 5 5 coveChecked0square295 coveChecked0square300)) (Guard.join (cove0.square 525) 305 10 10 (Guard.join (cove0.square 525) 305 5 5 coveChecked0square305 coveChecked0square310) (Guard.join (cove0.square 525) 315 5 5 coveChecked0square315 coveChecked0square320)))) (Guard.join (cove0.square 525) 325 30 35 (Guard.join (cove0.square 525) 325 15 15 (Guard.join (cove0.square 525) 325 5 10 coveChecked0square325 (Guard.join (cove0.square 525) 330 5 5 coveChecked0square330 coveChecked0square335)) (Guard.join (cove0.square 525) 340 5 10 coveChecked0square340 (Guard.join (cove0.square 525) 345 5 5 coveChecked0square345 coveChecked0square350))) (Guard.join (cove0.square 525) 355 15 20 (Guard.join (cove0.square 525) 355 5 10 coveChecked0square355 (Guard.join (cove0.square 525) 360 5 5 coveChecked0square360 coveChecked0square365)) (Guard.join (cove0.square 525) 370 10 10 (Guard.join (cove0.square 525) 370 5 5 coveChecked0square370 coveChecked0square375) (Guard.join (cove0.square 525) 380 5 5 coveChecked0square380 coveChecked0square385))))) (Guard.join (cove0.square 525) 390 65 70 (Guard.join (cove0.square 525) 390 30 35 (Guard.join (cove0.square 525) 390 15 15 (Guard.join (cove0.square 525) 390 5 10 coveChecked0square390 (Guard.join (cove0.square 525) 395 5 5 coveChecked0square395 coveChecked0square400)) (Guard.join (cove0.square 525) 405 5 10 coveChecked0square405 (Guard.join (cove0.square 525) 410 5 5 coveChecked0square410 coveChecked0square415))) (Guard.join (cove0.square 525) 420 15 20 (Guard.join (cove0.square 525) 420 5 10 coveChecked0square420 (Guard.join (cove0.square 525) 425 5 5 coveChecked0square425 coveChecked0square430)) (Guard.join (cove0.square 525) 435 10 10 (Guard.join (cove0.square 525) 435 5 5 coveChecked0square435 coveChecked0square440) (Guard.join (cove0.square 525) 445 5 5 coveChecked0square445 coveChecked0square450)))) (Guard.join (cove0.square 525) 455 35 35 (Guard.join (cove0.square 525) 455 15 20 (Guard.join (cove0.square 525) 455 5 10 coveChecked0square455 (Guard.join (cove0.square 525) 460 5 5 coveChecked0square460 coveChecked0square465)) (Guard.join (cove0.square 525) 470 10 10 (Guard.join (cove0.square 525) 470 5 5 coveChecked0square470 coveChecked0square475) (Guard.join (cove0.square 525) 480 5 5 coveChecked0square480 coveChecked0square485))) (Guard.join (cove0.square 525) 490 15 20 (Guard.join (cove0.square 525) 490 5 10 coveChecked0square490 (Guard.join (cove0.square 525) 495 5 5 coveChecked0square495 coveChecked0square500)) (Guard.join (cove0.square 525) 505 10 10 (Guard.join (cove0.square 525) 505 5 5 coveChecked0square505 coveChecked0square510) (Guard.join (cove0.square 525) 515 5 5 coveChecked0square515 coveChecked0square520)))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCovecove1AP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def cove1AP00000 : Nat → Nat := metalRows% "tiles/cove1AP00000.bin" size 37800 count 525
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCovecove1CP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def cove1CP00000 : Nat → Nat := metalRows% "tiles/cove1CP00000.bin" size 37800 count 525
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Base
+import InsetCoveTest
+import InsetMist1Base
+import InsetMistL1Base
+import InsetMistR1Base
+import InsetMetalF11MP00000
+import InsetMetalF11GP00000
+import InsetMetalF10MP00000
+import InsetMetalF10GP00000
+import InsetCovecove1AP00000
+import InsetCovecove1CP00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+def cove1A : Guard.Rows := fun i => cove1AP00000 i
+def cove1C : Guard.Rows := fun i => cove1CP00000 i
+
+def cove1 : Cove where
+  A := cove1A
+  C := cove1C
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Read00000
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1read0 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+0)) 50 = true := by decide +kernel
+
+theorem coveChecked1read50 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+50)) 50 = true := by decide +kernel
+
+theorem coveChecked1read100 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+100)) 50 = true := by decide +kernel
+
+theorem coveChecked1read150 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+150)) 50 = true := by decide +kernel
+
+theorem coveChecked1read200 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+200)) 50 = true := by decide +kernel
+
+theorem coveChecked1read250 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+250)) 50 = true := by decide +kernel
+
+theorem coveChecked1read300 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+300)) 50 = true := by decide +kernel
+
+theorem coveChecked1read350 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+350)) 50 = true := by decide +kernel
+
+theorem coveChecked1read400 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+400)) 50 = true := by decide +kernel
+
+theorem coveChecked1read450 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+450)) 50 = true := by decide +kernel
+
+theorem coveChecked1read500 : KitaevCheck.every (fun i => (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) (i+500)) 25 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00000
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square0 : KitaevCheck.every (fun i => (cove1.square 525) (i+0)) 5 = true := by decide +kernel
+
+theorem coveChecked1square5 : KitaevCheck.every (fun i => (cove1.square 525) (i+5)) 5 = true := by decide +kernel
+
+theorem coveChecked1square10 : KitaevCheck.every (fun i => (cove1.square 525) (i+10)) 5 = true := by decide +kernel
+
+theorem coveChecked1square15 : KitaevCheck.every (fun i => (cove1.square 525) (i+15)) 5 = true := by decide +kernel
+
+theorem coveChecked1square20 : KitaevCheck.every (fun i => (cove1.square 525) (i+20)) 5 = true := by decide +kernel
+
+theorem coveChecked1square25 : KitaevCheck.every (fun i => (cove1.square 525) (i+25)) 5 = true := by decide +kernel
+
+theorem coveChecked1square30 : KitaevCheck.every (fun i => (cove1.square 525) (i+30)) 5 = true := by decide +kernel
+
+theorem coveChecked1square35 : KitaevCheck.every (fun i => (cove1.square 525) (i+35)) 5 = true := by decide +kernel
+
+theorem coveChecked1square40 : KitaevCheck.every (fun i => (cove1.square 525) (i+40)) 5 = true := by decide +kernel
+
+theorem coveChecked1square45 : KitaevCheck.every (fun i => (cove1.square 525) (i+45)) 5 = true := by decide +kernel
+
+theorem coveChecked1square50 : KitaevCheck.every (fun i => (cove1.square 525) (i+50)) 5 = true := by decide +kernel
+
+theorem coveChecked1square55 : KitaevCheck.every (fun i => (cove1.square 525) (i+55)) 5 = true := by decide +kernel
+
+theorem coveChecked1square60 : KitaevCheck.every (fun i => (cove1.square 525) (i+60)) 5 = true := by decide +kernel
+
+theorem coveChecked1square65 : KitaevCheck.every (fun i => (cove1.square 525) (i+65)) 5 = true := by decide +kernel
+
+theorem coveChecked1square70 : KitaevCheck.every (fun i => (cove1.square 525) (i+70)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00075
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square75 : KitaevCheck.every (fun i => (cove1.square 525) (i+75)) 5 = true := by decide +kernel
+
+theorem coveChecked1square80 : KitaevCheck.every (fun i => (cove1.square 525) (i+80)) 5 = true := by decide +kernel
+
+theorem coveChecked1square85 : KitaevCheck.every (fun i => (cove1.square 525) (i+85)) 5 = true := by decide +kernel
+
+theorem coveChecked1square90 : KitaevCheck.every (fun i => (cove1.square 525) (i+90)) 5 = true := by decide +kernel
+
+theorem coveChecked1square95 : KitaevCheck.every (fun i => (cove1.square 525) (i+95)) 5 = true := by decide +kernel
+
+theorem coveChecked1square100 : KitaevCheck.every (fun i => (cove1.square 525) (i+100)) 5 = true := by decide +kernel
+
+theorem coveChecked1square105 : KitaevCheck.every (fun i => (cove1.square 525) (i+105)) 5 = true := by decide +kernel
+
+theorem coveChecked1square110 : KitaevCheck.every (fun i => (cove1.square 525) (i+110)) 5 = true := by decide +kernel
+
+theorem coveChecked1square115 : KitaevCheck.every (fun i => (cove1.square 525) (i+115)) 5 = true := by decide +kernel
+
+theorem coveChecked1square120 : KitaevCheck.every (fun i => (cove1.square 525) (i+120)) 5 = true := by decide +kernel
+
+theorem coveChecked1square125 : KitaevCheck.every (fun i => (cove1.square 525) (i+125)) 5 = true := by decide +kernel
+
+theorem coveChecked1square130 : KitaevCheck.every (fun i => (cove1.square 525) (i+130)) 5 = true := by decide +kernel
+
+theorem coveChecked1square135 : KitaevCheck.every (fun i => (cove1.square 525) (i+135)) 5 = true := by decide +kernel
+
+theorem coveChecked1square140 : KitaevCheck.every (fun i => (cove1.square 525) (i+140)) 5 = true := by decide +kernel
+
+theorem coveChecked1square145 : KitaevCheck.every (fun i => (cove1.square 525) (i+145)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00150
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square150 : KitaevCheck.every (fun i => (cove1.square 525) (i+150)) 5 = true := by decide +kernel
+
+theorem coveChecked1square155 : KitaevCheck.every (fun i => (cove1.square 525) (i+155)) 5 = true := by decide +kernel
+
+theorem coveChecked1square160 : KitaevCheck.every (fun i => (cove1.square 525) (i+160)) 5 = true := by decide +kernel
+
+theorem coveChecked1square165 : KitaevCheck.every (fun i => (cove1.square 525) (i+165)) 5 = true := by decide +kernel
+
+theorem coveChecked1square170 : KitaevCheck.every (fun i => (cove1.square 525) (i+170)) 5 = true := by decide +kernel
+
+theorem coveChecked1square175 : KitaevCheck.every (fun i => (cove1.square 525) (i+175)) 5 = true := by decide +kernel
+
+theorem coveChecked1square180 : KitaevCheck.every (fun i => (cove1.square 525) (i+180)) 5 = true := by decide +kernel
+
+theorem coveChecked1square185 : KitaevCheck.every (fun i => (cove1.square 525) (i+185)) 5 = true := by decide +kernel
+
+theorem coveChecked1square190 : KitaevCheck.every (fun i => (cove1.square 525) (i+190)) 5 = true := by decide +kernel
+
+theorem coveChecked1square195 : KitaevCheck.every (fun i => (cove1.square 525) (i+195)) 5 = true := by decide +kernel
+
+theorem coveChecked1square200 : KitaevCheck.every (fun i => (cove1.square 525) (i+200)) 5 = true := by decide +kernel
+
+theorem coveChecked1square205 : KitaevCheck.every (fun i => (cove1.square 525) (i+205)) 5 = true := by decide +kernel
+
+theorem coveChecked1square210 : KitaevCheck.every (fun i => (cove1.square 525) (i+210)) 5 = true := by decide +kernel
+
+theorem coveChecked1square215 : KitaevCheck.every (fun i => (cove1.square 525) (i+215)) 5 = true := by decide +kernel
+
+theorem coveChecked1square220 : KitaevCheck.every (fun i => (cove1.square 525) (i+220)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00225
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square225 : KitaevCheck.every (fun i => (cove1.square 525) (i+225)) 5 = true := by decide +kernel
+
+theorem coveChecked1square230 : KitaevCheck.every (fun i => (cove1.square 525) (i+230)) 5 = true := by decide +kernel
+
+theorem coveChecked1square235 : KitaevCheck.every (fun i => (cove1.square 525) (i+235)) 5 = true := by decide +kernel
+
+theorem coveChecked1square240 : KitaevCheck.every (fun i => (cove1.square 525) (i+240)) 5 = true := by decide +kernel
+
+theorem coveChecked1square245 : KitaevCheck.every (fun i => (cove1.square 525) (i+245)) 5 = true := by decide +kernel
+
+theorem coveChecked1square250 : KitaevCheck.every (fun i => (cove1.square 525) (i+250)) 5 = true := by decide +kernel
+
+theorem coveChecked1square255 : KitaevCheck.every (fun i => (cove1.square 525) (i+255)) 5 = true := by decide +kernel
+
+theorem coveChecked1square260 : KitaevCheck.every (fun i => (cove1.square 525) (i+260)) 5 = true := by decide +kernel
+
+theorem coveChecked1square265 : KitaevCheck.every (fun i => (cove1.square 525) (i+265)) 5 = true := by decide +kernel
+
+theorem coveChecked1square270 : KitaevCheck.every (fun i => (cove1.square 525) (i+270)) 5 = true := by decide +kernel
+
+theorem coveChecked1square275 : KitaevCheck.every (fun i => (cove1.square 525) (i+275)) 5 = true := by decide +kernel
+
+theorem coveChecked1square280 : KitaevCheck.every (fun i => (cove1.square 525) (i+280)) 5 = true := by decide +kernel
+
+theorem coveChecked1square285 : KitaevCheck.every (fun i => (cove1.square 525) (i+285)) 5 = true := by decide +kernel
+
+theorem coveChecked1square290 : KitaevCheck.every (fun i => (cove1.square 525) (i+290)) 5 = true := by decide +kernel
+
+theorem coveChecked1square295 : KitaevCheck.every (fun i => (cove1.square 525) (i+295)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00300
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square300 : KitaevCheck.every (fun i => (cove1.square 525) (i+300)) 5 = true := by decide +kernel
+
+theorem coveChecked1square305 : KitaevCheck.every (fun i => (cove1.square 525) (i+305)) 5 = true := by decide +kernel
+
+theorem coveChecked1square310 : KitaevCheck.every (fun i => (cove1.square 525) (i+310)) 5 = true := by decide +kernel
+
+theorem coveChecked1square315 : KitaevCheck.every (fun i => (cove1.square 525) (i+315)) 5 = true := by decide +kernel
+
+theorem coveChecked1square320 : KitaevCheck.every (fun i => (cove1.square 525) (i+320)) 5 = true := by decide +kernel
+
+theorem coveChecked1square325 : KitaevCheck.every (fun i => (cove1.square 525) (i+325)) 5 = true := by decide +kernel
+
+theorem coveChecked1square330 : KitaevCheck.every (fun i => (cove1.square 525) (i+330)) 5 = true := by decide +kernel
+
+theorem coveChecked1square335 : KitaevCheck.every (fun i => (cove1.square 525) (i+335)) 5 = true := by decide +kernel
+
+theorem coveChecked1square340 : KitaevCheck.every (fun i => (cove1.square 525) (i+340)) 5 = true := by decide +kernel
+
+theorem coveChecked1square345 : KitaevCheck.every (fun i => (cove1.square 525) (i+345)) 5 = true := by decide +kernel
+
+theorem coveChecked1square350 : KitaevCheck.every (fun i => (cove1.square 525) (i+350)) 5 = true := by decide +kernel
+
+theorem coveChecked1square355 : KitaevCheck.every (fun i => (cove1.square 525) (i+355)) 5 = true := by decide +kernel
+
+theorem coveChecked1square360 : KitaevCheck.every (fun i => (cove1.square 525) (i+360)) 5 = true := by decide +kernel
+
+theorem coveChecked1square365 : KitaevCheck.every (fun i => (cove1.square 525) (i+365)) 5 = true := by decide +kernel
+
+theorem coveChecked1square370 : KitaevCheck.every (fun i => (cove1.square 525) (i+370)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00375
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square375 : KitaevCheck.every (fun i => (cove1.square 525) (i+375)) 5 = true := by decide +kernel
+
+theorem coveChecked1square380 : KitaevCheck.every (fun i => (cove1.square 525) (i+380)) 5 = true := by decide +kernel
+
+theorem coveChecked1square385 : KitaevCheck.every (fun i => (cove1.square 525) (i+385)) 5 = true := by decide +kernel
+
+theorem coveChecked1square390 : KitaevCheck.every (fun i => (cove1.square 525) (i+390)) 5 = true := by decide +kernel
+
+theorem coveChecked1square395 : KitaevCheck.every (fun i => (cove1.square 525) (i+395)) 5 = true := by decide +kernel
+
+theorem coveChecked1square400 : KitaevCheck.every (fun i => (cove1.square 525) (i+400)) 5 = true := by decide +kernel
+
+theorem coveChecked1square405 : KitaevCheck.every (fun i => (cove1.square 525) (i+405)) 5 = true := by decide +kernel
+
+theorem coveChecked1square410 : KitaevCheck.every (fun i => (cove1.square 525) (i+410)) 5 = true := by decide +kernel
+
+theorem coveChecked1square415 : KitaevCheck.every (fun i => (cove1.square 525) (i+415)) 5 = true := by decide +kernel
+
+theorem coveChecked1square420 : KitaevCheck.every (fun i => (cove1.square 525) (i+420)) 5 = true := by decide +kernel
+
+theorem coveChecked1square425 : KitaevCheck.every (fun i => (cove1.square 525) (i+425)) 5 = true := by decide +kernel
+
+theorem coveChecked1square430 : KitaevCheck.every (fun i => (cove1.square 525) (i+430)) 5 = true := by decide +kernel
+
+theorem coveChecked1square435 : KitaevCheck.every (fun i => (cove1.square 525) (i+435)) 5 = true := by decide +kernel
+
+theorem coveChecked1square440 : KitaevCheck.every (fun i => (cove1.square 525) (i+440)) 5 = true := by decide +kernel
+
+theorem coveChecked1square445 : KitaevCheck.every (fun i => (cove1.square 525) (i+445)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Square00450
+import InsetCove1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1square450 : KitaevCheck.every (fun i => (cove1.square 525) (i+450)) 5 = true := by decide +kernel
+
+theorem coveChecked1square455 : KitaevCheck.every (fun i => (cove1.square 525) (i+455)) 5 = true := by decide +kernel
+
+theorem coveChecked1square460 : KitaevCheck.every (fun i => (cove1.square 525) (i+460)) 5 = true := by decide +kernel
+
+theorem coveChecked1square465 : KitaevCheck.every (fun i => (cove1.square 525) (i+465)) 5 = true := by decide +kernel
+
+theorem coveChecked1square470 : KitaevCheck.every (fun i => (cove1.square 525) (i+470)) 5 = true := by decide +kernel
+
+theorem coveChecked1square475 : KitaevCheck.every (fun i => (cove1.square 525) (i+475)) 5 = true := by decide +kernel
+
+theorem coveChecked1square480 : KitaevCheck.every (fun i => (cove1.square 525) (i+480)) 5 = true := by decide +kernel
+
+theorem coveChecked1square485 : KitaevCheck.every (fun i => (cove1.square 525) (i+485)) 5 = true := by decide +kernel
+
+theorem coveChecked1square490 : KitaevCheck.every (fun i => (cove1.square 525) (i+490)) 5 = true := by decide +kernel
+
+theorem coveChecked1square495 : KitaevCheck.every (fun i => (cove1.square 525) (i+495)) 5 = true := by decide +kernel
+
+theorem coveChecked1square500 : KitaevCheck.every (fun i => (cove1.square 525) (i+500)) 5 = true := by decide +kernel
+
+theorem coveChecked1square505 : KitaevCheck.every (fun i => (cove1.square 525) (i+505)) 5 = true := by decide +kernel
+
+theorem coveChecked1square510 : KitaevCheck.every (fun i => (cove1.square 525) (i+510)) 5 = true := by decide +kernel
+
+theorem coveChecked1square515 : KitaevCheck.every (fun i => (cove1.square 525) (i+515)) 5 = true := by decide +kernel
+
+theorem coveChecked1square520 : KitaevCheck.every (fun i => (cove1.square 525) (i+520)) 5 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetCove1Pass
+import InsetCove1Read00000
+import InsetCove1Square00000
+import InsetCove1Square00075
+import InsetCove1Square00150
+import InsetCove1Square00225
+import InsetCove1Square00300
+import InsetCove1Square00375
+import InsetCove1Square00450
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Fuel
+
+theorem coveChecked1 : cove1.Checked 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000 where
+  cap := by decide +kernel
+  read := Guard.complete (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 525 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 0 250 275 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 0 100 150 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 0 50 50 coveChecked1read0 coveChecked1read50) (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 100 50 100 coveChecked1read100 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 150 50 50 coveChecked1read150 coveChecked1read200))) (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 250 150 125 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 250 50 100 coveChecked1read250 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 300 50 50 coveChecked1read300 coveChecked1read350)) (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 400 50 75 coveChecked1read400 (Guard.join (cove1.read 525 (Setting.net mist1 wingL1 wingR1 525) F11MP00000 F10MP00000 F11GP00000 F10GP00000) 450 50 25 coveChecked1read450 coveChecked1read500))))
+  square := Guard.complete (cove1.square 525) 525 (Guard.join (cove1.square 525) 0 260 265 (Guard.join (cove1.square 525) 0 130 130 (Guard.join (cove1.square 525) 0 65 65 (Guard.join (cove1.square 525) 0 30 35 (Guard.join (cove1.square 525) 0 15 15 (Guard.join (cove1.square 525) 0 5 10 coveChecked1square0 (Guard.join (cove1.square 525) 5 5 5 coveChecked1square5 coveChecked1square10)) (Guard.join (cove1.square 525) 15 5 10 coveChecked1square15 (Guard.join (cove1.square 525) 20 5 5 coveChecked1square20 coveChecked1square25))) (Guard.join (cove1.square 525) 30 15 20 (Guard.join (cove1.square 525) 30 5 10 coveChecked1square30 (Guard.join (cove1.square 525) 35 5 5 coveChecked1square35 coveChecked1square40)) (Guard.join (cove1.square 525) 45 10 10 (Guard.join (cove1.square 525) 45 5 5 coveChecked1square45 coveChecked1square50) (Guard.join (cove1.square 525) 55 5 5 coveChecked1square55 coveChecked1square60)))) (Guard.join (cove1.square 525) 65 30 35 (Guard.join (cove1.square 525) 65 15 15 (Guard.join (cove1.square 525) 65 5 10 coveChecked1square65 (Guard.join (cove1.square 525) 70 5 5 coveChecked1square70 coveChecked1square75)) (Guard.join (cove1.square 525) 80 5 10 coveChecked1square80 (Guard.join (cove1.square 525) 85 5 5 coveChecked1square85 coveChecked1square90))) (Guard.join (cove1.square 525) 95 15 20 (Guard.join (cove1.square 525) 95 5 10 coveChecked1square95 (Guard.join (cove1.square 525) 100 5 5 coveChecked1square100 coveChecked1square105)) (Guard.join (cove1.square 525) 110 10 10 (Guard.join (cove1.square 525) 110 5 5 coveChecked1square110 coveChecked1square115) (Guard.join (cove1.square 525) 120 5 5 coveChecked1square120 coveChecked1square125))))) (Guard.join (cove1.square 525) 130 65 65 (Guard.join (cove1.square 525) 130 30 35 (Guard.join (cove1.square 525) 130 15 15 (Guard.join (cove1.square 525) 130 5 10 coveChecked1square130 (Guard.join (cove1.square 525) 135 5 5 coveChecked1square135 coveChecked1square140)) (Guard.join (cove1.square 525) 145 5 10 coveChecked1square145 (Guard.join (cove1.square 525) 150 5 5 coveChecked1square150 coveChecked1square155))) (Guard.join (cove1.square 525) 160 15 20 (Guard.join (cove1.square 525) 160 5 10 coveChecked1square160 (Guard.join (cove1.square 525) 165 5 5 coveChecked1square165 coveChecked1square170)) (Guard.join (cove1.square 525) 175 10 10 (Guard.join (cove1.square 525) 175 5 5 coveChecked1square175 coveChecked1square180) (Guard.join (cove1.square 525) 185 5 5 coveChecked1square185 coveChecked1square190)))) (Guard.join (cove1.square 525) 195 30 35 (Guard.join (cove1.square 525) 195 15 15 (Guard.join (cove1.square 525) 195 5 10 coveChecked1square195 (Guard.join (cove1.square 525) 200 5 5 coveChecked1square200 coveChecked1square205)) (Guard.join (cove1.square 525) 210 5 10 coveChecked1square210 (Guard.join (cove1.square 525) 215 5 5 coveChecked1square215 coveChecked1square220))) (Guard.join (cove1.square 525) 225 15 20 (Guard.join (cove1.square 525) 225 5 10 coveChecked1square225 (Guard.join (cove1.square 525) 230 5 5 coveChecked1square230 coveChecked1square235)) (Guard.join (cove1.square 525) 240 10 10 (Guard.join (cove1.square 525) 240 5 5 coveChecked1square240 coveChecked1square245) (Guard.join (cove1.square 525) 250 5 5 coveChecked1square250 coveChecked1square255)))))) (Guard.join (cove1.square 525) 260 130 135 (Guard.join (cove1.square 525) 260 65 65 (Guard.join (cove1.square 525) 260 30 35 (Guard.join (cove1.square 525) 260 15 15 (Guard.join (cove1.square 525) 260 5 10 coveChecked1square260 (Guard.join (cove1.square 525) 265 5 5 coveChecked1square265 coveChecked1square270)) (Guard.join (cove1.square 525) 275 5 10 coveChecked1square275 (Guard.join (cove1.square 525) 280 5 5 coveChecked1square280 coveChecked1square285))) (Guard.join (cove1.square 525) 290 15 20 (Guard.join (cove1.square 525) 290 5 10 coveChecked1square290 (Guard.join (cove1.square 525) 295 5 5 coveChecked1square295 coveChecked1square300)) (Guard.join (cove1.square 525) 305 10 10 (Guard.join (cove1.square 525) 305 5 5 coveChecked1square305 coveChecked1square310) (Guard.join (cove1.square 525) 315 5 5 coveChecked1square315 coveChecked1square320)))) (Guard.join (cove1.square 525) 325 30 35 (Guard.join (cove1.square 525) 325 15 15 (Guard.join (cove1.square 525) 325 5 10 coveChecked1square325 (Guard.join (cove1.square 525) 330 5 5 coveChecked1square330 coveChecked1square335)) (Guard.join (cove1.square 525) 340 5 10 coveChecked1square340 (Guard.join (cove1.square 525) 345 5 5 coveChecked1square345 coveChecked1square350))) (Guard.join (cove1.square 525) 355 15 20 (Guard.join (cove1.square 525) 355 5 10 coveChecked1square355 (Guard.join (cove1.square 525) 360 5 5 coveChecked1square360 coveChecked1square365)) (Guard.join (cove1.square 525) 370 10 10 (Guard.join (cove1.square 525) 370 5 5 coveChecked1square370 coveChecked1square375) (Guard.join (cove1.square 525) 380 5 5 coveChecked1square380 coveChecked1square385))))) (Guard.join (cove1.square 525) 390 65 70 (Guard.join (cove1.square 525) 390 30 35 (Guard.join (cove1.square 525) 390 15 15 (Guard.join (cove1.square 525) 390 5 10 coveChecked1square390 (Guard.join (cove1.square 525) 395 5 5 coveChecked1square395 coveChecked1square400)) (Guard.join (cove1.square 525) 405 5 10 coveChecked1square405 (Guard.join (cove1.square 525) 410 5 5 coveChecked1square410 coveChecked1square415))) (Guard.join (cove1.square 525) 420 15 20 (Guard.join (cove1.square 525) 420 5 10 coveChecked1square420 (Guard.join (cove1.square 525) 425 5 5 coveChecked1square425 coveChecked1square430)) (Guard.join (cove1.square 525) 435 10 10 (Guard.join (cove1.square 525) 435 5 5 coveChecked1square435 coveChecked1square440) (Guard.join (cove1.square 525) 445 5 5 coveChecked1square445 coveChecked1square450)))) (Guard.join (cove1.square 525) 455 35 35 (Guard.join (cove1.square 525) 455 15 20 (Guard.join (cove1.square 525) 455 5 10 coveChecked1square455 (Guard.join (cove1.square 525) 460 5 5 coveChecked1square460 coveChecked1square465)) (Guard.join (cove1.square 525) 470 10 10 (Guard.join (cove1.square 525) 470 5 5 coveChecked1square470 coveChecked1square475) (Guard.join (cove1.square 525) 480 5 5 coveChecked1square480 coveChecked1square485))) (Guard.join (cove1.square 525) 490 15 20 (Guard.join (cove1.square 525) 490 5 10 coveChecked1square490 (Guard.join (cove1.square 525) 495 5 5 coveChecked1square495 coveChecked1square500)) (Guard.join (cove1.square 525) 505 10 10 (Guard.join (cove1.square 525) 505 5 5 coveChecked1square505 coveChecked1square510) (Guard.join (cove1.square 525) 515 5 5 coveChecked1square515 coveChecked1square520)))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

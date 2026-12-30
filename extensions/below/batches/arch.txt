@@ -1,0 +1,774 @@
+-- begin module InsetArchL0Base
+import InsetArchTest
+import InsetHubReadyL0
+import InsetIronUnitL0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archL0 : Arch :=
+  ⟨aL0,Light.z0,lowL0,fL0,rGL0,unitL0S,bL0,26,26,307⟩
+
+theorem suppliedL0 : archL0.Ready := factsL0
+theorem capL0 : archL0.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0First0000
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0first0 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+0)) 24 = true := by decide +kernel
+
+theorem assembledL0first24 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+24)) 24 = true := by decide +kernel
+
+theorem assembledL0first48 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+48)) 24 = true := by decide +kernel
+
+theorem assembledL0first72 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+72)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0First0096
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0first96 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+96)) 24 = true := by decide +kernel
+
+theorem assembledL0first120 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+120)) 24 = true := by decide +kernel
+
+theorem assembledL0first144 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+144)) 24 = true := by decide +kernel
+
+theorem assembledL0first168 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+168)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0First0192
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0first192 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+192)) 24 = true := by decide +kernel
+
+theorem assembledL0first216 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+216)) 24 = true := by decide +kernel
+
+theorem assembledL0first240 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+240)) 24 = true := by decide +kernel
+
+theorem assembledL0first264 : KitaevCheck.every (fun i => (archL0.first unitL0B) (i+264)) 6 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0Second0000
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0second0 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+0)) 12 = true := by decide +kernel
+
+theorem assembledL0second12 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+12)) 12 = true := by decide +kernel
+
+theorem assembledL0second24 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+24)) 12 = true := by decide +kernel
+
+theorem assembledL0second36 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+36)) 12 = true := by decide +kernel
+
+theorem assembledL0second48 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+48)) 12 = true := by decide +kernel
+
+theorem assembledL0second60 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+60)) 12 = true := by decide +kernel
+
+theorem assembledL0second72 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+72)) 12 = true := by decide +kernel
+
+theorem assembledL0second84 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+84)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0Second0096
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0second96 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+96)) 12 = true := by decide +kernel
+
+theorem assembledL0second108 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+108)) 12 = true := by decide +kernel
+
+theorem assembledL0second120 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+120)) 12 = true := by decide +kernel
+
+theorem assembledL0second132 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+132)) 12 = true := by decide +kernel
+
+theorem assembledL0second144 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+144)) 12 = true := by decide +kernel
+
+theorem assembledL0second156 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+156)) 12 = true := by decide +kernel
+
+theorem assembledL0second168 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+168)) 12 = true := by decide +kernel
+
+theorem assembledL0second180 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+180)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0Second0192
+import InsetArchL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL0second192 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+192)) 12 = true := by decide +kernel
+
+theorem assembledL0second204 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+204)) 12 = true := by decide +kernel
+
+theorem assembledL0second216 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+216)) 12 = true := by decide +kernel
+
+theorem assembledL0second228 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+228)) 12 = true := by decide +kernel
+
+theorem assembledL0second240 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+240)) 12 = true := by decide +kernel
+
+theorem assembledL0second252 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+252)) 12 = true := by decide +kernel
+
+theorem assembledL0second264 : KitaevCheck.every (fun i => (archL0.second unitL0B) (i+264)) 6 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL0Pass
+import InsetArchL0First0000
+import InsetArchL0First0096
+import InsetArchL0First0192
+import InsetArchL0Second0000
+import InsetArchL0Second0096
+import InsetArchL0Second0192
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem checkedArchL0 : archL0.Checked unitL0B where
+  cap := capL0
+  roots := Guard.complete (archL0.first unitL0B) 270 (Guard.join (archL0.first unitL0B) 0 144 126 (Guard.join (archL0.first unitL0B) 0 72 72 (Guard.join (archL0.first unitL0B) 0 24 48 assembledL0first0 (Guard.join (archL0.first unitL0B) 24 24 24 assembledL0first24 assembledL0first48)) (Guard.join (archL0.first unitL0B) 72 24 48 assembledL0first72 (Guard.join (archL0.first unitL0B) 96 24 24 assembledL0first96 assembledL0first120))) (Guard.join (archL0.first unitL0B) 144 72 54 (Guard.join (archL0.first unitL0B) 144 24 48 assembledL0first144 (Guard.join (archL0.first unitL0B) 168 24 24 assembledL0first168 assembledL0first192)) (Guard.join (archL0.first unitL0B) 216 24 30 assembledL0first216 (Guard.join (archL0.first unitL0B) 240 24 6 assembledL0first240 assembledL0first264))))
+  costs := Guard.complete (archL0.second unitL0B) 270 (Guard.join (archL0.second unitL0B) 0 132 138 (Guard.join (archL0.second unitL0B) 0 60 72 (Guard.join (archL0.second unitL0B) 0 24 36 (Guard.join (archL0.second unitL0B) 0 12 12 assembledL0second0 assembledL0second12) (Guard.join (archL0.second unitL0B) 24 12 24 assembledL0second24 (Guard.join (archL0.second unitL0B) 36 12 12 assembledL0second36 assembledL0second48))) (Guard.join (archL0.second unitL0B) 60 36 36 (Guard.join (archL0.second unitL0B) 60 12 24 assembledL0second60 (Guard.join (archL0.second unitL0B) 72 12 12 assembledL0second72 assembledL0second84)) (Guard.join (archL0.second unitL0B) 96 12 24 assembledL0second96 (Guard.join (archL0.second unitL0B) 108 12 12 assembledL0second108 assembledL0second120)))) (Guard.join (archL0.second unitL0B) 132 72 66 (Guard.join (archL0.second unitL0B) 132 36 36 (Guard.join (archL0.second unitL0B) 132 12 24 assembledL0second132 (Guard.join (archL0.second unitL0B) 144 12 12 assembledL0second144 assembledL0second156)) (Guard.join (archL0.second unitL0B) 168 12 24 assembledL0second168 (Guard.join (archL0.second unitL0B) 180 12 12 assembledL0second180 assembledL0second192))) (Guard.join (archL0.second unitL0B) 204 36 30 (Guard.join (archL0.second unitL0B) 204 12 24 assembledL0second204 (Guard.join (archL0.second unitL0B) 216 12 12 assembledL0second216 assembledL0second228)) (Guard.join (archL0.second unitL0B) 240 12 18 assembledL0second240 (Guard.join (archL0.second unitL0B) 252 12 6 assembledL0second252 assembledL0second264)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Base
+import InsetArchTest
+import InsetHubReadyR0
+import InsetIronUnitR0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archR0 : Arch :=
+  ⟨aR0,Low.delta,lowR0,fR0,rGR0,unitR0S,bR0,38,0,307⟩
+
+theorem suppliedR0 : archR0.Ready := factsR0
+theorem capR0 : archR0.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0First0000
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0first0 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+0)) 24 = true := by decide +kernel
+
+theorem assembledR0first24 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+24)) 24 = true := by decide +kernel
+
+theorem assembledR0first48 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+48)) 24 = true := by decide +kernel
+
+theorem assembledR0first72 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+72)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0First0096
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0first96 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+96)) 24 = true := by decide +kernel
+
+theorem assembledR0first120 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+120)) 24 = true := by decide +kernel
+
+theorem assembledR0first144 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+144)) 24 = true := by decide +kernel
+
+theorem assembledR0first168 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+168)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0First0192
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0first192 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+192)) 24 = true := by decide +kernel
+
+theorem assembledR0first216 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+216)) 24 = true := by decide +kernel
+
+theorem assembledR0first240 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+240)) 24 = true := by decide +kernel
+
+theorem assembledR0first264 : KitaevCheck.every (fun i => (archR0.first unitR0B) (i+264)) 14 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Second0000
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0second0 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+0)) 12 = true := by decide +kernel
+
+theorem assembledR0second12 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+12)) 12 = true := by decide +kernel
+
+theorem assembledR0second24 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+24)) 12 = true := by decide +kernel
+
+theorem assembledR0second36 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+36)) 12 = true := by decide +kernel
+
+theorem assembledR0second48 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+48)) 12 = true := by decide +kernel
+
+theorem assembledR0second60 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+60)) 12 = true := by decide +kernel
+
+theorem assembledR0second72 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+72)) 12 = true := by decide +kernel
+
+theorem assembledR0second84 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+84)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Second0096
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0second96 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+96)) 12 = true := by decide +kernel
+
+theorem assembledR0second108 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+108)) 12 = true := by decide +kernel
+
+theorem assembledR0second120 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+120)) 12 = true := by decide +kernel
+
+theorem assembledR0second132 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+132)) 12 = true := by decide +kernel
+
+theorem assembledR0second144 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+144)) 12 = true := by decide +kernel
+
+theorem assembledR0second156 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+156)) 12 = true := by decide +kernel
+
+theorem assembledR0second168 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+168)) 12 = true := by decide +kernel
+
+theorem assembledR0second180 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+180)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Second0192
+import InsetArchR0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR0second192 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+192)) 12 = true := by decide +kernel
+
+theorem assembledR0second204 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+204)) 12 = true := by decide +kernel
+
+theorem assembledR0second216 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+216)) 12 = true := by decide +kernel
+
+theorem assembledR0second228 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+228)) 12 = true := by decide +kernel
+
+theorem assembledR0second240 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+240)) 12 = true := by decide +kernel
+
+theorem assembledR0second252 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+252)) 12 = true := by decide +kernel
+
+theorem assembledR0second264 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+264)) 12 = true := by decide +kernel
+
+theorem assembledR0second276 : KitaevCheck.every (fun i => (archR0.second unitR0B) (i+276)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Pass
+import InsetArchR0First0000
+import InsetArchR0First0096
+import InsetArchR0First0192
+import InsetArchR0Second0000
+import InsetArchR0Second0096
+import InsetArchR0Second0192
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem checkedArchR0 : archR0.Checked unitR0B where
+  cap := capR0
+  roots := Guard.complete (archR0.first unitR0B) 278 (Guard.join (archR0.first unitR0B) 0 144 134 (Guard.join (archR0.first unitR0B) 0 72 72 (Guard.join (archR0.first unitR0B) 0 24 48 assembledR0first0 (Guard.join (archR0.first unitR0B) 24 24 24 assembledR0first24 assembledR0first48)) (Guard.join (archR0.first unitR0B) 72 24 48 assembledR0first72 (Guard.join (archR0.first unitR0B) 96 24 24 assembledR0first96 assembledR0first120))) (Guard.join (archR0.first unitR0B) 144 72 62 (Guard.join (archR0.first unitR0B) 144 24 48 assembledR0first144 (Guard.join (archR0.first unitR0B) 168 24 24 assembledR0first168 assembledR0first192)) (Guard.join (archR0.first unitR0B) 216 24 38 assembledR0first216 (Guard.join (archR0.first unitR0B) 240 24 14 assembledR0first240 assembledR0first264))))
+  costs := Guard.complete (archR0.second unitR0B) 278 (Guard.join (archR0.second unitR0B) 0 144 134 (Guard.join (archR0.second unitR0B) 0 72 72 (Guard.join (archR0.second unitR0B) 0 36 36 (Guard.join (archR0.second unitR0B) 0 12 24 assembledR0second0 (Guard.join (archR0.second unitR0B) 12 12 12 assembledR0second12 assembledR0second24)) (Guard.join (archR0.second unitR0B) 36 12 24 assembledR0second36 (Guard.join (archR0.second unitR0B) 48 12 12 assembledR0second48 assembledR0second60))) (Guard.join (archR0.second unitR0B) 72 36 36 (Guard.join (archR0.second unitR0B) 72 12 24 assembledR0second72 (Guard.join (archR0.second unitR0B) 84 12 12 assembledR0second84 assembledR0second96)) (Guard.join (archR0.second unitR0B) 108 12 24 assembledR0second108 (Guard.join (archR0.second unitR0B) 120 12 12 assembledR0second120 assembledR0second132)))) (Guard.join (archR0.second unitR0B) 144 72 62 (Guard.join (archR0.second unitR0B) 144 36 36 (Guard.join (archR0.second unitR0B) 144 12 24 assembledR0second144 (Guard.join (archR0.second unitR0B) 156 12 12 assembledR0second156 assembledR0second168)) (Guard.join (archR0.second unitR0B) 180 12 24 assembledR0second180 (Guard.join (archR0.second unitR0B) 192 12 12 assembledR0second192 assembledR0second204))) (Guard.join (archR0.second unitR0B) 216 36 26 (Guard.join (archR0.second unitR0B) 216 12 24 assembledR0second216 (Guard.join (archR0.second unitR0B) 228 12 12 assembledR0second228 assembledR0second240)) (Guard.join (archR0.second unitR0B) 252 12 14 assembledR0second252 (Guard.join (archR0.second unitR0B) 264 12 2 assembledR0second264 assembledR0second276)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchSupport0
+import InsetArchCost
+import InsetRimSetup0
+import InsetArchL0Pass
+import InsetArchR0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Tables
+theorem large0 : cfg0.Large :=
+  ⟨suppliedL0.rep checkedArchL0 passL0B,suppliedR0.rep checkedArchR0 passR0B⟩
+
+theorem supports0 : cfg0.sheet.Supports := known0.supports large0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Base
+import InsetArchTest
+import InsetHubReadyL1
+import InsetIronUnitL1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archL1 : Arch :=
+  ⟨aL1,Light.z1,lowL1,fL1,rGL1,unitL1S,bL1,26,26,299⟩
+
+theorem suppliedL1 : archL1.Ready := factsL1
+theorem capL1 : archL1.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1First0000
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1first0 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+0)) 24 = true := by decide +kernel
+
+theorem assembledL1first24 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+24)) 24 = true := by decide +kernel
+
+theorem assembledL1first48 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+48)) 24 = true := by decide +kernel
+
+theorem assembledL1first72 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+72)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1First0096
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1first96 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+96)) 24 = true := by decide +kernel
+
+theorem assembledL1first120 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+120)) 24 = true := by decide +kernel
+
+theorem assembledL1first144 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+144)) 24 = true := by decide +kernel
+
+theorem assembledL1first168 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+168)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1First0192
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1first192 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+192)) 24 = true := by decide +kernel
+
+theorem assembledL1first216 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+216)) 24 = true := by decide +kernel
+
+theorem assembledL1first240 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+240)) 24 = true := by decide +kernel
+
+theorem assembledL1first264 : KitaevCheck.every (fun i => (archL1.first unitL1B) (i+264)) 6 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Second0000
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1second0 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+0)) 12 = true := by decide +kernel
+
+theorem assembledL1second12 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+12)) 12 = true := by decide +kernel
+
+theorem assembledL1second24 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+24)) 12 = true := by decide +kernel
+
+theorem assembledL1second36 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+36)) 12 = true := by decide +kernel
+
+theorem assembledL1second48 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+48)) 12 = true := by decide +kernel
+
+theorem assembledL1second60 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+60)) 12 = true := by decide +kernel
+
+theorem assembledL1second72 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+72)) 12 = true := by decide +kernel
+
+theorem assembledL1second84 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+84)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Second0096
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1second96 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+96)) 12 = true := by decide +kernel
+
+theorem assembledL1second108 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+108)) 12 = true := by decide +kernel
+
+theorem assembledL1second120 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+120)) 12 = true := by decide +kernel
+
+theorem assembledL1second132 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+132)) 12 = true := by decide +kernel
+
+theorem assembledL1second144 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+144)) 12 = true := by decide +kernel
+
+theorem assembledL1second156 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+156)) 12 = true := by decide +kernel
+
+theorem assembledL1second168 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+168)) 12 = true := by decide +kernel
+
+theorem assembledL1second180 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+180)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Second0192
+import InsetArchL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledL1second192 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+192)) 12 = true := by decide +kernel
+
+theorem assembledL1second204 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+204)) 12 = true := by decide +kernel
+
+theorem assembledL1second216 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+216)) 12 = true := by decide +kernel
+
+theorem assembledL1second228 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+228)) 12 = true := by decide +kernel
+
+theorem assembledL1second240 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+240)) 12 = true := by decide +kernel
+
+theorem assembledL1second252 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+252)) 12 = true := by decide +kernel
+
+theorem assembledL1second264 : KitaevCheck.every (fun i => (archL1.second unitL1B) (i+264)) 6 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Pass
+import InsetArchL1First0000
+import InsetArchL1First0096
+import InsetArchL1First0192
+import InsetArchL1Second0000
+import InsetArchL1Second0096
+import InsetArchL1Second0192
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem checkedArchL1 : archL1.Checked unitL1B where
+  cap := capL1
+  roots := Guard.complete (archL1.first unitL1B) 270 (Guard.join (archL1.first unitL1B) 0 144 126 (Guard.join (archL1.first unitL1B) 0 72 72 (Guard.join (archL1.first unitL1B) 0 24 48 assembledL1first0 (Guard.join (archL1.first unitL1B) 24 24 24 assembledL1first24 assembledL1first48)) (Guard.join (archL1.first unitL1B) 72 24 48 assembledL1first72 (Guard.join (archL1.first unitL1B) 96 24 24 assembledL1first96 assembledL1first120))) (Guard.join (archL1.first unitL1B) 144 72 54 (Guard.join (archL1.first unitL1B) 144 24 48 assembledL1first144 (Guard.join (archL1.first unitL1B) 168 24 24 assembledL1first168 assembledL1first192)) (Guard.join (archL1.first unitL1B) 216 24 30 assembledL1first216 (Guard.join (archL1.first unitL1B) 240 24 6 assembledL1first240 assembledL1first264))))
+  costs := Guard.complete (archL1.second unitL1B) 270 (Guard.join (archL1.second unitL1B) 0 132 138 (Guard.join (archL1.second unitL1B) 0 60 72 (Guard.join (archL1.second unitL1B) 0 24 36 (Guard.join (archL1.second unitL1B) 0 12 12 assembledL1second0 assembledL1second12) (Guard.join (archL1.second unitL1B) 24 12 24 assembledL1second24 (Guard.join (archL1.second unitL1B) 36 12 12 assembledL1second36 assembledL1second48))) (Guard.join (archL1.second unitL1B) 60 36 36 (Guard.join (archL1.second unitL1B) 60 12 24 assembledL1second60 (Guard.join (archL1.second unitL1B) 72 12 12 assembledL1second72 assembledL1second84)) (Guard.join (archL1.second unitL1B) 96 12 24 assembledL1second96 (Guard.join (archL1.second unitL1B) 108 12 12 assembledL1second108 assembledL1second120)))) (Guard.join (archL1.second unitL1B) 132 72 66 (Guard.join (archL1.second unitL1B) 132 36 36 (Guard.join (archL1.second unitL1B) 132 12 24 assembledL1second132 (Guard.join (archL1.second unitL1B) 144 12 12 assembledL1second144 assembledL1second156)) (Guard.join (archL1.second unitL1B) 168 12 24 assembledL1second168 (Guard.join (archL1.second unitL1B) 180 12 12 assembledL1second180 assembledL1second192))) (Guard.join (archL1.second unitL1B) 204 36 30 (Guard.join (archL1.second unitL1B) 204 12 24 assembledL1second204 (Guard.join (archL1.second unitL1B) 216 12 12 assembledL1second216 assembledL1second228)) (Guard.join (archL1.second unitL1B) 240 12 18 assembledL1second240 (Guard.join (archL1.second unitL1B) 252 12 6 assembledL1second252 assembledL1second264)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Base
+import InsetArchTest
+import InsetHubReadyR1
+import InsetIronUnitR1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archR1 : Arch :=
+  ⟨aR1,Low.delta,lowR1,fR1,rGR1,unitR1S,bR1,38,0,299⟩
+
+theorem suppliedR1 : archR1.Ready := factsR1
+theorem capR1 : archR1.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1First0000
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1first0 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+0)) 24 = true := by decide +kernel
+
+theorem assembledR1first24 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+24)) 24 = true := by decide +kernel
+
+theorem assembledR1first48 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+48)) 24 = true := by decide +kernel
+
+theorem assembledR1first72 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+72)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1First0096
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1first96 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+96)) 24 = true := by decide +kernel
+
+theorem assembledR1first120 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+120)) 24 = true := by decide +kernel
+
+theorem assembledR1first144 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+144)) 24 = true := by decide +kernel
+
+theorem assembledR1first168 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+168)) 24 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1First0192
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1first192 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+192)) 24 = true := by decide +kernel
+
+theorem assembledR1first216 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+216)) 24 = true := by decide +kernel
+
+theorem assembledR1first240 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+240)) 24 = true := by decide +kernel
+
+theorem assembledR1first264 : KitaevCheck.every (fun i => (archR1.first unitR1B) (i+264)) 14 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Second0000
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1second0 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+0)) 12 = true := by decide +kernel
+
+theorem assembledR1second12 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+12)) 12 = true := by decide +kernel
+
+theorem assembledR1second24 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+24)) 12 = true := by decide +kernel
+
+theorem assembledR1second36 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+36)) 12 = true := by decide +kernel
+
+theorem assembledR1second48 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+48)) 12 = true := by decide +kernel
+
+theorem assembledR1second60 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+60)) 12 = true := by decide +kernel
+
+theorem assembledR1second72 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+72)) 12 = true := by decide +kernel
+
+theorem assembledR1second84 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+84)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Second0096
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1second96 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+96)) 12 = true := by decide +kernel
+
+theorem assembledR1second108 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+108)) 12 = true := by decide +kernel
+
+theorem assembledR1second120 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+120)) 12 = true := by decide +kernel
+
+theorem assembledR1second132 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+132)) 12 = true := by decide +kernel
+
+theorem assembledR1second144 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+144)) 12 = true := by decide +kernel
+
+theorem assembledR1second156 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+156)) 12 = true := by decide +kernel
+
+theorem assembledR1second168 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+168)) 12 = true := by decide +kernel
+
+theorem assembledR1second180 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+180)) 12 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Second0192
+import InsetArchR1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+theorem assembledR1second192 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+192)) 12 = true := by decide +kernel
+
+theorem assembledR1second204 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+204)) 12 = true := by decide +kernel
+
+theorem assembledR1second216 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+216)) 12 = true := by decide +kernel
+
+theorem assembledR1second228 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+228)) 12 = true := by decide +kernel
+
+theorem assembledR1second240 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+240)) 12 = true := by decide +kernel
+
+theorem assembledR1second252 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+252)) 12 = true := by decide +kernel
+
+theorem assembledR1second264 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+264)) 12 = true := by decide +kernel
+
+theorem assembledR1second276 : KitaevCheck.every (fun i => (archR1.second unitR1B) (i+276)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Pass
+import InsetArchR1First0000
+import InsetArchR1First0096
+import InsetArchR1First0192
+import InsetArchR1Second0000
+import InsetArchR1Second0096
+import InsetArchR1Second0192
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem checkedArchR1 : archR1.Checked unitR1B where
+  cap := capR1
+  roots := Guard.complete (archR1.first unitR1B) 278 (Guard.join (archR1.first unitR1B) 0 144 134 (Guard.join (archR1.first unitR1B) 0 72 72 (Guard.join (archR1.first unitR1B) 0 24 48 assembledR1first0 (Guard.join (archR1.first unitR1B) 24 24 24 assembledR1first24 assembledR1first48)) (Guard.join (archR1.first unitR1B) 72 24 48 assembledR1first72 (Guard.join (archR1.first unitR1B) 96 24 24 assembledR1first96 assembledR1first120))) (Guard.join (archR1.first unitR1B) 144 72 62 (Guard.join (archR1.first unitR1B) 144 24 48 assembledR1first144 (Guard.join (archR1.first unitR1B) 168 24 24 assembledR1first168 assembledR1first192)) (Guard.join (archR1.first unitR1B) 216 24 38 assembledR1first216 (Guard.join (archR1.first unitR1B) 240 24 14 assembledR1first240 assembledR1first264))))
+  costs := Guard.complete (archR1.second unitR1B) 278 (Guard.join (archR1.second unitR1B) 0 144 134 (Guard.join (archR1.second unitR1B) 0 72 72 (Guard.join (archR1.second unitR1B) 0 36 36 (Guard.join (archR1.second unitR1B) 0 12 24 assembledR1second0 (Guard.join (archR1.second unitR1B) 12 12 12 assembledR1second12 assembledR1second24)) (Guard.join (archR1.second unitR1B) 36 12 24 assembledR1second36 (Guard.join (archR1.second unitR1B) 48 12 12 assembledR1second48 assembledR1second60))) (Guard.join (archR1.second unitR1B) 72 36 36 (Guard.join (archR1.second unitR1B) 72 12 24 assembledR1second72 (Guard.join (archR1.second unitR1B) 84 12 12 assembledR1second84 assembledR1second96)) (Guard.join (archR1.second unitR1B) 108 12 24 assembledR1second108 (Guard.join (archR1.second unitR1B) 120 12 12 assembledR1second120 assembledR1second132)))) (Guard.join (archR1.second unitR1B) 144 72 62 (Guard.join (archR1.second unitR1B) 144 36 36 (Guard.join (archR1.second unitR1B) 144 12 24 assembledR1second144 (Guard.join (archR1.second unitR1B) 156 12 12 assembledR1second156 assembledR1second168)) (Guard.join (archR1.second unitR1B) 180 12 24 assembledR1second180 (Guard.join (archR1.second unitR1B) 192 12 12 assembledR1second192 assembledR1second204))) (Guard.join (archR1.second unitR1B) 216 36 26 (Guard.join (archR1.second unitR1B) 216 12 24 assembledR1second216 (Guard.join (archR1.second unitR1B) 228 12 12 assembledR1second228 assembledR1second240)) (Guard.join (archR1.second unitR1B) 252 12 14 assembledR1second252 (Guard.join (archR1.second unitR1B) 264 12 2 assembledR1second264 assembledR1second276)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchSupport1
+import InsetArchCost
+import InsetRimSetup1
+import InsetArchL1Pass
+import InsetArchR1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Tables
+theorem large1 : cfg1.Large :=
+  ⟨suppliedL1.rep checkedArchL1 passL1B,suppliedR1.rep checkedArchR1 passR1B⟩
+
+theorem supports1 : cfg1.sheet.Supports := known1.supports large1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

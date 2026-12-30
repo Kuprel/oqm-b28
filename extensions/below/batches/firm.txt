@@ -1,0 +1,184 @@
+-- begin module InsetFirm01
+import InsetCoveSafe
+import InsetRackActual01
+import InsetArrayMatch01
+import InsetMetal01Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem bound01 :
+    precise cfg0.sheet.s.full.tag (extraTag cfg0.b)
+      (trial01.error cfg0.sheet.s.full cfg0.b cfg0.sheet.s.route.low cfg0.sheet.A cfg0.sheet.leftCost (fun t => cfg0.sheet.leftLoad (plan0.triples t))) ∧
+    Near (Frame.ord 525) (Frame.ord 525) (Cove.contribution 525 F01MP00000 F01GP00000) scale
+      (cfg0.sheet.frontPart plan0.triples trial01) (1/2^51 + 2*(1/2^185)) := by
+  have hh := match01.bound (p := cfg0.h) (r := j) (s := Frame.ord 525) b01pass
+    known0.v (by decide) (by decide) (by decide) known0.vRep known0.upper.sym
+  have hb : ((1000:ℕ):ℝ)/1000 = 1 := by norm_num
+  simp only [hb,one_smul] at hh
+  constructor
+  · have hr := pass01.force (a := i) (p := cfg0.h) (r := j) (s := Frame.ord 525)
+      b01pass (by decide) (by decide) (by decide)
+      large0.left.port known0.vRep.port explains01 hh.1
+    exact hr
+  · exact Cove.contribution_near pairing01 hh.2
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetFirm00
+import InsetCoveSafe
+import InsetRackActual00
+import InsetArrayMatch00
+import InsetMetal00Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem bound00 :
+    precise cfg0.sheet.t.full.tag (extraTag cfg0.a)
+      (trial00.error cfg0.sheet.t.full cfg0.a cfg0.sheet.t.route.low cfg0.sheet.B cfg0.sheet.rightCost (fun t => cfg0.sheet.rightLoad (plan0.triples t))) ∧
+    Near (Frame.ord 525) (Frame.ord 525) (Cove.contribution 525 F00MP00000 F00GP00000) scale
+      (cfg0.sheet.backPart plan0.triples trial00) (1/2^51 + 2*(1/2^185)) := by
+  have hh := match00.bound (p := cfg0.g) (r := i) (s := Frame.ord 525) b00pass
+    known0.w (by decide) (by decide) (by decide) known0.wRep known0.symW
+  have hb : ((307:ℕ):ℝ)/1000 = cfg0.β := by norm_num [cfg0]
+  rw [hb] at hh
+  constructor
+  · have hr := pass00.force (a := j) (p := cfg0.g) (r := i) (s := Frame.ord 525)
+      b00pass (by decide) (by decide) (by decide)
+      large0.right.port known0.wRep.port explains00 hh.1
+    simp only [add_zero] at hr
+    exact hr
+  · exact Cove.contribution_near pairing00 hh.2
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetFirmEnd0
+import InsetPlateComplete
+import InsetSlotApply0
+import InsetCoveSafe
+import InsetCove0Pass
+import InsetFirm01
+import InsetFirm00
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem wall0 :
+    cfg0.sheet.Boundary plan0.triples trial01 trial00 where
+  dim := by rw [Fintype.card_fin]; decide
+  span := span0
+  sizeL := by decide
+  sizeR := by decide
+  left := bound01.1
+  right := bound00.1
+  safe := coveChecked0.join (p := Frame.ord 525) (by decide) middle0 bound01.2 bound00.2
+
+theorem tests0 : cfg0.sheet.Tests := wall0.tests known0.ready supports0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetFirm11
+import InsetCoveSafe
+import InsetRackActual11
+import InsetArrayMatch11
+import InsetMetal11Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem bound11 :
+    precise cfg1.sheet.s.full.tag (extraTag cfg1.b)
+      (trial11.error cfg1.sheet.s.full cfg1.b cfg1.sheet.s.route.low cfg1.sheet.A cfg1.sheet.leftCost (fun t => cfg1.sheet.leftLoad (plan1.triples t))) ∧
+    Near (Frame.ord 525) (Frame.ord 525) (Cove.contribution 525 F11MP00000 F11GP00000) scale
+      (cfg1.sheet.frontPart plan1.triples trial11) (1/2^51 + 2*(1/2^185)) := by
+  have hh := match11.bound (p := cfg1.h) (r := j) (s := Frame.ord 525) b11pass
+    known1.v (by decide) (by decide) (by decide) known1.vRep known1.upper.sym
+  have hb : ((1000:ℕ):ℝ)/1000 = 1 := by norm_num
+  simp only [hb,one_smul] at hh
+  constructor
+  · have hr := pass11.force (a := i) (p := cfg1.h) (r := j) (s := Frame.ord 525)
+      b11pass (by decide) (by decide) (by decide)
+      large1.left.port known1.vRep.port explains11 hh.1
+    exact hr
+  · exact Cove.contribution_near pairing11 hh.2
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetFirm10
+import InsetCoveSafe
+import InsetRackActual10
+import InsetArrayMatch10
+import InsetMetal10Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem bound10 :
+    precise cfg1.sheet.t.full.tag (extraTag cfg1.a)
+      (trial10.error cfg1.sheet.t.full cfg1.a cfg1.sheet.t.route.low cfg1.sheet.B cfg1.sheet.rightCost (fun t => cfg1.sheet.rightLoad (plan1.triples t))) ∧
+    Near (Frame.ord 525) (Frame.ord 525) (Cove.contribution 525 F10MP00000 F10GP00000) scale
+      (cfg1.sheet.backPart plan1.triples trial10) (1/2^51 + 2*(1/2^185)) := by
+  have hh := match10.bound (p := cfg1.g) (r := i) (s := Frame.ord 525) b10pass
+    known1.w (by decide) (by decide) (by decide) known1.wRep known1.symW
+  have hb : ((299:ℕ):ℝ)/1000 = cfg1.β := by norm_num [cfg1]
+  rw [hb] at hh
+  constructor
+  · have hr := pass10.force (a := j) (p := cfg1.g) (r := i) (s := Frame.ord 525)
+      b10pass (by decide) (by decide) (by decide)
+      large1.right.port known1.wRep.port explains10 hh.1
+    simp only [add_zero] at hr
+    exact hr
+  · exact Cove.contribution_near pairing10 hh.2
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetFirmEnd1
+import InsetPlateComplete
+import InsetSlotApply1
+import InsetCoveSafe
+import InsetCove1Pass
+import InsetFirm11
+import InsetFirm10
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Basis Ends.Line Setting Metal Minor
+
+theorem wall1 :
+    cfg1.sheet.Boundary plan1.triples trial11 trial10 where
+  dim := by rw [Fintype.card_fin]; decide
+  span := span1
+  sizeL := by decide
+  sizeR := by decide
+  left := bound11.1
+  right := bound10.1
+  safe := coveChecked1.join (p := Frame.ord 525) (by decide) middle1 bound11.2 bound10.2
+
+theorem tests1 : cfg1.sheet.Tests := wall1.tests known1.ready supports1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

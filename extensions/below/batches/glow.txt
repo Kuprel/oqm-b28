@@ -1,0 +1,2558 @@
+-- begin module InsetGlowC0Low00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0low0 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedC0low12 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedC0low24 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A false) (i+24)) 2 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0High00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0high0 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedC0high12 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedC0high24 : KitaevCheck.every (fun i => (rC0.copyA 26 rGL0.A true) (i+24)) 2 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Left00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0left0 : KitaevCheck.every (fun i => (rC0.copyB rGR0.A false) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Right00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0right0 : KitaevCheck.every (fun i => (rC0.copyB rGR0.A true) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Root00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedC0root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedC0root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedC0root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedC0root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedC0root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedC0root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedC0root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Drive00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0drive0 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedC0drive48 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedC0drive96 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedC0drive144 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedC0drive192 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedC0drive240 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedC0drive288 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedC0drive336 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedC0drive384 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedC0drive432 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedC0drive480 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedC0drive528 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedC0drive576 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedC0drive624 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedC0drive672 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedC0drive720 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedC0drive768 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedC0drive816 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedC0drive864 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedC0drive912 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedC0drive960 : KitaevCheck.every (fun i => (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Read00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayC0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0read0 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedC0read96 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedC0read192 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedC0read288 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedC0read384 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedC0read480 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedC0read576 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedC0read672 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedC0read768 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedC0read864 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedC0read960 : KitaevCheck.every (fun i => (rC0.checkDiff 525) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC0Pass
+import InsetGlowC0Low00000
+import InsetGlowC0High00000
+import InsetGlowC0Left00000
+import InsetGlowC0Right00000
+import InsetGlowC0Root00000
+import InsetGlowC0Drive00000
+import InsetGlowC0Read00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC0 : rC0.Linked 26 26 38 525 rGL0.A rGR0.A lowL0.Y (plan0.grid 0) where
+  low := Guard.complete (rC0.copyA 26 rGL0.A false) 26 (Guard.join (rC0.copyA 26 rGL0.A false) 0 12 14 linkedC0low0 (Guard.join (rC0.copyA 26 rGL0.A false) 12 12 2 linkedC0low12 linkedC0low24))
+  high := Guard.complete (rC0.copyA 26 rGL0.A true) 26 (Guard.join (rC0.copyA 26 rGL0.A true) 0 12 14 linkedC0high0 (Guard.join (rC0.copyA 26 rGL0.A true) 12 12 2 linkedC0high12 linkedC0high24))
+  left := Guard.complete (rC0.copyB rGR0.A false) 38 linkedC0left0
+  right := Guard.complete (rC0.copyB rGR0.A true) 38 linkedC0right0
+  root := Guard.complete (Relay.checkX 525 (plan0.grid 0)) 988 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 512 476 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 256 256 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 128 128 linkedC0root0 linkedC0root128) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 256 128 128 linkedC0root256 linkedC0root384)) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 512 256 220 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 512 128 128 linkedC0root512 linkedC0root640) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 768 128 92 linkedC0root768 linkedC0root896)))
+  drive := Guard.complete (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 988 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 0 480 508 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 0 240 240 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 0 96 144 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 0 48 48 linkedC0drive0 linkedC0drive48) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 96 48 96 linkedC0drive96 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 144 48 48 linkedC0drive144 linkedC0drive192))) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 240 96 144 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 240 48 48 linkedC0drive240 linkedC0drive288) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 336 48 96 linkedC0drive336 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 384 48 48 linkedC0drive384 linkedC0drive432)))) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 480 240 268 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 480 96 144 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 480 48 48 linkedC0drive480 linkedC0drive528) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 576 48 96 linkedC0drive576 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 624 48 48 linkedC0drive624 linkedC0drive672))) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 720 144 124 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 720 48 96 linkedC0drive720 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 768 48 48 linkedC0drive768 linkedC0drive816)) (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 864 48 76 linkedC0drive864 (Guard.join (rC0.drive 26 38 525 lowL0.Y (plan0.grid 0)) 912 48 28 linkedC0drive912 linkedC0drive960)))))
+  read := Guard.complete (rC0.checkDiff 525) 988 (Guard.join (rC0.checkDiff 525) 0 480 508 (Guard.join (rC0.checkDiff 525) 0 192 288 (Guard.join (rC0.checkDiff 525) 0 96 96 linkedC0read0 linkedC0read96) (Guard.join (rC0.checkDiff 525) 192 96 192 linkedC0read192 (Guard.join (rC0.checkDiff 525) 288 96 96 linkedC0read288 linkedC0read384))) (Guard.join (rC0.checkDiff 525) 480 288 220 (Guard.join (rC0.checkDiff 525) 480 96 192 linkedC0read480 (Guard.join (rC0.checkDiff 525) 576 96 96 linkedC0read576 linkedC0read672)) (Guard.join (rC0.checkDiff 525) 768 96 124 linkedC0read768 (Guard.join (rC0.checkDiff 525) 864 96 28 linkedC0read864 linkedC0read960))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Low00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0low0 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAL0low12 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAL0low24 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAL0low36 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAL0low48 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAL0low60 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAL0low72 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAL0low84 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+84)) 12 = true := by decide +kernel
+
+theorem linkedAL0low96 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+96)) 12 = true := by decide +kernel
+
+theorem linkedAL0low108 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B false) (i+108)) 6 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0High00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0high0 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAL0high12 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAL0high24 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAL0high36 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAL0high48 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAL0high60 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAL0high72 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAL0high84 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+84)) 12 = true := by decide +kernel
+
+theorem linkedAL0high96 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+96)) 12 = true := by decide +kernel
+
+theorem linkedAL0high108 : KitaevCheck.every (fun i => (rAL0.copyA 114 rGL0.B true) (i+108)) 6 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Left00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0left0 : KitaevCheck.every (fun i => (rAL0.copyB rGR0.A false) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Right00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0right0 : KitaevCheck.every (fun i => (rAL0.copyB rGR0.A true) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Root00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedAL0root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedAL0root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedAL0root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedAL0root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedAL0root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedAL0root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedAL0root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan0.grid 0)) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Drive00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0drive0 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive48 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive96 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive144 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive192 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive240 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive288 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive336 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive384 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive432 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive480 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive528 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive576 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive624 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive672 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive720 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive768 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive816 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive864 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive912 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive960 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+960)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1008 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1008)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Drive01056
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0drive1056 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1056)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1104 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1104)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1152 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1152)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1200 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1200)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1248 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1248)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1296 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1296)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1344 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1344)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1392 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1392)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1440 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1440)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1488 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1488)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1536 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1536)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1584 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1584)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1632 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1632)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1680 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1680)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1728 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1728)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1776 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1776)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1824 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1824)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1872 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1872)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1920 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1920)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive1968 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+1968)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2016 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2016)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2064 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2064)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Drive02112
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0drive2112 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2112)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2160 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2160)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2208 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2208)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2256 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2256)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2304 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2304)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2352 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2352)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2400 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2400)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2448 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2448)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2496 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2496)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2544 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2544)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2592 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2592)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2640 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2640)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2688 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2688)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2736 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2736)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2784 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2784)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2832 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2832)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2880 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2880)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2928 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2928)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive2976 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+2976)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3024 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3024)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3072 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3072)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3120 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3120)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Drive03168
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0drive3168 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3168)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3216 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3216)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3264 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3264)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3312 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3312)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3360 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3360)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3408 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3408)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3456 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3456)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3504 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3504)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3552 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3552)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3600 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3600)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3648 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3648)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3696 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3696)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3744 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3744)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3792 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3792)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3840 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3840)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3888 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3888)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3936 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3936)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive3984 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+3984)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4032 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4032)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4080 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4080)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4128 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4128)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4176 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4176)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Drive04224
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0drive4224 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4224)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4272 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4272)) 48 = true := by decide +kernel
+
+theorem linkedAL0drive4320 : KitaevCheck.every (fun i => (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) (i+4320)) 12 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Read00000
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0read0 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedAL0read96 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedAL0read192 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedAL0read288 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedAL0read384 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedAL0read480 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedAL0read576 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedAL0read672 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedAL0read768 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedAL0read864 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedAL0read960 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+960)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1056 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1056)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1152 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1152)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1248 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1248)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1344 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1344)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1440 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1440)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Read01536
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0read1536 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1536)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1632 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1632)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1728 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1728)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1824 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1824)) 96 = true := by decide +kernel
+
+theorem linkedAL0read1920 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+1920)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2016 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2016)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2112 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2112)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2208 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2208)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2304 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2304)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2400 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2400)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2496 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2496)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2592 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2592)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2688 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2688)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2784 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2784)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2880 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2880)) 96 = true := by decide +kernel
+
+theorem linkedAL0read2976 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+2976)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Read03072
+import InsetGlowTest
+import InsetHubL0
+import InsetRelayGR0Base
+import InsetRelayAL0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0read3072 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3072)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3168 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3168)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3264 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3264)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3360 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3360)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3456 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3456)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3552 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3552)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3648 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3648)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3744 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3744)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3840 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3840)) 96 = true := by decide +kernel
+
+theorem linkedAL0read3936 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+3936)) 96 = true := by decide +kernel
+
+theorem linkedAL0read4032 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+4032)) 96 = true := by decide +kernel
+
+theorem linkedAL0read4128 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+4128)) 96 = true := by decide +kernel
+
+theorem linkedAL0read4224 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+4224)) 96 = true := by decide +kernel
+
+theorem linkedAL0read4320 : KitaevCheck.every (fun i => (rAL0.checkDiff 525) (i+4320)) 12 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL0Pass
+import InsetGlowAL0Low00000
+import InsetGlowAL0High00000
+import InsetGlowAL0Left00000
+import InsetGlowAL0Right00000
+import InsetGlowAL0Root00000
+import InsetGlowAL0Drive00000
+import InsetGlowAL0Drive01056
+import InsetGlowAL0Drive02112
+import InsetGlowAL0Drive03168
+import InsetGlowAL0Drive04224
+import InsetGlowAL0Read00000
+import InsetGlowAL0Read01536
+import InsetGlowAL0Read03072
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL0 : rAL0.Linked 114 26 38 525 rGL0.B rGR0.A bL0.Tt (plan0.grid 0) where
+  low := Guard.complete (rAL0.copyA 114 rGL0.B false) 114 (Guard.join (rAL0.copyA 114 rGL0.B false) 0 60 54 (Guard.join (rAL0.copyA 114 rGL0.B false) 0 24 36 (Guard.join (rAL0.copyA 114 rGL0.B false) 0 12 12 linkedAL0low0 linkedAL0low12) (Guard.join (rAL0.copyA 114 rGL0.B false) 24 12 24 linkedAL0low24 (Guard.join (rAL0.copyA 114 rGL0.B false) 36 12 12 linkedAL0low36 linkedAL0low48))) (Guard.join (rAL0.copyA 114 rGL0.B false) 60 24 30 (Guard.join (rAL0.copyA 114 rGL0.B false) 60 12 12 linkedAL0low60 linkedAL0low72) (Guard.join (rAL0.copyA 114 rGL0.B false) 84 12 18 linkedAL0low84 (Guard.join (rAL0.copyA 114 rGL0.B false) 96 12 6 linkedAL0low96 linkedAL0low108))))
+  high := Guard.complete (rAL0.copyA 114 rGL0.B true) 114 (Guard.join (rAL0.copyA 114 rGL0.B true) 0 60 54 (Guard.join (rAL0.copyA 114 rGL0.B true) 0 24 36 (Guard.join (rAL0.copyA 114 rGL0.B true) 0 12 12 linkedAL0high0 linkedAL0high12) (Guard.join (rAL0.copyA 114 rGL0.B true) 24 12 24 linkedAL0high24 (Guard.join (rAL0.copyA 114 rGL0.B true) 36 12 12 linkedAL0high36 linkedAL0high48))) (Guard.join (rAL0.copyA 114 rGL0.B true) 60 24 30 (Guard.join (rAL0.copyA 114 rGL0.B true) 60 12 12 linkedAL0high60 linkedAL0high72) (Guard.join (rAL0.copyA 114 rGL0.B true) 84 12 18 linkedAL0high84 (Guard.join (rAL0.copyA 114 rGL0.B true) 96 12 6 linkedAL0high96 linkedAL0high108))))
+  left := Guard.complete (rAL0.copyB rGR0.A false) 38 linkedAL0left0
+  right := Guard.complete (rAL0.copyB rGR0.A true) 38 linkedAL0right0
+  root := Guard.complete (Relay.checkX 525 (plan0.grid 0)) 988 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 512 476 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 256 256 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 0 128 128 linkedAL0root0 linkedAL0root128) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 256 128 128 linkedAL0root256 linkedAL0root384)) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 512 256 220 (Guard.join (Relay.checkX 525 (plan0.grid 0)) 512 128 128 linkedAL0root512 linkedAL0root640) (Guard.join (Relay.checkX 525 (plan0.grid 0)) 768 128 92 linkedAL0root768 linkedAL0root896)))
+  drive := Guard.complete (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4332 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 2160 2172 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 1056 1104 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 528 528 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 240 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 96 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 0 48 48 linkedAL0drive0 linkedAL0drive48) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 96 48 96 linkedAL0drive96 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 144 48 48 linkedAL0drive144 linkedAL0drive192))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 240 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 240 48 96 linkedAL0drive240 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 288 48 48 linkedAL0drive288 linkedAL0drive336)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 384 48 96 linkedAL0drive384 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 432 48 48 linkedAL0drive432 linkedAL0drive480)))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 528 240 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 528 96 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 528 48 48 linkedAL0drive528 linkedAL0drive576) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 624 48 96 linkedAL0drive624 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 672 48 48 linkedAL0drive672 linkedAL0drive720))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 768 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 768 48 96 linkedAL0drive768 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 816 48 48 linkedAL0drive816 linkedAL0drive864)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 912 48 96 linkedAL0drive912 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 960 48 48 linkedAL0drive960 linkedAL0drive1008))))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1056 528 576 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1056 240 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1056 96 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1056 48 48 linkedAL0drive1056 linkedAL0drive1104) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1152 48 96 linkedAL0drive1152 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1200 48 48 linkedAL0drive1200 linkedAL0drive1248))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1296 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1296 48 96 linkedAL0drive1296 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1344 48 48 linkedAL0drive1344 linkedAL0drive1392)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1440 48 96 linkedAL0drive1440 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1488 48 48 linkedAL0drive1488 linkedAL0drive1536)))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1584 288 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1584 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1584 48 96 linkedAL0drive1584 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1632 48 48 linkedAL0drive1632 linkedAL0drive1680)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1728 48 96 linkedAL0drive1728 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1776 48 48 linkedAL0drive1776 linkedAL0drive1824))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1872 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1872 48 96 linkedAL0drive1872 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 1920 48 48 linkedAL0drive1920 linkedAL0drive1968)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2016 48 96 linkedAL0drive2016 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2064 48 48 linkedAL0drive2064 linkedAL0drive2112)))))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2160 1104 1068 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2160 528 576 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2160 240 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2160 96 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2160 48 48 linkedAL0drive2160 linkedAL0drive2208) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2256 48 96 linkedAL0drive2256 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2304 48 48 linkedAL0drive2304 linkedAL0drive2352))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2400 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2400 48 96 linkedAL0drive2400 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2448 48 48 linkedAL0drive2448 linkedAL0drive2496)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2544 48 96 linkedAL0drive2544 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2592 48 48 linkedAL0drive2592 linkedAL0drive2640)))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2688 288 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2688 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2688 48 96 linkedAL0drive2688 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2736 48 48 linkedAL0drive2736 linkedAL0drive2784)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2832 48 96 linkedAL0drive2832 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2880 48 48 linkedAL0drive2880 linkedAL0drive2928))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2976 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 2976 48 96 linkedAL0drive2976 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3024 48 48 linkedAL0drive3024 linkedAL0drive3072)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3120 48 96 linkedAL0drive3120 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3168 48 48 linkedAL0drive3168 linkedAL0drive3216))))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3264 528 540 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3264 240 288 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3264 96 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3264 48 48 linkedAL0drive3264 linkedAL0drive3312) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3360 48 96 linkedAL0drive3360 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3408 48 48 linkedAL0drive3408 linkedAL0drive3456))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3504 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3504 48 96 linkedAL0drive3504 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3552 48 48 linkedAL0drive3552 linkedAL0drive3600)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3648 48 96 linkedAL0drive3648 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3696 48 48 linkedAL0drive3696 linkedAL0drive3744)))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3792 288 252 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3792 144 144 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3792 48 96 linkedAL0drive3792 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3840 48 48 linkedAL0drive3840 linkedAL0drive3888)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3936 48 96 linkedAL0drive3936 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 3984 48 48 linkedAL0drive3984 linkedAL0drive4032))) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4080 144 108 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4080 48 96 linkedAL0drive4080 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4128 48 48 linkedAL0drive4128 linkedAL0drive4176)) (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4224 48 60 linkedAL0drive4224 (Guard.join (rAL0.drive 26 38 525 bL0.Tt (plan0.grid 0)) 4272 48 12 linkedAL0drive4272 linkedAL0drive4320)))))))
+  read := Guard.complete (rAL0.checkDiff 525) 4332 (Guard.join (rAL0.checkDiff 525) 0 2208 2124 (Guard.join (rAL0.checkDiff 525) 0 1056 1152 (Guard.join (rAL0.checkDiff 525) 0 480 576 (Guard.join (rAL0.checkDiff 525) 0 192 288 (Guard.join (rAL0.checkDiff 525) 0 96 96 linkedAL0read0 linkedAL0read96) (Guard.join (rAL0.checkDiff 525) 192 96 192 linkedAL0read192 (Guard.join (rAL0.checkDiff 525) 288 96 96 linkedAL0read288 linkedAL0read384))) (Guard.join (rAL0.checkDiff 525) 480 288 288 (Guard.join (rAL0.checkDiff 525) 480 96 192 linkedAL0read480 (Guard.join (rAL0.checkDiff 525) 576 96 96 linkedAL0read576 linkedAL0read672)) (Guard.join (rAL0.checkDiff 525) 768 96 192 linkedAL0read768 (Guard.join (rAL0.checkDiff 525) 864 96 96 linkedAL0read864 linkedAL0read960)))) (Guard.join (rAL0.checkDiff 525) 1056 576 576 (Guard.join (rAL0.checkDiff 525) 1056 288 288 (Guard.join (rAL0.checkDiff 525) 1056 96 192 linkedAL0read1056 (Guard.join (rAL0.checkDiff 525) 1152 96 96 linkedAL0read1152 linkedAL0read1248)) (Guard.join (rAL0.checkDiff 525) 1344 96 192 linkedAL0read1344 (Guard.join (rAL0.checkDiff 525) 1440 96 96 linkedAL0read1440 linkedAL0read1536))) (Guard.join (rAL0.checkDiff 525) 1632 288 288 (Guard.join (rAL0.checkDiff 525) 1632 96 192 linkedAL0read1632 (Guard.join (rAL0.checkDiff 525) 1728 96 96 linkedAL0read1728 linkedAL0read1824)) (Guard.join (rAL0.checkDiff 525) 1920 96 192 linkedAL0read1920 (Guard.join (rAL0.checkDiff 525) 2016 96 96 linkedAL0read2016 linkedAL0read2112))))) (Guard.join (rAL0.checkDiff 525) 2208 1056 1068 (Guard.join (rAL0.checkDiff 525) 2208 480 576 (Guard.join (rAL0.checkDiff 525) 2208 192 288 (Guard.join (rAL0.checkDiff 525) 2208 96 96 linkedAL0read2208 linkedAL0read2304) (Guard.join (rAL0.checkDiff 525) 2400 96 192 linkedAL0read2400 (Guard.join (rAL0.checkDiff 525) 2496 96 96 linkedAL0read2496 linkedAL0read2592))) (Guard.join (rAL0.checkDiff 525) 2688 288 288 (Guard.join (rAL0.checkDiff 525) 2688 96 192 linkedAL0read2688 (Guard.join (rAL0.checkDiff 525) 2784 96 96 linkedAL0read2784 linkedAL0read2880)) (Guard.join (rAL0.checkDiff 525) 2976 96 192 linkedAL0read2976 (Guard.join (rAL0.checkDiff 525) 3072 96 96 linkedAL0read3072 linkedAL0read3168)))) (Guard.join (rAL0.checkDiff 525) 3264 576 492 (Guard.join (rAL0.checkDiff 525) 3264 288 288 (Guard.join (rAL0.checkDiff 525) 3264 96 192 linkedAL0read3264 (Guard.join (rAL0.checkDiff 525) 3360 96 96 linkedAL0read3360 linkedAL0read3456)) (Guard.join (rAL0.checkDiff 525) 3552 96 192 linkedAL0read3552 (Guard.join (rAL0.checkDiff 525) 3648 96 96 linkedAL0read3648 linkedAL0read3744))) (Guard.join (rAL0.checkDiff 525) 3840 288 204 (Guard.join (rAL0.checkDiff 525) 3840 96 192 linkedAL0read3840 (Guard.join (rAL0.checkDiff 525) 3936 96 96 linkedAL0read3936 linkedAL0read4032)) (Guard.join (rAL0.checkDiff 525) 4128 96 108 linkedAL0read4128 (Guard.join (rAL0.checkDiff 525) 4224 96 12 linkedAL0read4224 linkedAL0read4320))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Low00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0low0 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAR0low12 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAR0low24 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAR0low36 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAR0low48 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAR0low60 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAR0low72 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAR0low84 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B false) (i+84)) 4 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0High00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0high0 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAR0high12 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAR0high24 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAR0high36 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAR0high48 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAR0high60 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAR0high72 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAR0high84 : KitaevCheck.every (fun i => (rAR0.copyA 88 rGR0.B true) (i+84)) 4 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Left00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0left0 : KitaevCheck.every (fun i => (rAR0.copyB rGL0.A false) (i+0)) 26 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Right00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0right0 : KitaevCheck.every (fun i => (rAR0.copyB rGL0.A true) (i+0)) 26 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Root00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedAR0root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedAR0root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedAR0root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedAR0root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedAR0root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedAR0root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedAR0root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Drive00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0drive0 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive48 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive96 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive144 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive192 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive240 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive288 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive336 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive384 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive432 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive480 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive528 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive576 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive624 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive672 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive720 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive768 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive816 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive864 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive912 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive960 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+960)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1008 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1008)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Drive01056
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0drive1056 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1056)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1104 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1104)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1152 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1152)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1200 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1200)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1248 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1248)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1296 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1296)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1344 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1344)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1392 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1392)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1440 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1440)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1488 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1488)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1536 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1536)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1584 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1584)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1632 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1632)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1680 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1680)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1728 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1728)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1776 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1776)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1824 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1824)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1872 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1872)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1920 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1920)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive1968 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+1968)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive2016 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2016)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive2064 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2064)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Drive02112
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0drive2112 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2112)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive2160 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2160)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive2208 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2208)) 48 = true := by decide +kernel
+
+theorem linkedAR0drive2256 : KitaevCheck.every (fun i => (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) (i+2256)) 32 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Read00000
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0read0 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedAR0read96 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedAR0read192 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedAR0read288 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedAR0read384 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedAR0read480 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedAR0read576 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedAR0read672 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedAR0read768 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedAR0read864 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedAR0read960 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+960)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1056 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1056)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1152 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1152)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1248 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1248)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1344 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1344)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1440 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1440)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Read01536
+import InsetGlowTest
+import InsetHubR0
+import InsetRelayGL0Base
+import InsetRelayAR0Base
+import InsetSlotData0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0read1536 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1536)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1632 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1632)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1728 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1728)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1824 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1824)) 96 = true := by decide +kernel
+
+theorem linkedAR0read1920 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+1920)) 96 = true := by decide +kernel
+
+theorem linkedAR0read2016 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+2016)) 96 = true := by decide +kernel
+
+theorem linkedAR0read2112 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+2112)) 96 = true := by decide +kernel
+
+theorem linkedAR0read2208 : KitaevCheck.every (fun i => (rAR0.checkDiff 525) (i+2208)) 80 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR0Pass
+import InsetGlowAR0Low00000
+import InsetGlowAR0High00000
+import InsetGlowAR0Left00000
+import InsetGlowAR0Right00000
+import InsetGlowAR0Root00000
+import InsetGlowAR0Drive00000
+import InsetGlowAR0Drive01056
+import InsetGlowAR0Drive02112
+import InsetGlowAR0Read00000
+import InsetGlowAR0Read01536
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR0 : rAR0.Linked 88 38 26 525 rGR0.B rGL0.A bR0.Tt (swapRows 38 26 (plan0.grid 0)) where
+  low := Guard.complete (rAR0.copyA 88 rGR0.B false) 88 (Guard.join (rAR0.copyA 88 rGR0.B false) 0 48 40 (Guard.join (rAR0.copyA 88 rGR0.B false) 0 24 24 (Guard.join (rAR0.copyA 88 rGR0.B false) 0 12 12 linkedAR0low0 linkedAR0low12) (Guard.join (rAR0.copyA 88 rGR0.B false) 24 12 12 linkedAR0low24 linkedAR0low36)) (Guard.join (rAR0.copyA 88 rGR0.B false) 48 24 16 (Guard.join (rAR0.copyA 88 rGR0.B false) 48 12 12 linkedAR0low48 linkedAR0low60) (Guard.join (rAR0.copyA 88 rGR0.B false) 72 12 4 linkedAR0low72 linkedAR0low84)))
+  high := Guard.complete (rAR0.copyA 88 rGR0.B true) 88 (Guard.join (rAR0.copyA 88 rGR0.B true) 0 48 40 (Guard.join (rAR0.copyA 88 rGR0.B true) 0 24 24 (Guard.join (rAR0.copyA 88 rGR0.B true) 0 12 12 linkedAR0high0 linkedAR0high12) (Guard.join (rAR0.copyA 88 rGR0.B true) 24 12 12 linkedAR0high24 linkedAR0high36)) (Guard.join (rAR0.copyA 88 rGR0.B true) 48 24 16 (Guard.join (rAR0.copyA 88 rGR0.B true) 48 12 12 linkedAR0high48 linkedAR0high60) (Guard.join (rAR0.copyA 88 rGR0.B true) 72 12 4 linkedAR0high72 linkedAR0high84)))
+  left := Guard.complete (rAR0.copyB rGL0.A false) 26 linkedAR0left0
+  right := Guard.complete (rAR0.copyB rGL0.A true) 26 linkedAR0right0
+  root := Guard.complete (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 988 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 0 512 476 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 0 256 256 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 0 128 128 linkedAR0root0 linkedAR0root128) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 256 128 128 linkedAR0root256 linkedAR0root384)) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 512 256 220 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 512 128 128 linkedAR0root512 linkedAR0root640) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan0.grid 0))) 768 128 92 linkedAR0root768 linkedAR0root896)))
+  drive := Guard.complete (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2288 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 0 1152 1136 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 0 576 576 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 0 288 288 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 0 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 0 48 96 linkedAR0drive0 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 48 48 48 linkedAR0drive48 linkedAR0drive96)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 144 48 96 linkedAR0drive144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 192 48 48 linkedAR0drive192 linkedAR0drive240))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 288 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 288 48 96 linkedAR0drive288 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 336 48 48 linkedAR0drive336 linkedAR0drive384)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 432 48 96 linkedAR0drive432 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 480 48 48 linkedAR0drive480 linkedAR0drive528)))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 576 288 288 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 576 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 576 48 96 linkedAR0drive576 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 624 48 48 linkedAR0drive624 linkedAR0drive672)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 720 48 96 linkedAR0drive720 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 768 48 48 linkedAR0drive768 linkedAR0drive816))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 864 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 864 48 96 linkedAR0drive864 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 912 48 48 linkedAR0drive912 linkedAR0drive960)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1008 48 96 linkedAR0drive1008 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1056 48 48 linkedAR0drive1056 linkedAR0drive1104))))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1152 576 560 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1152 288 288 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1152 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1152 48 96 linkedAR0drive1152 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1200 48 48 linkedAR0drive1200 linkedAR0drive1248)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1296 48 96 linkedAR0drive1296 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1344 48 48 linkedAR0drive1344 linkedAR0drive1392))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1440 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1440 48 96 linkedAR0drive1440 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1488 48 48 linkedAR0drive1488 linkedAR0drive1536)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1584 48 96 linkedAR0drive1584 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1632 48 48 linkedAR0drive1632 linkedAR0drive1680)))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1728 288 272 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1728 144 144 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1728 48 96 linkedAR0drive1728 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1776 48 48 linkedAR0drive1776 linkedAR0drive1824)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1872 48 96 linkedAR0drive1872 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 1920 48 48 linkedAR0drive1920 linkedAR0drive1968))) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2016 144 128 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2016 48 96 linkedAR0drive2016 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2064 48 48 linkedAR0drive2064 linkedAR0drive2112)) (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2160 48 80 linkedAR0drive2160 (Guard.join (rAR0.drive 38 26 525 bR0.Tt (swapRows 38 26 (plan0.grid 0))) 2208 48 32 linkedAR0drive2208 linkedAR0drive2256))))))
+  read := Guard.complete (rAR0.checkDiff 525) 2288 (Guard.join (rAR0.checkDiff 525) 0 1152 1136 (Guard.join (rAR0.checkDiff 525) 0 576 576 (Guard.join (rAR0.checkDiff 525) 0 288 288 (Guard.join (rAR0.checkDiff 525) 0 96 192 linkedAR0read0 (Guard.join (rAR0.checkDiff 525) 96 96 96 linkedAR0read96 linkedAR0read192)) (Guard.join (rAR0.checkDiff 525) 288 96 192 linkedAR0read288 (Guard.join (rAR0.checkDiff 525) 384 96 96 linkedAR0read384 linkedAR0read480))) (Guard.join (rAR0.checkDiff 525) 576 288 288 (Guard.join (rAR0.checkDiff 525) 576 96 192 linkedAR0read576 (Guard.join (rAR0.checkDiff 525) 672 96 96 linkedAR0read672 linkedAR0read768)) (Guard.join (rAR0.checkDiff 525) 864 96 192 linkedAR0read864 (Guard.join (rAR0.checkDiff 525) 960 96 96 linkedAR0read960 linkedAR0read1056)))) (Guard.join (rAR0.checkDiff 525) 1152 576 560 (Guard.join (rAR0.checkDiff 525) 1152 288 288 (Guard.join (rAR0.checkDiff 525) 1152 96 192 linkedAR0read1152 (Guard.join (rAR0.checkDiff 525) 1248 96 96 linkedAR0read1248 linkedAR0read1344)) (Guard.join (rAR0.checkDiff 525) 1440 96 192 linkedAR0read1440 (Guard.join (rAR0.checkDiff 525) 1536 96 96 linkedAR0read1536 linkedAR0read1632))) (Guard.join (rAR0.checkDiff 525) 1728 288 272 (Guard.join (rAR0.checkDiff 525) 1728 96 192 linkedAR0read1728 (Guard.join (rAR0.checkDiff 525) 1824 96 96 linkedAR0read1824 linkedAR0read1920)) (Guard.join (rAR0.checkDiff 525) 2016 96 176 linkedAR0read2016 (Guard.join (rAR0.checkDiff 525) 2112 96 80 linkedAR0read2112 linkedAR0read2208)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowActual0
+import InsetGlowImages
+import InsetArchSupport0
+import InsetSlotPass0
+import InsetGlowC0Pass
+import InsetRelayC0Pass
+import InsetGlowAL0Pass
+import InsetRelayAL0Pass
+import InsetGlowAR0Pass
+import InsetRelayAR0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Ends Ends.Line Setting
+
+theorem zLeft0 :
+    Near ((Rotor.layout 26).times j) (Frame.ord 525) (slab 525 (rAL0.diff 525)) scale
+      (bundle fun t => cfg0.sheet.s.crossingDir cfg0.b (plan0.triples t).x) (1/2^159) :=
+  by
+    have hz := suppliedL0.cross (d := rAL0) (X := (plan0.grid 0))
+      (y := archR0) (s := Frame.ord 525) suppliedR0 linkedAL0 passAL0 (by decide) engineL0 strongR0 pass0.root
+    exact hz
+
+theorem zRight0 :
+    Near ((Rotor.layout 0).times i) (Frame.ord 525) (slab 525 (rAR0.diff 525)) scale
+      (bundle fun t => cfg0.sheet.t.crossingDir cfg0.a (plan0.triples t).xᵀ) (1/2^159) :=
+  by
+    have hz := suppliedR0.cross (d := rAR0) (X := (swapRows 38 26 (plan0.grid 0)))
+      (y := archL0) (s := Frame.ord 525) suppliedL0 linkedAR0 passAR0 (by decide) engineR0 strongL0 pass0.root.exchange
+    exact hz
+
+theorem yx0 :
+    Near (i.times j) (Frame.ord 525) (slab 525 rC0.F) scale
+      (bundle fun t => cfg0.Y * (plan0.triples t).x) (1/2^202) :=
+  by
+    have hz := suppliedL0.mid_drive (d := rC0) (X := (plan0.grid 0))
+      (y := archR0) (s := Frame.ord 525) linkedC0 passC0 (by decide) pass0.root
+    exact hz
+
+theorem coreX0 :
+    Near (i.times j) (Frame.ord 525) (slab 525 (rC0.diff 525)) scale
+      (bundle fun t => effect (mixedInverse cfg0.a cfg0.b - 1)
+        (cfg0.Y * (plan0.triples t).x)) (1/2^159) :=
+  by
+    have hz := suppliedL0.mid (d := rC0) (X := (plan0.grid 0))
+      (y := archR0) (s := Frame.ord 525) suppliedR0 linkedC0 passC0 (by decide) strongL0 strongR0 pass0.root
+    exact hz
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Low00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1low0 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedC1low12 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedC1low24 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A false) (i+24)) 2 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1High00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1high0 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedC1high12 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedC1high24 : KitaevCheck.every (fun i => (rC1.copyA 26 rGL1.A true) (i+24)) 2 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Left00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1left0 : KitaevCheck.every (fun i => (rC1.copyB rGR1.A false) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Right00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1right0 : KitaevCheck.every (fun i => (rC1.copyB rGR1.A true) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Root00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedC1root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedC1root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedC1root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedC1root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedC1root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedC1root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedC1root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Drive00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1drive0 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedC1drive48 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedC1drive96 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedC1drive144 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedC1drive192 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedC1drive240 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedC1drive288 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedC1drive336 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedC1drive384 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedC1drive432 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedC1drive480 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedC1drive528 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedC1drive576 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedC1drive624 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedC1drive672 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedC1drive720 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedC1drive768 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedC1drive816 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedC1drive864 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedC1drive912 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedC1drive960 : KitaevCheck.every (fun i => (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Read00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayC1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1read0 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedC1read96 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedC1read192 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedC1read288 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedC1read384 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedC1read480 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedC1read576 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedC1read672 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedC1read768 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedC1read864 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedC1read960 : KitaevCheck.every (fun i => (rC1.checkDiff 525) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowC1Pass
+import InsetGlowC1Low00000
+import InsetGlowC1High00000
+import InsetGlowC1Left00000
+import InsetGlowC1Right00000
+import InsetGlowC1Root00000
+import InsetGlowC1Drive00000
+import InsetGlowC1Read00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedC1 : rC1.Linked 26 26 38 525 rGL1.A rGR1.A lowL1.Y (plan1.grid 0) where
+  low := Guard.complete (rC1.copyA 26 rGL1.A false) 26 (Guard.join (rC1.copyA 26 rGL1.A false) 0 12 14 linkedC1low0 (Guard.join (rC1.copyA 26 rGL1.A false) 12 12 2 linkedC1low12 linkedC1low24))
+  high := Guard.complete (rC1.copyA 26 rGL1.A true) 26 (Guard.join (rC1.copyA 26 rGL1.A true) 0 12 14 linkedC1high0 (Guard.join (rC1.copyA 26 rGL1.A true) 12 12 2 linkedC1high12 linkedC1high24))
+  left := Guard.complete (rC1.copyB rGR1.A false) 38 linkedC1left0
+  right := Guard.complete (rC1.copyB rGR1.A true) 38 linkedC1right0
+  root := Guard.complete (Relay.checkX 525 (plan1.grid 0)) 988 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 512 476 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 256 256 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 128 128 linkedC1root0 linkedC1root128) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 256 128 128 linkedC1root256 linkedC1root384)) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 512 256 220 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 512 128 128 linkedC1root512 linkedC1root640) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 768 128 92 linkedC1root768 linkedC1root896)))
+  drive := Guard.complete (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 988 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 0 480 508 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 0 240 240 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 0 96 144 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 0 48 48 linkedC1drive0 linkedC1drive48) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 96 48 96 linkedC1drive96 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 144 48 48 linkedC1drive144 linkedC1drive192))) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 240 96 144 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 240 48 48 linkedC1drive240 linkedC1drive288) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 336 48 96 linkedC1drive336 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 384 48 48 linkedC1drive384 linkedC1drive432)))) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 480 240 268 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 480 96 144 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 480 48 48 linkedC1drive480 linkedC1drive528) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 576 48 96 linkedC1drive576 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 624 48 48 linkedC1drive624 linkedC1drive672))) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 720 144 124 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 720 48 96 linkedC1drive720 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 768 48 48 linkedC1drive768 linkedC1drive816)) (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 864 48 76 linkedC1drive864 (Guard.join (rC1.drive 26 38 525 lowL1.Y (plan1.grid 0)) 912 48 28 linkedC1drive912 linkedC1drive960)))))
+  read := Guard.complete (rC1.checkDiff 525) 988 (Guard.join (rC1.checkDiff 525) 0 480 508 (Guard.join (rC1.checkDiff 525) 0 192 288 (Guard.join (rC1.checkDiff 525) 0 96 96 linkedC1read0 linkedC1read96) (Guard.join (rC1.checkDiff 525) 192 96 192 linkedC1read192 (Guard.join (rC1.checkDiff 525) 288 96 96 linkedC1read288 linkedC1read384))) (Guard.join (rC1.checkDiff 525) 480 288 220 (Guard.join (rC1.checkDiff 525) 480 96 192 linkedC1read480 (Guard.join (rC1.checkDiff 525) 576 96 96 linkedC1read576 linkedC1read672)) (Guard.join (rC1.checkDiff 525) 768 96 124 linkedC1read768 (Guard.join (rC1.checkDiff 525) 864 96 28 linkedC1read864 linkedC1read960))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Low00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1low0 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAL1low12 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAL1low24 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAL1low36 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAL1low48 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAL1low60 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAL1low72 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAL1low84 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+84)) 12 = true := by decide +kernel
+
+theorem linkedAL1low96 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+96)) 12 = true := by decide +kernel
+
+theorem linkedAL1low108 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B false) (i+108)) 6 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1High00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1high0 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAL1high12 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAL1high24 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAL1high36 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAL1high48 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAL1high60 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAL1high72 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAL1high84 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+84)) 12 = true := by decide +kernel
+
+theorem linkedAL1high96 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+96)) 12 = true := by decide +kernel
+
+theorem linkedAL1high108 : KitaevCheck.every (fun i => (rAL1.copyA 114 rGL1.B true) (i+108)) 6 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Left00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1left0 : KitaevCheck.every (fun i => (rAL1.copyB rGR1.A false) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Right00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1right0 : KitaevCheck.every (fun i => (rAL1.copyB rGR1.A true) (i+0)) 38 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Root00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedAL1root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedAL1root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedAL1root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedAL1root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedAL1root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedAL1root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedAL1root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (plan1.grid 0)) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Drive00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1drive0 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive48 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive96 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive144 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive192 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive240 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive288 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive336 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive384 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive432 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive480 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive528 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive576 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive624 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive672 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive720 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive768 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive816 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive864 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive912 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive960 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+960)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1008 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1008)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Drive01056
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1drive1056 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1056)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1104 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1104)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1152 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1152)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1200 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1200)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1248 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1248)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1296 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1296)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1344 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1344)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1392 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1392)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1440 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1440)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1488 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1488)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1536 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1536)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1584 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1584)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1632 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1632)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1680 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1680)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1728 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1728)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1776 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1776)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1824 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1824)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1872 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1872)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1920 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1920)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive1968 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+1968)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2016 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2016)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2064 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2064)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Drive02112
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1drive2112 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2112)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2160 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2160)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2208 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2208)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2256 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2256)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2304 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2304)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2352 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2352)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2400 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2400)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2448 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2448)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2496 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2496)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2544 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2544)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2592 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2592)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2640 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2640)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2688 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2688)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2736 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2736)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2784 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2784)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2832 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2832)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2880 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2880)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2928 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2928)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive2976 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+2976)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3024 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3024)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3072 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3072)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3120 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3120)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Drive03168
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1drive3168 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3168)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3216 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3216)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3264 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3264)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3312 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3312)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3360 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3360)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3408 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3408)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3456 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3456)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3504 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3504)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3552 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3552)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3600 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3600)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3648 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3648)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3696 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3696)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3744 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3744)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3792 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3792)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3840 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3840)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3888 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3888)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3936 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3936)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive3984 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+3984)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4032 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4032)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4080 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4080)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4128 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4128)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4176 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4176)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Drive04224
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1drive4224 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4224)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4272 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4272)) 48 = true := by decide +kernel
+
+theorem linkedAL1drive4320 : KitaevCheck.every (fun i => (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) (i+4320)) 12 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Read00000
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1read0 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedAL1read96 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedAL1read192 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedAL1read288 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedAL1read384 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedAL1read480 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedAL1read576 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedAL1read672 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedAL1read768 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedAL1read864 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedAL1read960 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+960)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1056 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1056)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1152 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1152)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1248 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1248)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1344 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1344)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1440 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1440)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Read01536
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1read1536 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1536)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1632 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1632)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1728 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1728)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1824 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1824)) 96 = true := by decide +kernel
+
+theorem linkedAL1read1920 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+1920)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2016 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2016)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2112 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2112)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2208 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2208)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2304 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2304)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2400 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2400)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2496 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2496)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2592 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2592)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2688 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2688)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2784 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2784)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2880 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2880)) 96 = true := by decide +kernel
+
+theorem linkedAL1read2976 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+2976)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Read03072
+import InsetGlowTest
+import InsetHubL1
+import InsetRelayGR1Base
+import InsetRelayAL1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1read3072 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3072)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3168 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3168)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3264 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3264)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3360 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3360)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3456 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3456)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3552 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3552)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3648 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3648)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3744 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3744)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3840 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3840)) 96 = true := by decide +kernel
+
+theorem linkedAL1read3936 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+3936)) 96 = true := by decide +kernel
+
+theorem linkedAL1read4032 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+4032)) 96 = true := by decide +kernel
+
+theorem linkedAL1read4128 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+4128)) 96 = true := by decide +kernel
+
+theorem linkedAL1read4224 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+4224)) 96 = true := by decide +kernel
+
+theorem linkedAL1read4320 : KitaevCheck.every (fun i => (rAL1.checkDiff 525) (i+4320)) 12 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAL1Pass
+import InsetGlowAL1Low00000
+import InsetGlowAL1High00000
+import InsetGlowAL1Left00000
+import InsetGlowAL1Right00000
+import InsetGlowAL1Root00000
+import InsetGlowAL1Drive00000
+import InsetGlowAL1Drive01056
+import InsetGlowAL1Drive02112
+import InsetGlowAL1Drive03168
+import InsetGlowAL1Drive04224
+import InsetGlowAL1Read00000
+import InsetGlowAL1Read01536
+import InsetGlowAL1Read03072
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAL1 : rAL1.Linked 114 26 38 525 rGL1.B rGR1.A bL1.Tt (plan1.grid 0) where
+  low := Guard.complete (rAL1.copyA 114 rGL1.B false) 114 (Guard.join (rAL1.copyA 114 rGL1.B false) 0 60 54 (Guard.join (rAL1.copyA 114 rGL1.B false) 0 24 36 (Guard.join (rAL1.copyA 114 rGL1.B false) 0 12 12 linkedAL1low0 linkedAL1low12) (Guard.join (rAL1.copyA 114 rGL1.B false) 24 12 24 linkedAL1low24 (Guard.join (rAL1.copyA 114 rGL1.B false) 36 12 12 linkedAL1low36 linkedAL1low48))) (Guard.join (rAL1.copyA 114 rGL1.B false) 60 24 30 (Guard.join (rAL1.copyA 114 rGL1.B false) 60 12 12 linkedAL1low60 linkedAL1low72) (Guard.join (rAL1.copyA 114 rGL1.B false) 84 12 18 linkedAL1low84 (Guard.join (rAL1.copyA 114 rGL1.B false) 96 12 6 linkedAL1low96 linkedAL1low108))))
+  high := Guard.complete (rAL1.copyA 114 rGL1.B true) 114 (Guard.join (rAL1.copyA 114 rGL1.B true) 0 60 54 (Guard.join (rAL1.copyA 114 rGL1.B true) 0 24 36 (Guard.join (rAL1.copyA 114 rGL1.B true) 0 12 12 linkedAL1high0 linkedAL1high12) (Guard.join (rAL1.copyA 114 rGL1.B true) 24 12 24 linkedAL1high24 (Guard.join (rAL1.copyA 114 rGL1.B true) 36 12 12 linkedAL1high36 linkedAL1high48))) (Guard.join (rAL1.copyA 114 rGL1.B true) 60 24 30 (Guard.join (rAL1.copyA 114 rGL1.B true) 60 12 12 linkedAL1high60 linkedAL1high72) (Guard.join (rAL1.copyA 114 rGL1.B true) 84 12 18 linkedAL1high84 (Guard.join (rAL1.copyA 114 rGL1.B true) 96 12 6 linkedAL1high96 linkedAL1high108))))
+  left := Guard.complete (rAL1.copyB rGR1.A false) 38 linkedAL1left0
+  right := Guard.complete (rAL1.copyB rGR1.A true) 38 linkedAL1right0
+  root := Guard.complete (Relay.checkX 525 (plan1.grid 0)) 988 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 512 476 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 256 256 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 0 128 128 linkedAL1root0 linkedAL1root128) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 256 128 128 linkedAL1root256 linkedAL1root384)) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 512 256 220 (Guard.join (Relay.checkX 525 (plan1.grid 0)) 512 128 128 linkedAL1root512 linkedAL1root640) (Guard.join (Relay.checkX 525 (plan1.grid 0)) 768 128 92 linkedAL1root768 linkedAL1root896)))
+  drive := Guard.complete (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4332 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 2160 2172 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 1056 1104 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 528 528 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 240 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 96 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 0 48 48 linkedAL1drive0 linkedAL1drive48) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 96 48 96 linkedAL1drive96 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 144 48 48 linkedAL1drive144 linkedAL1drive192))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 240 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 240 48 96 linkedAL1drive240 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 288 48 48 linkedAL1drive288 linkedAL1drive336)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 384 48 96 linkedAL1drive384 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 432 48 48 linkedAL1drive432 linkedAL1drive480)))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 528 240 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 528 96 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 528 48 48 linkedAL1drive528 linkedAL1drive576) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 624 48 96 linkedAL1drive624 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 672 48 48 linkedAL1drive672 linkedAL1drive720))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 768 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 768 48 96 linkedAL1drive768 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 816 48 48 linkedAL1drive816 linkedAL1drive864)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 912 48 96 linkedAL1drive912 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 960 48 48 linkedAL1drive960 linkedAL1drive1008))))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1056 528 576 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1056 240 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1056 96 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1056 48 48 linkedAL1drive1056 linkedAL1drive1104) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1152 48 96 linkedAL1drive1152 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1200 48 48 linkedAL1drive1200 linkedAL1drive1248))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1296 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1296 48 96 linkedAL1drive1296 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1344 48 48 linkedAL1drive1344 linkedAL1drive1392)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1440 48 96 linkedAL1drive1440 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1488 48 48 linkedAL1drive1488 linkedAL1drive1536)))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1584 288 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1584 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1584 48 96 linkedAL1drive1584 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1632 48 48 linkedAL1drive1632 linkedAL1drive1680)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1728 48 96 linkedAL1drive1728 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1776 48 48 linkedAL1drive1776 linkedAL1drive1824))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1872 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1872 48 96 linkedAL1drive1872 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 1920 48 48 linkedAL1drive1920 linkedAL1drive1968)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2016 48 96 linkedAL1drive2016 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2064 48 48 linkedAL1drive2064 linkedAL1drive2112)))))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2160 1104 1068 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2160 528 576 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2160 240 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2160 96 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2160 48 48 linkedAL1drive2160 linkedAL1drive2208) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2256 48 96 linkedAL1drive2256 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2304 48 48 linkedAL1drive2304 linkedAL1drive2352))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2400 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2400 48 96 linkedAL1drive2400 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2448 48 48 linkedAL1drive2448 linkedAL1drive2496)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2544 48 96 linkedAL1drive2544 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2592 48 48 linkedAL1drive2592 linkedAL1drive2640)))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2688 288 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2688 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2688 48 96 linkedAL1drive2688 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2736 48 48 linkedAL1drive2736 linkedAL1drive2784)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2832 48 96 linkedAL1drive2832 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2880 48 48 linkedAL1drive2880 linkedAL1drive2928))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2976 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 2976 48 96 linkedAL1drive2976 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3024 48 48 linkedAL1drive3024 linkedAL1drive3072)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3120 48 96 linkedAL1drive3120 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3168 48 48 linkedAL1drive3168 linkedAL1drive3216))))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3264 528 540 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3264 240 288 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3264 96 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3264 48 48 linkedAL1drive3264 linkedAL1drive3312) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3360 48 96 linkedAL1drive3360 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3408 48 48 linkedAL1drive3408 linkedAL1drive3456))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3504 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3504 48 96 linkedAL1drive3504 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3552 48 48 linkedAL1drive3552 linkedAL1drive3600)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3648 48 96 linkedAL1drive3648 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3696 48 48 linkedAL1drive3696 linkedAL1drive3744)))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3792 288 252 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3792 144 144 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3792 48 96 linkedAL1drive3792 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3840 48 48 linkedAL1drive3840 linkedAL1drive3888)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3936 48 96 linkedAL1drive3936 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 3984 48 48 linkedAL1drive3984 linkedAL1drive4032))) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4080 144 108 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4080 48 96 linkedAL1drive4080 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4128 48 48 linkedAL1drive4128 linkedAL1drive4176)) (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4224 48 60 linkedAL1drive4224 (Guard.join (rAL1.drive 26 38 525 bL1.Tt (plan1.grid 0)) 4272 48 12 linkedAL1drive4272 linkedAL1drive4320)))))))
+  read := Guard.complete (rAL1.checkDiff 525) 4332 (Guard.join (rAL1.checkDiff 525) 0 2208 2124 (Guard.join (rAL1.checkDiff 525) 0 1056 1152 (Guard.join (rAL1.checkDiff 525) 0 480 576 (Guard.join (rAL1.checkDiff 525) 0 192 288 (Guard.join (rAL1.checkDiff 525) 0 96 96 linkedAL1read0 linkedAL1read96) (Guard.join (rAL1.checkDiff 525) 192 96 192 linkedAL1read192 (Guard.join (rAL1.checkDiff 525) 288 96 96 linkedAL1read288 linkedAL1read384))) (Guard.join (rAL1.checkDiff 525) 480 288 288 (Guard.join (rAL1.checkDiff 525) 480 96 192 linkedAL1read480 (Guard.join (rAL1.checkDiff 525) 576 96 96 linkedAL1read576 linkedAL1read672)) (Guard.join (rAL1.checkDiff 525) 768 96 192 linkedAL1read768 (Guard.join (rAL1.checkDiff 525) 864 96 96 linkedAL1read864 linkedAL1read960)))) (Guard.join (rAL1.checkDiff 525) 1056 576 576 (Guard.join (rAL1.checkDiff 525) 1056 288 288 (Guard.join (rAL1.checkDiff 525) 1056 96 192 linkedAL1read1056 (Guard.join (rAL1.checkDiff 525) 1152 96 96 linkedAL1read1152 linkedAL1read1248)) (Guard.join (rAL1.checkDiff 525) 1344 96 192 linkedAL1read1344 (Guard.join (rAL1.checkDiff 525) 1440 96 96 linkedAL1read1440 linkedAL1read1536))) (Guard.join (rAL1.checkDiff 525) 1632 288 288 (Guard.join (rAL1.checkDiff 525) 1632 96 192 linkedAL1read1632 (Guard.join (rAL1.checkDiff 525) 1728 96 96 linkedAL1read1728 linkedAL1read1824)) (Guard.join (rAL1.checkDiff 525) 1920 96 192 linkedAL1read1920 (Guard.join (rAL1.checkDiff 525) 2016 96 96 linkedAL1read2016 linkedAL1read2112))))) (Guard.join (rAL1.checkDiff 525) 2208 1056 1068 (Guard.join (rAL1.checkDiff 525) 2208 480 576 (Guard.join (rAL1.checkDiff 525) 2208 192 288 (Guard.join (rAL1.checkDiff 525) 2208 96 96 linkedAL1read2208 linkedAL1read2304) (Guard.join (rAL1.checkDiff 525) 2400 96 192 linkedAL1read2400 (Guard.join (rAL1.checkDiff 525) 2496 96 96 linkedAL1read2496 linkedAL1read2592))) (Guard.join (rAL1.checkDiff 525) 2688 288 288 (Guard.join (rAL1.checkDiff 525) 2688 96 192 linkedAL1read2688 (Guard.join (rAL1.checkDiff 525) 2784 96 96 linkedAL1read2784 linkedAL1read2880)) (Guard.join (rAL1.checkDiff 525) 2976 96 192 linkedAL1read2976 (Guard.join (rAL1.checkDiff 525) 3072 96 96 linkedAL1read3072 linkedAL1read3168)))) (Guard.join (rAL1.checkDiff 525) 3264 576 492 (Guard.join (rAL1.checkDiff 525) 3264 288 288 (Guard.join (rAL1.checkDiff 525) 3264 96 192 linkedAL1read3264 (Guard.join (rAL1.checkDiff 525) 3360 96 96 linkedAL1read3360 linkedAL1read3456)) (Guard.join (rAL1.checkDiff 525) 3552 96 192 linkedAL1read3552 (Guard.join (rAL1.checkDiff 525) 3648 96 96 linkedAL1read3648 linkedAL1read3744))) (Guard.join (rAL1.checkDiff 525) 3840 288 204 (Guard.join (rAL1.checkDiff 525) 3840 96 192 linkedAL1read3840 (Guard.join (rAL1.checkDiff 525) 3936 96 96 linkedAL1read3936 linkedAL1read4032)) (Guard.join (rAL1.checkDiff 525) 4128 96 108 linkedAL1read4128 (Guard.join (rAL1.checkDiff 525) 4224 96 12 linkedAL1read4224 linkedAL1read4320))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Low00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1low0 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAR1low12 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAR1low24 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAR1low36 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAR1low48 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAR1low60 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAR1low72 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAR1low84 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B false) (i+84)) 4 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1High00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1high0 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+0)) 12 = true := by decide +kernel
+
+theorem linkedAR1high12 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+12)) 12 = true := by decide +kernel
+
+theorem linkedAR1high24 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+24)) 12 = true := by decide +kernel
+
+theorem linkedAR1high36 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+36)) 12 = true := by decide +kernel
+
+theorem linkedAR1high48 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+48)) 12 = true := by decide +kernel
+
+theorem linkedAR1high60 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+60)) 12 = true := by decide +kernel
+
+theorem linkedAR1high72 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+72)) 12 = true := by decide +kernel
+
+theorem linkedAR1high84 : KitaevCheck.every (fun i => (rAR1.copyA 88 rGR1.B true) (i+84)) 4 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Left00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1left0 : KitaevCheck.every (fun i => (rAR1.copyB rGL1.A false) (i+0)) 26 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Right00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1right0 : KitaevCheck.every (fun i => (rAR1.copyB rGL1.A true) (i+0)) 26 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Root00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1root0 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+0)) 128 = true := by decide +kernel
+
+theorem linkedAR1root128 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+128)) 128 = true := by decide +kernel
+
+theorem linkedAR1root256 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+256)) 128 = true := by decide +kernel
+
+theorem linkedAR1root384 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+384)) 128 = true := by decide +kernel
+
+theorem linkedAR1root512 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+512)) 128 = true := by decide +kernel
+
+theorem linkedAR1root640 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+640)) 128 = true := by decide +kernel
+
+theorem linkedAR1root768 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+768)) 128 = true := by decide +kernel
+
+theorem linkedAR1root896 : KitaevCheck.every (fun i => (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) (i+896)) 92 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Drive00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1drive0 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+0)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive48 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+48)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive96 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+96)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive144 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+144)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive192 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+192)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive240 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+240)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive288 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+288)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive336 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+336)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive384 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+384)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive432 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+432)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive480 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+480)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive528 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+528)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive576 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+576)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive624 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+624)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive672 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+672)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive720 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+720)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive768 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+768)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive816 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+816)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive864 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+864)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive912 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+912)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive960 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+960)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1008 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1008)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Drive01056
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1drive1056 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1056)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1104 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1104)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1152 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1152)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1200 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1200)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1248 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1248)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1296 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1296)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1344 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1344)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1392 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1392)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1440 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1440)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1488 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1488)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1536 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1536)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1584 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1584)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1632 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1632)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1680 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1680)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1728 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1728)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1776 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1776)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1824 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1824)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1872 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1872)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1920 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1920)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive1968 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+1968)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive2016 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2016)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive2064 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2064)) 48 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Drive02112
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1drive2112 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2112)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive2160 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2160)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive2208 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2208)) 48 = true := by decide +kernel
+
+theorem linkedAR1drive2256 : KitaevCheck.every (fun i => (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) (i+2256)) 32 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Read00000
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1read0 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+0)) 96 = true := by decide +kernel
+
+theorem linkedAR1read96 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+96)) 96 = true := by decide +kernel
+
+theorem linkedAR1read192 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+192)) 96 = true := by decide +kernel
+
+theorem linkedAR1read288 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+288)) 96 = true := by decide +kernel
+
+theorem linkedAR1read384 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+384)) 96 = true := by decide +kernel
+
+theorem linkedAR1read480 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+480)) 96 = true := by decide +kernel
+
+theorem linkedAR1read576 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+576)) 96 = true := by decide +kernel
+
+theorem linkedAR1read672 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+672)) 96 = true := by decide +kernel
+
+theorem linkedAR1read768 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+768)) 96 = true := by decide +kernel
+
+theorem linkedAR1read864 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+864)) 96 = true := by decide +kernel
+
+theorem linkedAR1read960 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+960)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1056 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1056)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1152 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1152)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1248 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1248)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1344 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1344)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1440 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1440)) 96 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Read01536
+import InsetGlowTest
+import InsetHubR1
+import InsetRelayGL1Base
+import InsetRelayAR1Base
+import InsetSlotData1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1read1536 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1536)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1632 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1632)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1728 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1728)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1824 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1824)) 96 = true := by decide +kernel
+
+theorem linkedAR1read1920 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+1920)) 96 = true := by decide +kernel
+
+theorem linkedAR1read2016 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+2016)) 96 = true := by decide +kernel
+
+theorem linkedAR1read2112 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+2112)) 96 = true := by decide +kernel
+
+theorem linkedAR1read2208 : KitaevCheck.every (fun i => (rAR1.checkDiff 525) (i+2208)) 80 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowAR1Pass
+import InsetGlowAR1Low00000
+import InsetGlowAR1High00000
+import InsetGlowAR1Left00000
+import InsetGlowAR1Right00000
+import InsetGlowAR1Root00000
+import InsetGlowAR1Drive00000
+import InsetGlowAR1Drive01056
+import InsetGlowAR1Drive02112
+import InsetGlowAR1Read00000
+import InsetGlowAR1Read01536
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedAR1 : rAR1.Linked 88 38 26 525 rGR1.B rGL1.A bR1.Tt (swapRows 38 26 (plan1.grid 0)) where
+  low := Guard.complete (rAR1.copyA 88 rGR1.B false) 88 (Guard.join (rAR1.copyA 88 rGR1.B false) 0 48 40 (Guard.join (rAR1.copyA 88 rGR1.B false) 0 24 24 (Guard.join (rAR1.copyA 88 rGR1.B false) 0 12 12 linkedAR1low0 linkedAR1low12) (Guard.join (rAR1.copyA 88 rGR1.B false) 24 12 12 linkedAR1low24 linkedAR1low36)) (Guard.join (rAR1.copyA 88 rGR1.B false) 48 24 16 (Guard.join (rAR1.copyA 88 rGR1.B false) 48 12 12 linkedAR1low48 linkedAR1low60) (Guard.join (rAR1.copyA 88 rGR1.B false) 72 12 4 linkedAR1low72 linkedAR1low84)))
+  high := Guard.complete (rAR1.copyA 88 rGR1.B true) 88 (Guard.join (rAR1.copyA 88 rGR1.B true) 0 48 40 (Guard.join (rAR1.copyA 88 rGR1.B true) 0 24 24 (Guard.join (rAR1.copyA 88 rGR1.B true) 0 12 12 linkedAR1high0 linkedAR1high12) (Guard.join (rAR1.copyA 88 rGR1.B true) 24 12 12 linkedAR1high24 linkedAR1high36)) (Guard.join (rAR1.copyA 88 rGR1.B true) 48 24 16 (Guard.join (rAR1.copyA 88 rGR1.B true) 48 12 12 linkedAR1high48 linkedAR1high60) (Guard.join (rAR1.copyA 88 rGR1.B true) 72 12 4 linkedAR1high72 linkedAR1high84)))
+  left := Guard.complete (rAR1.copyB rGL1.A false) 26 linkedAR1left0
+  right := Guard.complete (rAR1.copyB rGL1.A true) 26 linkedAR1right0
+  root := Guard.complete (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 988 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 0 512 476 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 0 256 256 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 0 128 128 linkedAR1root0 linkedAR1root128) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 256 128 128 linkedAR1root256 linkedAR1root384)) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 512 256 220 (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 512 128 128 linkedAR1root512 linkedAR1root640) (Guard.join (Relay.checkX 525 (swapRows 38 26 (plan1.grid 0))) 768 128 92 linkedAR1root768 linkedAR1root896)))
+  drive := Guard.complete (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2288 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 0 1152 1136 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 0 576 576 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 0 288 288 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 0 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 0 48 96 linkedAR1drive0 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 48 48 48 linkedAR1drive48 linkedAR1drive96)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 144 48 96 linkedAR1drive144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 192 48 48 linkedAR1drive192 linkedAR1drive240))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 288 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 288 48 96 linkedAR1drive288 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 336 48 48 linkedAR1drive336 linkedAR1drive384)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 432 48 96 linkedAR1drive432 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 480 48 48 linkedAR1drive480 linkedAR1drive528)))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 576 288 288 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 576 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 576 48 96 linkedAR1drive576 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 624 48 48 linkedAR1drive624 linkedAR1drive672)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 720 48 96 linkedAR1drive720 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 768 48 48 linkedAR1drive768 linkedAR1drive816))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 864 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 864 48 96 linkedAR1drive864 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 912 48 48 linkedAR1drive912 linkedAR1drive960)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1008 48 96 linkedAR1drive1008 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1056 48 48 linkedAR1drive1056 linkedAR1drive1104))))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1152 576 560 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1152 288 288 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1152 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1152 48 96 linkedAR1drive1152 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1200 48 48 linkedAR1drive1200 linkedAR1drive1248)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1296 48 96 linkedAR1drive1296 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1344 48 48 linkedAR1drive1344 linkedAR1drive1392))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1440 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1440 48 96 linkedAR1drive1440 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1488 48 48 linkedAR1drive1488 linkedAR1drive1536)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1584 48 96 linkedAR1drive1584 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1632 48 48 linkedAR1drive1632 linkedAR1drive1680)))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1728 288 272 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1728 144 144 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1728 48 96 linkedAR1drive1728 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1776 48 48 linkedAR1drive1776 linkedAR1drive1824)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1872 48 96 linkedAR1drive1872 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 1920 48 48 linkedAR1drive1920 linkedAR1drive1968))) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2016 144 128 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2016 48 96 linkedAR1drive2016 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2064 48 48 linkedAR1drive2064 linkedAR1drive2112)) (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2160 48 80 linkedAR1drive2160 (Guard.join (rAR1.drive 38 26 525 bR1.Tt (swapRows 38 26 (plan1.grid 0))) 2208 48 32 linkedAR1drive2208 linkedAR1drive2256))))))
+  read := Guard.complete (rAR1.checkDiff 525) 2288 (Guard.join (rAR1.checkDiff 525) 0 1152 1136 (Guard.join (rAR1.checkDiff 525) 0 576 576 (Guard.join (rAR1.checkDiff 525) 0 288 288 (Guard.join (rAR1.checkDiff 525) 0 96 192 linkedAR1read0 (Guard.join (rAR1.checkDiff 525) 96 96 96 linkedAR1read96 linkedAR1read192)) (Guard.join (rAR1.checkDiff 525) 288 96 192 linkedAR1read288 (Guard.join (rAR1.checkDiff 525) 384 96 96 linkedAR1read384 linkedAR1read480))) (Guard.join (rAR1.checkDiff 525) 576 288 288 (Guard.join (rAR1.checkDiff 525) 576 96 192 linkedAR1read576 (Guard.join (rAR1.checkDiff 525) 672 96 96 linkedAR1read672 linkedAR1read768)) (Guard.join (rAR1.checkDiff 525) 864 96 192 linkedAR1read864 (Guard.join (rAR1.checkDiff 525) 960 96 96 linkedAR1read960 linkedAR1read1056)))) (Guard.join (rAR1.checkDiff 525) 1152 576 560 (Guard.join (rAR1.checkDiff 525) 1152 288 288 (Guard.join (rAR1.checkDiff 525) 1152 96 192 linkedAR1read1152 (Guard.join (rAR1.checkDiff 525) 1248 96 96 linkedAR1read1248 linkedAR1read1344)) (Guard.join (rAR1.checkDiff 525) 1440 96 192 linkedAR1read1440 (Guard.join (rAR1.checkDiff 525) 1536 96 96 linkedAR1read1536 linkedAR1read1632))) (Guard.join (rAR1.checkDiff 525) 1728 288 272 (Guard.join (rAR1.checkDiff 525) 1728 96 192 linkedAR1read1728 (Guard.join (rAR1.checkDiff 525) 1824 96 96 linkedAR1read1824 linkedAR1read1920)) (Guard.join (rAR1.checkDiff 525) 2016 96 176 linkedAR1read2016 (Guard.join (rAR1.checkDiff 525) 2112 96 80 linkedAR1read2112 linkedAR1read2208)))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetGlowActual1
+import InsetGlowImages
+import InsetArchSupport1
+import InsetSlotPass1
+import InsetGlowC1Pass
+import InsetRelayC1Pass
+import InsetGlowAL1Pass
+import InsetRelayAL1Pass
+import InsetGlowAR1Pass
+import InsetRelayAR1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Ends Ends.Line Setting
+
+theorem zLeft1 :
+    Near ((Rotor.layout 26).times j) (Frame.ord 525) (slab 525 (rAL1.diff 525)) scale
+      (bundle fun t => cfg1.sheet.s.crossingDir cfg1.b (plan1.triples t).x) (1/2^159) :=
+  by
+    have hz := suppliedL1.cross (d := rAL1) (X := (plan1.grid 0))
+      (y := archR1) (s := Frame.ord 525) suppliedR1 linkedAL1 passAL1 (by decide) engineL1 strongR1 pass1.root
+    exact hz
+
+theorem zRight1 :
+    Near ((Rotor.layout 0).times i) (Frame.ord 525) (slab 525 (rAR1.diff 525)) scale
+      (bundle fun t => cfg1.sheet.t.crossingDir cfg1.a (plan1.triples t).xᵀ) (1/2^159) :=
+  by
+    have hz := suppliedR1.cross (d := rAR1) (X := (swapRows 38 26 (plan1.grid 0)))
+      (y := archL1) (s := Frame.ord 525) suppliedL1 linkedAR1 passAR1 (by decide) engineR1 strongL1 pass1.root.exchange
+    exact hz
+
+theorem yx1 :
+    Near (i.times j) (Frame.ord 525) (slab 525 rC1.F) scale
+      (bundle fun t => cfg1.Y * (plan1.triples t).x) (1/2^202) :=
+  by
+    have hz := suppliedL1.mid_drive (d := rC1) (X := (plan1.grid 0))
+      (y := archR1) (s := Frame.ord 525) linkedC1 passC1 (by decide) pass1.root
+    exact hz
+
+theorem coreX1 :
+    Near (i.times j) (Frame.ord 525) (slab 525 (rC1.diff 525)) scale
+      (bundle fun t => effect (mixedInverse cfg1.a cfg1.b - 1)
+        (cfg1.Y * (plan1.triples t).x)) (1/2^159) :=
+  by
+    have hz := suppliedL1.mid (d := rC1) (X := (plan1.grid 0))
+      (y := archR1) (s := Frame.ord 525) suppliedR1 linkedC1 passC1 (by decide) strongL1 strongR1 pass1.root
+    exact hz
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

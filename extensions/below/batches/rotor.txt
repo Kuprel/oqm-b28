@@ -1,0 +1,880 @@
+-- begin module InsetRotorL0Data
+import InsetRotorTest
+import InsetLowL0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+noncomputable def aL0 : Rotor where
+  v := StrictGain.v0
+  s := Light.l0
+  left := true
+  num := 4047
+  den := 4000
+  upper := by decide
+  lower := by decide
+  q := fun i => ((guardRows% "tiles/L0q.bin" size 328 count 83) i:ℤ) - 2^2623
+  unit := 125144038459890142936240609657401760235816691990249173616116921950939675566375787371003857633916566212742986584005710485910379274695969006338554190906842616639109169170241208270944828442000816155685521492830507299729183528791668440888775235937099913912531719471223775132354003412403154767063741005244361612165459516817275806465152240913092927336856644625045072602818611495552584501602598973224692914616534779163535395958809505296589956939571525068305211360903488524157528943137283551491467625400472319528198313975749079950012375515625671704934585909379187795477499266526482992444960026839827803342006088231492019272609178929791850196868403534811622205762152765137115432688955648490787912003312144569152899680568319022884204731925593425972079145027041596624097628439200148893134159019563008
+  pos := by decide
+
+def fL0 : Motion where
+  b := guardRows% "tiles/L0b.bin" size 72 count 114
+  T := guardRows% "tiles/L0T.bin" size 8208 count 26
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Data
+import InsetRotorTest
+import InsetLowR0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+noncomputable def aR0 : Rotor where
+  v := StrictGain.v0
+  s := Shell.r0
+  left := false
+  num := 4047
+  den := 4000
+  upper := by decide
+  lower := by decide
+  q := fun i => ((guardRows% "tiles/R0q.bin" size 329 count 83) i:ℤ) - 2^2631
+  unit := 6006913846074726860939549263555284491319201215531960333573612253645104427186037793808185166427995178211663356032274103323698205185406512304250601163528445598677240120171577997005351765216039175472905031655864350387000809382000085162661211324980795867801522534618741206352992163795351428819059568251729357383942056807229238710327307563828460512169118942002163484935293351786524056076924750714785259901593669399849699006022856254236317933099433203278650145323367449159561389270589610471590446019222671337353519070835955837600594024750032241836860123650201014182919964793271183637358081288311734560416292235111616925085240588630008809449683369670957865876583332726581540769069871127557819776158982939319339184667279313098441827132428484446659798961297996637956686165081607146870439632939024384
+  pos := by decide
+
+def fR0 : Motion where
+  b := guardRows% "tiles/R0b.bin" size 72 count 88
+  T := guardRows% "tiles/R0T.bin" size 6336 count 38
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0Equation
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL0equation0 : KitaevCheck.every (fun t => (aL0.balance) (t+0)) 14 = true := by decide +kernel
+
+theorem rotL0equation14 : KitaevCheck.every (fun t => (aL0.balance) (t+14)) 14 = true := by decide +kernel
+
+theorem rotL0equation28 : KitaevCheck.every (fun t => (aL0.balance) (t+28)) 14 = true := by decide +kernel
+
+theorem rotL0equation42 : KitaevCheck.every (fun t => (aL0.balance) (t+42)) 14 = true := by decide +kernel
+
+theorem rotL0equation56 : KitaevCheck.every (fun t => (aL0.balance) (t+56)) 14 = true := by decide +kernel
+
+theorem rotL0equation70 : KitaevCheck.every (fun t => (aL0.balance) (t+70)) 13 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0Zero
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL0zero0 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+0)) 8 = true := by decide +kernel
+
+theorem rotL0zero8 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+8)) 8 = true := by decide +kernel
+
+theorem rotL0zero16 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+16)) 8 = true := by decide +kernel
+
+theorem rotL0zero24 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+24)) 8 = true := by decide +kernel
+
+theorem rotL0zero32 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+32)) 8 = true := by decide +kernel
+
+theorem rotL0zero40 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+40)) 8 = true := by decide +kernel
+
+theorem rotL0zero48 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+48)) 8 = true := by decide +kernel
+
+theorem rotL0zero56 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+56)) 8 = true := by decide +kernel
+
+theorem rotL0zero64 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+64)) 8 = true := by decide +kernel
+
+theorem rotL0zero72 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+72)) 8 = true := by decide +kernel
+
+theorem rotL0zero80 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+80)) 8 = true := by decide +kernel
+
+theorem rotL0zero88 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+88)) 8 = true := by decide +kernel
+
+theorem rotL0zero96 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+96)) 8 = true := by decide +kernel
+
+theorem rotL0zero104 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+104)) 8 = true := by decide +kernel
+
+theorem rotL0zero112 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 false) (t+112)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0One
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL0one0 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+0)) 8 = true := by decide +kernel
+
+theorem rotL0one8 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+8)) 8 = true := by decide +kernel
+
+theorem rotL0one16 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+16)) 8 = true := by decide +kernel
+
+theorem rotL0one24 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+24)) 8 = true := by decide +kernel
+
+theorem rotL0one32 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+32)) 8 = true := by decide +kernel
+
+theorem rotL0one40 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+40)) 8 = true := by decide +kernel
+
+theorem rotL0one48 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+48)) 8 = true := by decide +kernel
+
+theorem rotL0one56 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+56)) 8 = true := by decide +kernel
+
+theorem rotL0one64 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+64)) 8 = true := by decide +kernel
+
+theorem rotL0one72 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+72)) 8 = true := by decide +kernel
+
+theorem rotL0one80 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+80)) 8 = true := by decide +kernel
+
+theorem rotL0one88 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+88)) 8 = true := by decide +kernel
+
+theorem rotL0one96 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+96)) 8 = true := by decide +kernel
+
+theorem rotL0one104 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+104)) 8 = true := by decide +kernel
+
+theorem rotL0one112 : KitaevCheck.every (fun t => (aL0.onStep rGL0 114 true) (t+112)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0Start
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL0start0 : KitaevCheck.every (fun t => (aL0.onSeed fL0) (t+0)) 24 = true := by decide +kernel
+
+theorem rotL0start24 : KitaevCheck.every (fun t => (aL0.onSeed fL0) (t+24)) 24 = true := by decide +kernel
+
+theorem rotL0start48 : KitaevCheck.every (fun t => (aL0.onSeed fL0) (t+48)) 24 = true := by decide +kernel
+
+theorem rotL0start72 : KitaevCheck.every (fun t => (aL0.onSeed fL0) (t+72)) 24 = true := by decide +kernel
+
+theorem rotL0start96 : KitaevCheck.every (fun t => (aL0.onSeed fL0) (t+96)) 18 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0Weights
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL0weights0 : KitaevCheck.every (fun t => (aL0.onRead fL0 rGL0 114) (t+0)) 6 = true := by decide +kernel
+
+theorem rotL0weights6 : KitaevCheck.every (fun t => (aL0.onRead fL0 rGL0 114) (t+6)) 6 = true := by decide +kernel
+
+theorem rotL0weights12 : KitaevCheck.every (fun t => (aL0.onRead fL0 rGL0 114) (t+12)) 6 = true := by decide +kernel
+
+theorem rotL0weights18 : KitaevCheck.every (fun t => (aL0.onRead fL0 rGL0 114) (t+18)) 6 = true := by decide +kernel
+
+theorem rotL0weights24 : KitaevCheck.every (fun t => (aL0.onRead fL0 rGL0 114) (t+24)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL0Pass
+import InsetRotorL0Equation
+import InsetRotorL0Zero
+import InsetRotorL0One
+import InsetRotorL0Start
+import InsetRotorL0Weights
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+theorem soundL0 : aL0.Checked fL0 rGL0 26 114 where
+  signs := by decide +kernel
+  equation := Guard.complete (aL0.balance) 83 (Guard.join (aL0.balance) 0 42 41 (Guard.join (aL0.balance) 0 14 28 rotL0equation0 (Guard.join (aL0.balance) 14 14 14 rotL0equation14 rotL0equation28)) (Guard.join (aL0.balance) 42 14 27 rotL0equation42 (Guard.join (aL0.balance) 56 14 13 rotL0equation56 rotL0equation70)))
+  zero := Guard.complete (aL0.onStep rGL0 114 false) 114 (Guard.join (aL0.onStep rGL0 114 false) 0 56 58 (Guard.join (aL0.onStep rGL0 114 false) 0 24 32 (Guard.join (aL0.onStep rGL0 114 false) 0 8 16 rotL0zero0 (Guard.join (aL0.onStep rGL0 114 false) 8 8 8 rotL0zero8 rotL0zero16)) (Guard.join (aL0.onStep rGL0 114 false) 24 16 16 (Guard.join (aL0.onStep rGL0 114 false) 24 8 8 rotL0zero24 rotL0zero32) (Guard.join (aL0.onStep rGL0 114 false) 40 8 8 rotL0zero40 rotL0zero48))) (Guard.join (aL0.onStep rGL0 114 false) 56 32 26 (Guard.join (aL0.onStep rGL0 114 false) 56 16 16 (Guard.join (aL0.onStep rGL0 114 false) 56 8 8 rotL0zero56 rotL0zero64) (Guard.join (aL0.onStep rGL0 114 false) 72 8 8 rotL0zero72 rotL0zero80)) (Guard.join (aL0.onStep rGL0 114 false) 88 16 10 (Guard.join (aL0.onStep rGL0 114 false) 88 8 8 rotL0zero88 rotL0zero96) (Guard.join (aL0.onStep rGL0 114 false) 104 8 2 rotL0zero104 rotL0zero112))))
+  one := Guard.complete (aL0.onStep rGL0 114 true) 114 (Guard.join (aL0.onStep rGL0 114 true) 0 56 58 (Guard.join (aL0.onStep rGL0 114 true) 0 24 32 (Guard.join (aL0.onStep rGL0 114 true) 0 8 16 rotL0one0 (Guard.join (aL0.onStep rGL0 114 true) 8 8 8 rotL0one8 rotL0one16)) (Guard.join (aL0.onStep rGL0 114 true) 24 16 16 (Guard.join (aL0.onStep rGL0 114 true) 24 8 8 rotL0one24 rotL0one32) (Guard.join (aL0.onStep rGL0 114 true) 40 8 8 rotL0one40 rotL0one48))) (Guard.join (aL0.onStep rGL0 114 true) 56 32 26 (Guard.join (aL0.onStep rGL0 114 true) 56 16 16 (Guard.join (aL0.onStep rGL0 114 true) 56 8 8 rotL0one56 rotL0one64) (Guard.join (aL0.onStep rGL0 114 true) 72 8 8 rotL0one72 rotL0one80)) (Guard.join (aL0.onStep rGL0 114 true) 88 16 10 (Guard.join (aL0.onStep rGL0 114 true) 88 8 8 rotL0one88 rotL0one96) (Guard.join (aL0.onStep rGL0 114 true) 104 8 2 rotL0one104 rotL0one112))))
+  start := Guard.complete (aL0.onSeed fL0) 114 (Guard.join (aL0.onSeed fL0) 0 48 66 (Guard.join (aL0.onSeed fL0) 0 24 24 rotL0start0 rotL0start24) (Guard.join (aL0.onSeed fL0) 48 24 42 rotL0start48 (Guard.join (aL0.onSeed fL0) 72 24 18 rotL0start72 rotL0start96)))
+  weights := Guard.complete (aL0.onRead fL0 rGL0 114) 26 (Guard.join (aL0.onRead fL0 rGL0 114) 0 12 14 (Guard.join (aL0.onRead fL0 rGL0 114) 0 6 6 rotL0weights0 rotL0weights6) (Guard.join (aL0.onRead fL0 rGL0 114) 12 6 8 rotL0weights12 (Guard.join (aL0.onRead fL0 rGL0 114) 18 6 2 rotL0weights18 rotL0weights24)))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorIdentityL0
+import InsetRotorCommon
+import InsetRotorL0Pass
+import InsetLowIdentity0
+import InsetHoldL0BPass
+import InsetRelayGL0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Ends Ends.Line
+theorem engineL0 : Strong (aL0.engine 26) :=
+  soundL0.strong goodL0B (by decide)
+
+theorem commonL0 :
+    Near ((Frame.ord 26).times (Rotor.layout 26)) Frame.single (slab 1 rGL0.X) scale
+      (bundle fun _ => gram (Light.l0.basis 26) (aL0.engine 26)) (1/2^167) :=
+  soundL0.common passGL0 checkedL0 (by decide) (by decide)
+    strongL0 engineL0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Equation
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR0equation0 : KitaevCheck.every (fun t => (aR0.balance) (t+0)) 14 = true := by decide +kernel
+
+theorem rotR0equation14 : KitaevCheck.every (fun t => (aR0.balance) (t+14)) 14 = true := by decide +kernel
+
+theorem rotR0equation28 : KitaevCheck.every (fun t => (aR0.balance) (t+28)) 14 = true := by decide +kernel
+
+theorem rotR0equation42 : KitaevCheck.every (fun t => (aR0.balance) (t+42)) 14 = true := by decide +kernel
+
+theorem rotR0equation56 : KitaevCheck.every (fun t => (aR0.balance) (t+56)) 14 = true := by decide +kernel
+
+theorem rotR0equation70 : KitaevCheck.every (fun t => (aR0.balance) (t+70)) 13 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Zero
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR0zero0 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+0)) 8 = true := by decide +kernel
+
+theorem rotR0zero8 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+8)) 8 = true := by decide +kernel
+
+theorem rotR0zero16 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+16)) 8 = true := by decide +kernel
+
+theorem rotR0zero24 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+24)) 8 = true := by decide +kernel
+
+theorem rotR0zero32 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+32)) 8 = true := by decide +kernel
+
+theorem rotR0zero40 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+40)) 8 = true := by decide +kernel
+
+theorem rotR0zero48 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+48)) 8 = true := by decide +kernel
+
+theorem rotR0zero56 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+56)) 8 = true := by decide +kernel
+
+theorem rotR0zero64 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+64)) 8 = true := by decide +kernel
+
+theorem rotR0zero72 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+72)) 8 = true := by decide +kernel
+
+theorem rotR0zero80 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 false) (t+80)) 8 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0One
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR0one0 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+0)) 8 = true := by decide +kernel
+
+theorem rotR0one8 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+8)) 8 = true := by decide +kernel
+
+theorem rotR0one16 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+16)) 8 = true := by decide +kernel
+
+theorem rotR0one24 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+24)) 8 = true := by decide +kernel
+
+theorem rotR0one32 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+32)) 8 = true := by decide +kernel
+
+theorem rotR0one40 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+40)) 8 = true := by decide +kernel
+
+theorem rotR0one48 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+48)) 8 = true := by decide +kernel
+
+theorem rotR0one56 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+56)) 8 = true := by decide +kernel
+
+theorem rotR0one64 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+64)) 8 = true := by decide +kernel
+
+theorem rotR0one72 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+72)) 8 = true := by decide +kernel
+
+theorem rotR0one80 : KitaevCheck.every (fun t => (aR0.onStep rGR0 88 true) (t+80)) 8 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Start
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR0start0 : KitaevCheck.every (fun t => (aR0.onSeed fR0) (t+0)) 24 = true := by decide +kernel
+
+theorem rotR0start24 : KitaevCheck.every (fun t => (aR0.onSeed fR0) (t+24)) 24 = true := by decide +kernel
+
+theorem rotR0start48 : KitaevCheck.every (fun t => (aR0.onSeed fR0) (t+48)) 24 = true := by decide +kernel
+
+theorem rotR0start72 : KitaevCheck.every (fun t => (aR0.onSeed fR0) (t+72)) 16 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Weights
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR0weights0 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+0)) 6 = true := by decide +kernel
+
+theorem rotR0weights6 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+6)) 6 = true := by decide +kernel
+
+theorem rotR0weights12 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+12)) 6 = true := by decide +kernel
+
+theorem rotR0weights18 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+18)) 6 = true := by decide +kernel
+
+theorem rotR0weights24 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+24)) 6 = true := by decide +kernel
+
+theorem rotR0weights30 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+30)) 6 = true := by decide +kernel
+
+theorem rotR0weights36 : KitaevCheck.every (fun t => (aR0.onRead fR0 rGR0 88) (t+36)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR0Pass
+import InsetRotorR0Equation
+import InsetRotorR0Zero
+import InsetRotorR0One
+import InsetRotorR0Start
+import InsetRotorR0Weights
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+theorem soundR0 : aR0.Checked fR0 rGR0 38 88 where
+  signs := by decide +kernel
+  equation := Guard.complete (aR0.balance) 83 (Guard.join (aR0.balance) 0 42 41 (Guard.join (aR0.balance) 0 14 28 rotR0equation0 (Guard.join (aR0.balance) 14 14 14 rotR0equation14 rotR0equation28)) (Guard.join (aR0.balance) 42 14 27 rotR0equation42 (Guard.join (aR0.balance) 56 14 13 rotR0equation56 rotR0equation70)))
+  zero := Guard.complete (aR0.onStep rGR0 88 false) 88 (Guard.join (aR0.onStep rGR0 88 false) 0 40 48 (Guard.join (aR0.onStep rGR0 88 false) 0 16 24 (Guard.join (aR0.onStep rGR0 88 false) 0 8 8 rotR0zero0 rotR0zero8) (Guard.join (aR0.onStep rGR0 88 false) 16 8 16 rotR0zero16 (Guard.join (aR0.onStep rGR0 88 false) 24 8 8 rotR0zero24 rotR0zero32))) (Guard.join (aR0.onStep rGR0 88 false) 40 24 24 (Guard.join (aR0.onStep rGR0 88 false) 40 8 16 rotR0zero40 (Guard.join (aR0.onStep rGR0 88 false) 48 8 8 rotR0zero48 rotR0zero56)) (Guard.join (aR0.onStep rGR0 88 false) 64 8 16 rotR0zero64 (Guard.join (aR0.onStep rGR0 88 false) 72 8 8 rotR0zero72 rotR0zero80))))
+  one := Guard.complete (aR0.onStep rGR0 88 true) 88 (Guard.join (aR0.onStep rGR0 88 true) 0 40 48 (Guard.join (aR0.onStep rGR0 88 true) 0 16 24 (Guard.join (aR0.onStep rGR0 88 true) 0 8 8 rotR0one0 rotR0one8) (Guard.join (aR0.onStep rGR0 88 true) 16 8 16 rotR0one16 (Guard.join (aR0.onStep rGR0 88 true) 24 8 8 rotR0one24 rotR0one32))) (Guard.join (aR0.onStep rGR0 88 true) 40 24 24 (Guard.join (aR0.onStep rGR0 88 true) 40 8 16 rotR0one40 (Guard.join (aR0.onStep rGR0 88 true) 48 8 8 rotR0one48 rotR0one56)) (Guard.join (aR0.onStep rGR0 88 true) 64 8 16 rotR0one64 (Guard.join (aR0.onStep rGR0 88 true) 72 8 8 rotR0one72 rotR0one80))))
+  start := Guard.complete (aR0.onSeed fR0) 88 (Guard.join (aR0.onSeed fR0) 0 48 40 (Guard.join (aR0.onSeed fR0) 0 24 24 rotR0start0 rotR0start24) (Guard.join (aR0.onSeed fR0) 48 24 16 rotR0start48 rotR0start72))
+  weights := Guard.complete (aR0.onRead fR0 rGR0 88) 38 (Guard.join (aR0.onRead fR0 rGR0 88) 0 18 20 (Guard.join (aR0.onRead fR0 rGR0 88) 0 6 12 rotR0weights0 (Guard.join (aR0.onRead fR0 rGR0 88) 6 6 6 rotR0weights6 rotR0weights12)) (Guard.join (aR0.onRead fR0 rGR0 88) 18 12 8 (Guard.join (aR0.onRead fR0 rGR0 88) 18 6 6 rotR0weights18 rotR0weights24) (Guard.join (aR0.onRead fR0 rGR0 88) 30 6 2 rotR0weights30 rotR0weights36)))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorIdentityR0
+import InsetRotorCommon
+import InsetRotorR0Pass
+import InsetLowIdentity0
+import InsetHoldR0BPass
+import InsetRelayGR0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Ends Ends.Line
+theorem engineR0 : Strong (aR0.engine 0) :=
+  soundR0.strong goodR0B (by decide)
+
+theorem commonR0 :
+    Near ((Frame.ord 38).times (Rotor.layout 0)) Frame.single (slab 1 rGR0.X) scale
+      (bundle fun _ => gram (Shell.r0.basis 38) (aR0.engine 0)) (1/2^167) :=
+  soundR0.common passGR0 checkedR0 (by decide) (by decide)
+    strongR0 engineR0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Data
+import InsetRotorTest
+import InsetLowL1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+noncomputable def aL1 : Rotor where
+  v := StrictGain.v1
+  s := Light.l1
+  left := true
+  num := 81
+  den := 80
+  upper := by decide
+  lower := by decide
+  q := fun i => ((guardRows% "tiles/L1q.bin" size 328 count 83) i:ℤ) - 2^2623
+  unit := 125144038459890142936240609657401760235816691990249173616116921950939675566375787371003857633916566212742986584005710485910379274695969006338554190906842616639109169170241208270944828442000816155685521492830507299729183528791668440888775235937099913912531719471223775132354003412403154767063741005244361612165459516817275806465152240913092927336856644625045072602818611495552584501602598973224692914616534779163535395958809505296589956939571525068305211360903488524157528943137283551491467625400472319528198313975749079950012375515625671704934585909379187795477499266526482992444960026839827803342006088231492019272609178929791850196868403534811622205762152765137115432688955648490787912003312144569152899680568319022884204731925593425972079145027041596624097628439200148893134159019563008
+  pos := by decide
+
+def fL1 : Motion where
+  b := guardRows% "tiles/L1b.bin" size 72 count 114
+  T := guardRows% "tiles/L1T.bin" size 8208 count 26
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Data
+import InsetRotorTest
+import InsetLowR1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+noncomputable def aR1 : Rotor where
+  v := StrictGain.v1
+  s := Shell.r1
+  left := false
+  num := 81
+  den := 80
+  upper := by decide
+  lower := by decide
+  q := fun i => ((guardRows% "tiles/R1q.bin" size 329 count 83) i:ℤ) - 2^2631
+  unit := 6006913846074726860939549263555284491319201215531960333573612253645104427186037793808185166427995178211663356032274103323698205185406512304250601163528445598677240120171577997005351765216039175472905031655864350387000809382000085162661211324980795867801522534618741206352992163795351428819059568251729357383942056807229238710327307563828460512169118942002163484935293351786524056076924750714785259901593669399849699006022856254236317933099433203278650145323367449159561389270589610471590446019222671337353519070835955837600594024750032241836860123650201014182919964793271183637358081288311734560416292235111616925085240588630008809449683369670957865876583332726581540769069871127557819776158982939319339184667279313098441827132428484446659798961297996637956686165081607146870439632939024384
+  pos := by decide
+
+def fR1 : Motion where
+  b := guardRows% "tiles/R1b.bin" size 72 count 88
+  T := guardRows% "tiles/R1T.bin" size 6336 count 38
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Equation
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL1equation0 : KitaevCheck.every (fun t => (aL1.balance) (t+0)) 14 = true := by decide +kernel
+
+theorem rotL1equation14 : KitaevCheck.every (fun t => (aL1.balance) (t+14)) 14 = true := by decide +kernel
+
+theorem rotL1equation28 : KitaevCheck.every (fun t => (aL1.balance) (t+28)) 14 = true := by decide +kernel
+
+theorem rotL1equation42 : KitaevCheck.every (fun t => (aL1.balance) (t+42)) 14 = true := by decide +kernel
+
+theorem rotL1equation56 : KitaevCheck.every (fun t => (aL1.balance) (t+56)) 14 = true := by decide +kernel
+
+theorem rotL1equation70 : KitaevCheck.every (fun t => (aL1.balance) (t+70)) 13 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Zero
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL1zero0 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+0)) 8 = true := by decide +kernel
+
+theorem rotL1zero8 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+8)) 8 = true := by decide +kernel
+
+theorem rotL1zero16 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+16)) 8 = true := by decide +kernel
+
+theorem rotL1zero24 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+24)) 8 = true := by decide +kernel
+
+theorem rotL1zero32 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+32)) 8 = true := by decide +kernel
+
+theorem rotL1zero40 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+40)) 8 = true := by decide +kernel
+
+theorem rotL1zero48 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+48)) 8 = true := by decide +kernel
+
+theorem rotL1zero56 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+56)) 8 = true := by decide +kernel
+
+theorem rotL1zero64 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+64)) 8 = true := by decide +kernel
+
+theorem rotL1zero72 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+72)) 8 = true := by decide +kernel
+
+theorem rotL1zero80 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+80)) 8 = true := by decide +kernel
+
+theorem rotL1zero88 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+88)) 8 = true := by decide +kernel
+
+theorem rotL1zero96 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+96)) 8 = true := by decide +kernel
+
+theorem rotL1zero104 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+104)) 8 = true := by decide +kernel
+
+theorem rotL1zero112 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 false) (t+112)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1One
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL1one0 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+0)) 8 = true := by decide +kernel
+
+theorem rotL1one8 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+8)) 8 = true := by decide +kernel
+
+theorem rotL1one16 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+16)) 8 = true := by decide +kernel
+
+theorem rotL1one24 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+24)) 8 = true := by decide +kernel
+
+theorem rotL1one32 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+32)) 8 = true := by decide +kernel
+
+theorem rotL1one40 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+40)) 8 = true := by decide +kernel
+
+theorem rotL1one48 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+48)) 8 = true := by decide +kernel
+
+theorem rotL1one56 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+56)) 8 = true := by decide +kernel
+
+theorem rotL1one64 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+64)) 8 = true := by decide +kernel
+
+theorem rotL1one72 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+72)) 8 = true := by decide +kernel
+
+theorem rotL1one80 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+80)) 8 = true := by decide +kernel
+
+theorem rotL1one88 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+88)) 8 = true := by decide +kernel
+
+theorem rotL1one96 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+96)) 8 = true := by decide +kernel
+
+theorem rotL1one104 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+104)) 8 = true := by decide +kernel
+
+theorem rotL1one112 : KitaevCheck.every (fun t => (aL1.onStep rGL1 114 true) (t+112)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Start
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL1start0 : KitaevCheck.every (fun t => (aL1.onSeed fL1) (t+0)) 24 = true := by decide +kernel
+
+theorem rotL1start24 : KitaevCheck.every (fun t => (aL1.onSeed fL1) (t+24)) 24 = true := by decide +kernel
+
+theorem rotL1start48 : KitaevCheck.every (fun t => (aL1.onSeed fL1) (t+48)) 24 = true := by decide +kernel
+
+theorem rotL1start72 : KitaevCheck.every (fun t => (aL1.onSeed fL1) (t+72)) 24 = true := by decide +kernel
+
+theorem rotL1start96 : KitaevCheck.every (fun t => (aL1.onSeed fL1) (t+96)) 18 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Weights
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotL1weights0 : KitaevCheck.every (fun t => (aL1.onRead fL1 rGL1 114) (t+0)) 6 = true := by decide +kernel
+
+theorem rotL1weights6 : KitaevCheck.every (fun t => (aL1.onRead fL1 rGL1 114) (t+6)) 6 = true := by decide +kernel
+
+theorem rotL1weights12 : KitaevCheck.every (fun t => (aL1.onRead fL1 rGL1 114) (t+12)) 6 = true := by decide +kernel
+
+theorem rotL1weights18 : KitaevCheck.every (fun t => (aL1.onRead fL1 rGL1 114) (t+18)) 6 = true := by decide +kernel
+
+theorem rotL1weights24 : KitaevCheck.every (fun t => (aL1.onRead fL1 rGL1 114) (t+24)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorL1Pass
+import InsetRotorL1Equation
+import InsetRotorL1Zero
+import InsetRotorL1One
+import InsetRotorL1Start
+import InsetRotorL1Weights
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+theorem soundL1 : aL1.Checked fL1 rGL1 26 114 where
+  signs := by decide +kernel
+  equation := Guard.complete (aL1.balance) 83 (Guard.join (aL1.balance) 0 42 41 (Guard.join (aL1.balance) 0 14 28 rotL1equation0 (Guard.join (aL1.balance) 14 14 14 rotL1equation14 rotL1equation28)) (Guard.join (aL1.balance) 42 14 27 rotL1equation42 (Guard.join (aL1.balance) 56 14 13 rotL1equation56 rotL1equation70)))
+  zero := Guard.complete (aL1.onStep rGL1 114 false) 114 (Guard.join (aL1.onStep rGL1 114 false) 0 56 58 (Guard.join (aL1.onStep rGL1 114 false) 0 24 32 (Guard.join (aL1.onStep rGL1 114 false) 0 8 16 rotL1zero0 (Guard.join (aL1.onStep rGL1 114 false) 8 8 8 rotL1zero8 rotL1zero16)) (Guard.join (aL1.onStep rGL1 114 false) 24 16 16 (Guard.join (aL1.onStep rGL1 114 false) 24 8 8 rotL1zero24 rotL1zero32) (Guard.join (aL1.onStep rGL1 114 false) 40 8 8 rotL1zero40 rotL1zero48))) (Guard.join (aL1.onStep rGL1 114 false) 56 32 26 (Guard.join (aL1.onStep rGL1 114 false) 56 16 16 (Guard.join (aL1.onStep rGL1 114 false) 56 8 8 rotL1zero56 rotL1zero64) (Guard.join (aL1.onStep rGL1 114 false) 72 8 8 rotL1zero72 rotL1zero80)) (Guard.join (aL1.onStep rGL1 114 false) 88 16 10 (Guard.join (aL1.onStep rGL1 114 false) 88 8 8 rotL1zero88 rotL1zero96) (Guard.join (aL1.onStep rGL1 114 false) 104 8 2 rotL1zero104 rotL1zero112))))
+  one := Guard.complete (aL1.onStep rGL1 114 true) 114 (Guard.join (aL1.onStep rGL1 114 true) 0 56 58 (Guard.join (aL1.onStep rGL1 114 true) 0 24 32 (Guard.join (aL1.onStep rGL1 114 true) 0 8 16 rotL1one0 (Guard.join (aL1.onStep rGL1 114 true) 8 8 8 rotL1one8 rotL1one16)) (Guard.join (aL1.onStep rGL1 114 true) 24 16 16 (Guard.join (aL1.onStep rGL1 114 true) 24 8 8 rotL1one24 rotL1one32) (Guard.join (aL1.onStep rGL1 114 true) 40 8 8 rotL1one40 rotL1one48))) (Guard.join (aL1.onStep rGL1 114 true) 56 32 26 (Guard.join (aL1.onStep rGL1 114 true) 56 16 16 (Guard.join (aL1.onStep rGL1 114 true) 56 8 8 rotL1one56 rotL1one64) (Guard.join (aL1.onStep rGL1 114 true) 72 8 8 rotL1one72 rotL1one80)) (Guard.join (aL1.onStep rGL1 114 true) 88 16 10 (Guard.join (aL1.onStep rGL1 114 true) 88 8 8 rotL1one88 rotL1one96) (Guard.join (aL1.onStep rGL1 114 true) 104 8 2 rotL1one104 rotL1one112))))
+  start := Guard.complete (aL1.onSeed fL1) 114 (Guard.join (aL1.onSeed fL1) 0 48 66 (Guard.join (aL1.onSeed fL1) 0 24 24 rotL1start0 rotL1start24) (Guard.join (aL1.onSeed fL1) 48 24 42 rotL1start48 (Guard.join (aL1.onSeed fL1) 72 24 18 rotL1start72 rotL1start96)))
+  weights := Guard.complete (aL1.onRead fL1 rGL1 114) 26 (Guard.join (aL1.onRead fL1 rGL1 114) 0 12 14 (Guard.join (aL1.onRead fL1 rGL1 114) 0 6 6 rotL1weights0 rotL1weights6) (Guard.join (aL1.onRead fL1 rGL1 114) 12 6 8 rotL1weights12 (Guard.join (aL1.onRead fL1 rGL1 114) 18 6 2 rotL1weights18 rotL1weights24)))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorIdentityL1
+import InsetRotorCommon
+import InsetRotorL1Pass
+import InsetLowIdentity1
+import InsetHoldL1BPass
+import InsetRelayGL1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Ends Ends.Line
+theorem engineL1 : Strong (aL1.engine 26) :=
+  soundL1.strong goodL1B (by decide)
+
+theorem commonL1 :
+    Near ((Frame.ord 26).times (Rotor.layout 26)) Frame.single (slab 1 rGL1.X) scale
+      (bundle fun _ => gram (Light.l1.basis 26) (aL1.engine 26)) (1/2^167) :=
+  soundL1.common passGL1 checkedL1 (by decide) (by decide)
+    strongL1 engineL1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Equation
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR1equation0 : KitaevCheck.every (fun t => (aR1.balance) (t+0)) 14 = true := by decide +kernel
+
+theorem rotR1equation14 : KitaevCheck.every (fun t => (aR1.balance) (t+14)) 14 = true := by decide +kernel
+
+theorem rotR1equation28 : KitaevCheck.every (fun t => (aR1.balance) (t+28)) 14 = true := by decide +kernel
+
+theorem rotR1equation42 : KitaevCheck.every (fun t => (aR1.balance) (t+42)) 14 = true := by decide +kernel
+
+theorem rotR1equation56 : KitaevCheck.every (fun t => (aR1.balance) (t+56)) 14 = true := by decide +kernel
+
+theorem rotR1equation70 : KitaevCheck.every (fun t => (aR1.balance) (t+70)) 13 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Zero
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR1zero0 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+0)) 8 = true := by decide +kernel
+
+theorem rotR1zero8 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+8)) 8 = true := by decide +kernel
+
+theorem rotR1zero16 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+16)) 8 = true := by decide +kernel
+
+theorem rotR1zero24 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+24)) 8 = true := by decide +kernel
+
+theorem rotR1zero32 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+32)) 8 = true := by decide +kernel
+
+theorem rotR1zero40 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+40)) 8 = true := by decide +kernel
+
+theorem rotR1zero48 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+48)) 8 = true := by decide +kernel
+
+theorem rotR1zero56 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+56)) 8 = true := by decide +kernel
+
+theorem rotR1zero64 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+64)) 8 = true := by decide +kernel
+
+theorem rotR1zero72 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+72)) 8 = true := by decide +kernel
+
+theorem rotR1zero80 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 false) (t+80)) 8 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1One
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR1one0 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+0)) 8 = true := by decide +kernel
+
+theorem rotR1one8 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+8)) 8 = true := by decide +kernel
+
+theorem rotR1one16 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+16)) 8 = true := by decide +kernel
+
+theorem rotR1one24 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+24)) 8 = true := by decide +kernel
+
+theorem rotR1one32 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+32)) 8 = true := by decide +kernel
+
+theorem rotR1one40 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+40)) 8 = true := by decide +kernel
+
+theorem rotR1one48 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+48)) 8 = true := by decide +kernel
+
+theorem rotR1one56 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+56)) 8 = true := by decide +kernel
+
+theorem rotR1one64 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+64)) 8 = true := by decide +kernel
+
+theorem rotR1one72 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+72)) 8 = true := by decide +kernel
+
+theorem rotR1one80 : KitaevCheck.every (fun t => (aR1.onStep rGR1 88 true) (t+80)) 8 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Start
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR1start0 : KitaevCheck.every (fun t => (aR1.onSeed fR1) (t+0)) 24 = true := by decide +kernel
+
+theorem rotR1start24 : KitaevCheck.every (fun t => (aR1.onSeed fR1) (t+24)) 24 = true := by decide +kernel
+
+theorem rotR1start48 : KitaevCheck.every (fun t => (aR1.onSeed fR1) (t+48)) 24 = true := by decide +kernel
+
+theorem rotR1start72 : KitaevCheck.every (fun t => (aR1.onSeed fR1) (t+72)) 16 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Weights
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+
+theorem rotR1weights0 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+0)) 6 = true := by decide +kernel
+
+theorem rotR1weights6 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+6)) 6 = true := by decide +kernel
+
+theorem rotR1weights12 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+12)) 6 = true := by decide +kernel
+
+theorem rotR1weights18 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+18)) 6 = true := by decide +kernel
+
+theorem rotR1weights24 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+24)) 6 = true := by decide +kernel
+
+theorem rotR1weights30 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+30)) 6 = true := by decide +kernel
+
+theorem rotR1weights36 : KitaevCheck.every (fun t => (aR1.onRead fR1 rGR1 88) (t+36)) 2 = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorR1Pass
+import InsetRotorR1Equation
+import InsetRotorR1Zero
+import InsetRotorR1One
+import InsetRotorR1Start
+import InsetRotorR1Weights
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+theorem soundR1 : aR1.Checked fR1 rGR1 38 88 where
+  signs := by decide +kernel
+  equation := Guard.complete (aR1.balance) 83 (Guard.join (aR1.balance) 0 42 41 (Guard.join (aR1.balance) 0 14 28 rotR1equation0 (Guard.join (aR1.balance) 14 14 14 rotR1equation14 rotR1equation28)) (Guard.join (aR1.balance) 42 14 27 rotR1equation42 (Guard.join (aR1.balance) 56 14 13 rotR1equation56 rotR1equation70)))
+  zero := Guard.complete (aR1.onStep rGR1 88 false) 88 (Guard.join (aR1.onStep rGR1 88 false) 0 40 48 (Guard.join (aR1.onStep rGR1 88 false) 0 16 24 (Guard.join (aR1.onStep rGR1 88 false) 0 8 8 rotR1zero0 rotR1zero8) (Guard.join (aR1.onStep rGR1 88 false) 16 8 16 rotR1zero16 (Guard.join (aR1.onStep rGR1 88 false) 24 8 8 rotR1zero24 rotR1zero32))) (Guard.join (aR1.onStep rGR1 88 false) 40 24 24 (Guard.join (aR1.onStep rGR1 88 false) 40 8 16 rotR1zero40 (Guard.join (aR1.onStep rGR1 88 false) 48 8 8 rotR1zero48 rotR1zero56)) (Guard.join (aR1.onStep rGR1 88 false) 64 8 16 rotR1zero64 (Guard.join (aR1.onStep rGR1 88 false) 72 8 8 rotR1zero72 rotR1zero80))))
+  one := Guard.complete (aR1.onStep rGR1 88 true) 88 (Guard.join (aR1.onStep rGR1 88 true) 0 40 48 (Guard.join (aR1.onStep rGR1 88 true) 0 16 24 (Guard.join (aR1.onStep rGR1 88 true) 0 8 8 rotR1one0 rotR1one8) (Guard.join (aR1.onStep rGR1 88 true) 16 8 16 rotR1one16 (Guard.join (aR1.onStep rGR1 88 true) 24 8 8 rotR1one24 rotR1one32))) (Guard.join (aR1.onStep rGR1 88 true) 40 24 24 (Guard.join (aR1.onStep rGR1 88 true) 40 8 16 rotR1one40 (Guard.join (aR1.onStep rGR1 88 true) 48 8 8 rotR1one48 rotR1one56)) (Guard.join (aR1.onStep rGR1 88 true) 64 8 16 rotR1one64 (Guard.join (aR1.onStep rGR1 88 true) 72 8 8 rotR1one72 rotR1one80))))
+  start := Guard.complete (aR1.onSeed fR1) 88 (Guard.join (aR1.onSeed fR1) 0 48 40 (Guard.join (aR1.onSeed fR1) 0 24 24 rotR1start0 rotR1start24) (Guard.join (aR1.onSeed fR1) 48 24 16 rotR1start48 rotR1start72))
+  weights := Guard.complete (aR1.onRead fR1 rGR1 88) 38 (Guard.join (aR1.onRead fR1 rGR1 88) 0 18 20 (Guard.join (aR1.onRead fR1 rGR1 88) 0 6 12 rotR1weights0 (Guard.join (aR1.onRead fR1 rGR1 88) 6 6 6 rotR1weights6 rotR1weights12)) (Guard.join (aR1.onRead fR1 rGR1 88) 18 12 8 (Guard.join (aR1.onRead fR1 rGR1 88) 18 6 6 rotR1weights18 rotR1weights24) (Guard.join (aR1.onRead fR1 rGR1 88) 30 6 2 rotR1weights30 rotR1weights36)))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRotorIdentityR1
+import InsetRotorCommon
+import InsetRotorR1Pass
+import InsetLowIdentity1
+import InsetHoldR1BPass
+import InsetRelayGR1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Ends Ends.Line
+theorem engineR1 : Strong (aR1.engine 0) :=
+  soundR1.strong goodR1B (by decide)
+
+theorem commonR1 :
+    Near ((Frame.ord 38).times (Rotor.layout 0)) Frame.single (slab 1 rGR1.X) scale
+      (bundle fun _ => gram (Shell.r1.basis 38) (aR1.engine 0)) (1/2^167) :=
+  soundR1.common passGR1 checkedR1 (by decide) (by decide)
+    strongR1 engineR1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

@@ -1,46 +1,55 @@
-# Lean-verified bounds for supersymmetry restoration in the interacting Kitaev chain
+# The first zero lies below 0.47 in the supersymmetric Kitaev chain
 
-**Brett Kuprel** · Stanford University · Version 1.7.0 · 29 December 2026
+**Brett Kuprel** · Stanford University · Version 1.8.0 · 30 December 2026
 
-[Research note (6 pages)](output/pdf/B28-lean.pdf) · [Lean statement](extensions/results/B28Bounds.lean) · [Verification guide](verification/README.md) · [Original preprint (24 pages)](output/pdf/kitaev-bound.pdf) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
+[Research note](output/pdf/B28-below.pdf) · [Periodic ground energies in Lean](extensions/below/B28Quantitative.lean) · [Proof guide](extensions/below/README.md) · [Verification](verification/README.md) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
 
-Let $E_N(\alpha)$ be the ground energy of the periodic supersymmetric Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Put $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. We prove
+Let $E_N(\alpha)$ be the ground energy of the periodic interacting Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Let $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. The [two-sided theorem](extensions/below/InsetRidgeBracket.lean) gives
 
 $$
-0.460135 + 2\cdot10^{-28}<p\le\frac{500}{1049}<0.47664443.
+0.460135 < p \le \frac{50000}{106383}=\frac{47}{100}-\frac{1}{10638300}<0.47.
 $$
 
-The [main theorem](extensions/results/B28Bounds.lean) covers the thermodynamic limit of the periodic Pauli Hamiltonian, both endpoints and the two additional estimates below. Its [audit and kernel replay](verification/lean438/B28Bounds.log) record the Lean statement. The conclusion requires no assumption about uniqueness of the transition.
+At $u=50000/106383$ the earlier estimate was $0\le e(u)<1.95\cdot10^{-22}$. We now prove **$e(u)=0$**. This answers the quantitative question in B28. Whether $e$ vanishes everywhere from its first zero to $1/2$ remains open. The argument uses no assumption about the number of transitions.
 
-| Couplings | Conclusion | Main proof |
-| --- | --- | --- |
-| $0\le\alpha\le0.460135$ | $e(\alpha)>10^{-55}$ | [Two new fifteen-site estimates](extensions/rise/README.md) |
-| $500/1049\le\alpha\le1/2$ | $e(\alpha)=0$ | [Cut estimates at every length](extensions/interval98/README.md) |
-| $\alpha=50000/106383<0.47$ | $0\le e(\alpha)<1.95\cdot10^{-22}$ | [Trial state of dimension 1,024](extensions/precision/README.md) |
-| $p\le x\le 1/2$ | $e(x)<1.474903125\cdot10^{-6}$ | [Fifteen trials and the interval of zeros](extensions/results/B28Return.lean) |
+| Statement | Lean proof |
+| --- | --- |
+| A least zero exists and is below $0.47$ in the periodic model. | [`Theory.B28.quantitative`](extensions/below/B28Quantitative.lean) |
+| For each ring of $N\ge3$ sites, $0<E_N(u)<0.665$. Its energy per site tends to zero. | [`finite_ring` and `ring_at_point`](extensions/below/B28Quantitative.lean) |
+| At $\varepsilon=1/u-2=0.12766$, the cut has negative signed ground eigenvalue and nonzero determinant at **every** length, including 503 sites. | [`all_lengths` and `from_503_sites`](extensions/below/proof/conclusion/InsetWaveResult.lean) |
+| The largest positive cut root exceeds $0.12766$ at every length. | [`root_bounds`](extensions/below/proof/conclusion/InsetWaveResult.lean) |
 
-**What remains open in this formalization.** A small upper bound permits positive density. These results leave open whether $p<0.47$ and whether the entire zero set is $[p,1/2]$. They constitute partial progress on B28. The uniform spectral gap of the previous paper applies on $[500/1031,1/2]$. The larger interval of zero density carries no new gap claim.
+The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three concluding modules](extensions/below/records/replay.log) cover the results above. The original preprint's uniform gap bound continues to apply on $[500/1031,1/2]$.
 
 ## Reading the proof
 
+- **The new upper bound** comes from an exact solution of a nonlinear equation for trial amplitudes. One series supplies states at all lengths. The [proof guide](extensions/below/README.md) explains how Lean verifies the residual, the two inverse bounds and the convergence argument. A [second calculation](extensions/strict/README.md) uses the same starting series with different radii and separate numerical checks.
 - **The lower bound** starts with the [previous witness](checks/spin/README.md). A new [boundary correction](extensions/floor/README.md) extends it through $0.46013$. A [second witness](extensions/rise/RiseTotal.lean) covers the remaining interval. The [inequality in two couplings](Kitaev/Modulus.lean) gives the strict margin.
-- **The upper bound** uses the [least positive determinant root](Kitaev/Cut/Roots.lean) of a signed cut operator on $n$ free bits. At every size the first root is strictly greater than $49/500$. The proof [joins the estimates over consecutive intervals](verification/README.md#zero-density-at-all-lengths) and passes to the limit in $n$.
-- **Possible returns to positive density** are constrained by variational estimates. Set $S(x)=\sqrt{2e(x)}$. If $S(x)\ge687/400000$ after a zero, then $x\ge0.460135(1+687/400000)$. The first fifteen [trial points](extensions/envelope/README.md) successively force $x$ to the right until it lies in the interval where the density vanishes. This proves the last line of the table.
+- **The earlier zero interval** uses the [least positive determinant root](Kitaev/Cut/Roots.lean) of a signed cut operator on $n$ free bits. At every size the first root is strictly greater than $49/500$. The proof [joins the estimates over consecutive intervals](verification/README.md#zero-density-at-all-lengths) and passes to the limit in $n$.
+- **Possible returns to positive density** are constrained by variational estimates. Set $S(x)=\sqrt{2e(x)}$. If $S(x)\ge687/400000$ after a zero, then $x\ge0.460135(1+687/400000)$. The first fifteen [trial points](extensions/envelope/README.md) successively force $x$ to the right until it lies in the interval where the density vanishes. In particular $e(x)<1.474903125\cdot10^{-6}$ throughout $[p,1/2]$ by the [earlier theorem](extensions/results/B28Bounds.lean).
 - **The finite sign tests** apply to cuts of $n+1$ sites. At every coupling in $[100000000/215073313,1/2)$ they give a [negative signed ground eigenvalue and nonsingularity through 503 sites](extensions/cut144/README.md). On $[50000/106383,1/2)$ the checks reach [2,662 sites](extensions/nine/README.md). These finite tests alone cannot locate a zero of the infinite-volume density.
 
 The [determinant criterion](extensions/roots/README.md) identifies the first zero with the limit of the largest positive roots under $t\mapsto1/(2+t)$. The smallest positive roots similarly determine the left endpoint of the largest zero interval ending at $1/2$. The [two limits coincide exactly when the zero set is connected](Kitaev/Cut/Transitions.lean). A separate [periodic-ring criterion](extensions/single/README.md) uses ground-state amplitudes.
 
 ## Verify the proofs
 
-The project pins Lean 4.38.0-rc2 and [Mathlib 4.38.0-rc2](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). Use [Elan](https://github.com/leanprover/elan), Git, Python 3.11 or newer, Bash, gzip and a C++17 compiler with 128-bit integers. From a fresh checkout on Linux, run
+Use the pinned Lean 4.38.0-rc2 and [Mathlib revision](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). From the project root on Linux, these three quick checks need only the usual hash utility and Python 3.11 or newer.
 
 ~~~sh
 sha256sum --check --quiet verification/sources.sha256
-lake exe cache get
-nice -n 19 bash extensions/results/check.sh
+python3 -B extensions/below/quick.py
+python3 -B extensions/below/check.py --sources-only
 ~~~
 
-The driver builds the library, verifies the certificates, checks the final statements and replays the two concluding modules in the kernel. Look for `Verified Theory.B28.bounds, Theory.B28.cuts503 and Theory.B28.cuts2662.` The full build is substantial. It defaults to one worker. The [guide](verification/README.md) includes the separate integer checks, logs, build order and the shorter command for a previously checked checkout.
+To rebuild the new upper bound, use Elan, Git and a Python environment with NumPy and python-flint. Allow ample RAM, disk space and CPU time. The full check can take days on one worker.
+
+~~~sh
+lake exe cache get
+LEAN_NUM_THREADS=1 nice -n 19 lake build Kitaev
+nice -n 19 lake env python3 -B extensions/below/check.py --jobs 1
+~~~
+
+The [proof guide](extensions/below/README.md#reproduce-the-proof) includes the joint check with the lower bound. The [verification guide](verification/README.md) lists the non-Lean checks and the separate driver for the previous [six-page note](output/pdf/B28-lean.pdf). The earlier results and their verification records remain available below.
 
 ## Original preprint
 
@@ -153,6 +162,14 @@ A four-site spin test proves positivity on $[0,0.44]$. Larger blocks extend the 
 [Block](Kitaev/Block.lean) and [Witness](Kitaev/Witness.lean) turn the local inequality into positive bulk energy. [Packing](Kitaev/Packing.lean), [Check](Kitaev/Check.lean) and [Verify](Kitaev/Verify.lean) justify the finite tests. [Six](Kitaev/Six.lean) and [Seven](Kitaev/Seven.lean) contain the original six- and seven-site certificates. The [analytic estimate](Kitaev/Analytic.lean) covers $\alpha<\pi/(\pi+4)$ without any certificate.
 
 ## Paper and attribution
+
+The [new ten-page note](output/pdf/B28-below.pdf) has [Typst source](extensions/below/B28-below.typ). It uses Typst 0.15.2, Lato and Libertinus Serif. To rebuild it, run
+
+~~~sh
+typst compile --no-pdf-tags extensions/below/B28-below.typ output/pdf/B28-below.pdf
+~~~
+
+Brett Kuprel directed the project. OpenAI Codex (GPT-6) assisted with the new arguments, certificates, Lean proofs, verification, writing and submission.
 
 The [six-page research note](output/pdf/B28-lean.pdf) has [Typst source](extensions/results/B28-lean.typ). To reproduce it with Typst 0.15.1, Lato and Libertinus Serif installed, run
 

@@ -6,10 +6,10 @@ authors:
   - family-names: Kuprel
     given-names: Brett
     affiliation: Stanford University
-version: "1.7.0"
-date-released: "2026-12-29"
+version: "1.8.0"
+date-released: "2026-12-30"
 repository-code: "https://github.com/Kuprel/oqm-b28"
-url: "https://github.com/Kuprel/oqm-b28/tree/v1.7.0"
+url: "https://github.com/Kuprel/oqm-b28/tree/v1.8.0"
 keywords:
   - Kitaev chain
   - supersymmetry
@@ -19,12 +19,12 @@ keywords:
 preferred-citation:
   type: unpublished
   status: preprint
-  title: "Lean-verified bounds for supersymmetry restoration in the interacting Kitaev chain"
+  title: "The first zero lies below 0.47 in the supersymmetric Kitaev chain"
   authors:
     - family-names: Kuprel
       given-names: Brett
       affiliation: Stanford University
   year: 2026
   month: 12
-  version: "1.7.0"
-  url: "https://github.com/Kuprel/oqm-b28/blob/v1.7.0/output/pdf/B28-lean.pdf"
+  version: "1.8.0"
+  url: "https://github.com/Kuprel/oqm-b28/blob/v1.8.0/output/pdf/B28-below.pdf"

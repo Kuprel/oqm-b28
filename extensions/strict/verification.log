@@ -1,0 +1,45 @@
+$ nice -n 19 python3 -B extensions/strict/verify.py --only lower
+Verified the rational bounds on the run operators and Newton steps
+Verified stability of lower series at 81/80
+Verified four storage inequalities at 81/80
+Verified the overlap estimate at 81/80
+Computed all crossing terms at 81/80
+Checking even inputs
+order 71280 terms 3188 assembly bound 2.860614204684041e-07
+Checking the proposed factor
+Gram error 1.6328446446708228e-06
+Checking odd inputs
+order 71289 terms 3203 assembly bound 2.859362887799715e-07
+Checking the proposed factor
+Gram error 1.6313414698869588e-06
+Verified both boundary forms at 81/80
+Completed lower checks. The proof requires all three parts.
+
+$ nice -n 19 python3 -B extensions/strict/verify.py --only upper
+Verified the rational bounds on the run operators and Newton steps
+Verified stability of upper series at 4053/4000
+Verified four storage inequalities at 4053/4000
+Verified the overlap estimate at 4053/4000
+Computed all crossing terms at 4053/4000
+Checking even inputs
+order 68052 terms 3188 assembly bound 2.849854591503466e-07
+Checking the proposed factor
+Gram error 1.5720654870835331e-06
+Checking odd inputs
+order 68052 terms 3203 assembly bound 2.8485835691243346e-07
+Checking the proposed factor
+Gram error 1.5880999516399461e-06
+Verified both boundary forms at 4053/4000
+Completed upper checks. The proof requires all three parts.
+
+$ nice -n 19 python3 -B extensions/strict/verify.py --only series
+Verified the rational bounds on the run operators and Newton steps
+Verified stability of lower series at 81/80
+Verified stability of upper series at 4053/4000
+Verified stability of the main series at 4053/4000
+Left change at 81/80 at most .00070
+Right change at 81/80 at most .00075
+Left change at 4053/4000 at most .001095
+Right change at 4053/4000 at most .00115
+Residual at most [7.64397261518005583958767577923699290832060837227433115859e-9 +/- 1.47e-66]
+Completed series checks. The proof requires all three parts.

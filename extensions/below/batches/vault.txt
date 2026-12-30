@@ -1,0 +1,132 @@
+-- begin module InsetVaultLow0Data
+import InsetVaultTest
+import InsetShellInput0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+def dataLow0 : Work where
+  storage := fun i j => ((guardRows% "values/Low0storage.bin" size 14 count 1444) (i*38+j):ℤ) - 2^111
+  image := fun i j => ((guardRows% "values/Low0image.bin" size 22 count 2926) (i*77+j):ℤ) - 2^175
+  value := fun i j => ((guardRows% "values/Low0value.bin" size 30 count 5929) (i*77+j):ℤ) - 2^239
+  first := fun i j => ((guardRows% "values/Low0first.bin" size 11 count 1444) (i*38+j):ℤ) - 2^87
+  second := fun i j => ((guardRows% "values/Low0second.bin" size 11 count 5929) (i*77+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultLow0
+import InsetVaultLow0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+theorem checkedLow0 : OK r0 dataLow0 (low r0 428000) :=
+  ⟨by decide +kernel, by decide +kernel, by decide +kernel,
+    by decide +kernel, by decide +kernel⟩
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultHigh0Data
+import InsetVaultTest
+import InsetShellInput0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+def dataHigh0 : Work where
+  storage := fun i j => ((guardRows% "values/High0storage.bin" size 14 count 1444) (i*38+j):ℤ) - 2^111
+  image := fun i j => ((guardRows% "values/High0image.bin" size 22 count 2926) (i*77+j):ℤ) - 2^175
+  value := fun i j => ((guardRows% "values/High0value.bin" size 30 count 5929) (i*77+j):ℤ) - 2^239
+  first := fun i j => ((guardRows% "values/High0first.bin" size 11 count 1444) (i*38+j):ℤ) - 2^87
+  second := fun i j => ((guardRows% "values/High0second.bin" size 11 count 5929) (i*77+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultHigh0
+import InsetVaultHigh0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+theorem checkedHigh0 : OK r0 dataHigh0 (high r0 1532000) :=
+  ⟨by decide +kernel, by decide +kernel, by decide +kernel,
+    by decide +kernel, by decide +kernel⟩
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultLow1Data
+import InsetVaultTest
+import InsetShellInput1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+def dataLow1 : Work where
+  storage := fun i j => ((guardRows% "values/Low1storage.bin" size 14 count 1444) (i*38+j):ℤ) - 2^111
+  image := fun i j => ((guardRows% "values/Low1image.bin" size 21 count 2926) (i*77+j):ℤ) - 2^167
+  value := fun i j => ((guardRows% "values/Low1value.bin" size 29 count 5929) (i*77+j):ℤ) - 2^231
+  first := fun i j => ((guardRows% "values/Low1first.bin" size 11 count 1444) (i*38+j):ℤ) - 2^87
+  second := fun i j => ((guardRows% "values/Low1second.bin" size 11 count 5929) (i*77+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultLow1
+import InsetVaultLow1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+theorem checkedLow1 : OK r1 dataLow1 (low r1 439375) :=
+  ⟨by decide +kernel, by decide +kernel, by decide +kernel,
+    by decide +kernel, by decide +kernel⟩
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultHigh1Data
+import InsetVaultTest
+import InsetShellInput1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+def dataHigh1 : Work where
+  storage := fun i j => ((guardRows% "values/High1storage.bin" size 14 count 1444) (i*38+j):ℤ) - 2^111
+  image := fun i j => ((guardRows% "values/High1image.bin" size 21 count 2926) (i*77+j):ℤ) - 2^167
+  value := fun i j => ((guardRows% "values/High1value.bin" size 29 count 5929) (i*77+j):ℤ) - 2^231
+  first := fun i j => ((guardRows% "values/High1first.bin" size 11 count 1444) (i*38+j):ℤ) - 2^87
+  second := fun i j => ((guardRows% "values/High1second.bin" size 11 count 5929) (i*77+j):ℤ) - 2^87
+
+end Theory.KitaevCut.Inset.Machine.Vault
+-- begin module InsetVaultHigh1
+import InsetVaultHigh1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Vault
+open Shell
+
+theorem checkedHigh1 : OK r1 dataHigh1 (high r1 1494000) :=
+  ⟨by decide +kernel, by decide +kernel, by decide +kernel,
+    by decide +kernel, by decide +kernel⟩
+end Theory.KitaevCut.Inset.Machine.Vault

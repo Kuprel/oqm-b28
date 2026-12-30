@@ -1,0 +1,697 @@
+-- begin module InsetStrictValues
+import InsetGuardReader
+import InsetGuardCore
+import InsetSeedStrictData
+
+set_option autoImplicit false
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+noncomputable def Lf : ℕ → ℕ := guardRows% "values/FactorForward.bin" size 22225 count 635
+noncomputable def Lr : ℕ → ℕ := guardRows% "values/FactorReverse.bin" size 22225 count 635
+noncomputable def Df : ℕ → ℕ := guardRows% "values/ProductForward.bin" size 22225 count 635
+noncomputable def Dr : ℕ → ℕ := guardRows% "values/ProductReverse.bin" size 22225 count 635
+
+noncomputable def proposal : Proposal := ⟨Lf,Lr,Df,Dr⟩
+
+noncomputable def validRow := rowTest Dyadic.strictData 635 proposal
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0000
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group0 : KitaevCheck.every (fun j => validRow (j+0)) 4 = true := by
+  decide +kernel
+
+theorem group4 : KitaevCheck.every (fun j => validRow (j+4)) 4 = true := by
+  decide +kernel
+
+theorem group8 : KitaevCheck.every (fun j => validRow (j+8)) 4 = true := by
+  decide +kernel
+
+theorem group12 : KitaevCheck.every (fun j => validRow (j+12)) 4 = true := by
+  decide +kernel
+
+theorem group16 : KitaevCheck.every (fun j => validRow (j+16)) 4 = true := by
+  decide +kernel
+
+theorem group20 : KitaevCheck.every (fun j => validRow (j+20)) 4 = true := by
+  decide +kernel
+
+theorem group24 : KitaevCheck.every (fun j => validRow (j+24)) 4 = true := by
+  decide +kernel
+
+theorem group28 : KitaevCheck.every (fun j => validRow (j+28)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0032
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group32 : KitaevCheck.every (fun j => validRow (j+32)) 4 = true := by
+  decide +kernel
+
+theorem group36 : KitaevCheck.every (fun j => validRow (j+36)) 4 = true := by
+  decide +kernel
+
+theorem group40 : KitaevCheck.every (fun j => validRow (j+40)) 4 = true := by
+  decide +kernel
+
+theorem group44 : KitaevCheck.every (fun j => validRow (j+44)) 4 = true := by
+  decide +kernel
+
+theorem group48 : KitaevCheck.every (fun j => validRow (j+48)) 4 = true := by
+  decide +kernel
+
+theorem group52 : KitaevCheck.every (fun j => validRow (j+52)) 4 = true := by
+  decide +kernel
+
+theorem group56 : KitaevCheck.every (fun j => validRow (j+56)) 4 = true := by
+  decide +kernel
+
+theorem group60 : KitaevCheck.every (fun j => validRow (j+60)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0064
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group64 : KitaevCheck.every (fun j => validRow (j+64)) 4 = true := by
+  decide +kernel
+
+theorem group68 : KitaevCheck.every (fun j => validRow (j+68)) 4 = true := by
+  decide +kernel
+
+theorem group72 : KitaevCheck.every (fun j => validRow (j+72)) 4 = true := by
+  decide +kernel
+
+theorem group76 : KitaevCheck.every (fun j => validRow (j+76)) 4 = true := by
+  decide +kernel
+
+theorem group80 : KitaevCheck.every (fun j => validRow (j+80)) 4 = true := by
+  decide +kernel
+
+theorem group84 : KitaevCheck.every (fun j => validRow (j+84)) 4 = true := by
+  decide +kernel
+
+theorem group88 : KitaevCheck.every (fun j => validRow (j+88)) 4 = true := by
+  decide +kernel
+
+theorem group92 : KitaevCheck.every (fun j => validRow (j+92)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0096
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group96 : KitaevCheck.every (fun j => validRow (j+96)) 4 = true := by
+  decide +kernel
+
+theorem group100 : KitaevCheck.every (fun j => validRow (j+100)) 4 = true := by
+  decide +kernel
+
+theorem group104 : KitaevCheck.every (fun j => validRow (j+104)) 4 = true := by
+  decide +kernel
+
+theorem group108 : KitaevCheck.every (fun j => validRow (j+108)) 4 = true := by
+  decide +kernel
+
+theorem group112 : KitaevCheck.every (fun j => validRow (j+112)) 4 = true := by
+  decide +kernel
+
+theorem group116 : KitaevCheck.every (fun j => validRow (j+116)) 4 = true := by
+  decide +kernel
+
+theorem group120 : KitaevCheck.every (fun j => validRow (j+120)) 4 = true := by
+  decide +kernel
+
+theorem group124 : KitaevCheck.every (fun j => validRow (j+124)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0128
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group128 : KitaevCheck.every (fun j => validRow (j+128)) 4 = true := by
+  decide +kernel
+
+theorem group132 : KitaevCheck.every (fun j => validRow (j+132)) 4 = true := by
+  decide +kernel
+
+theorem group136 : KitaevCheck.every (fun j => validRow (j+136)) 4 = true := by
+  decide +kernel
+
+theorem group140 : KitaevCheck.every (fun j => validRow (j+140)) 4 = true := by
+  decide +kernel
+
+theorem group144 : KitaevCheck.every (fun j => validRow (j+144)) 4 = true := by
+  decide +kernel
+
+theorem group148 : KitaevCheck.every (fun j => validRow (j+148)) 4 = true := by
+  decide +kernel
+
+theorem group152 : KitaevCheck.every (fun j => validRow (j+152)) 4 = true := by
+  decide +kernel
+
+theorem group156 : KitaevCheck.every (fun j => validRow (j+156)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0160
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group160 : KitaevCheck.every (fun j => validRow (j+160)) 4 = true := by
+  decide +kernel
+
+theorem group164 : KitaevCheck.every (fun j => validRow (j+164)) 4 = true := by
+  decide +kernel
+
+theorem group168 : KitaevCheck.every (fun j => validRow (j+168)) 4 = true := by
+  decide +kernel
+
+theorem group172 : KitaevCheck.every (fun j => validRow (j+172)) 4 = true := by
+  decide +kernel
+
+theorem group176 : KitaevCheck.every (fun j => validRow (j+176)) 4 = true := by
+  decide +kernel
+
+theorem group180 : KitaevCheck.every (fun j => validRow (j+180)) 4 = true := by
+  decide +kernel
+
+theorem group184 : KitaevCheck.every (fun j => validRow (j+184)) 4 = true := by
+  decide +kernel
+
+theorem group188 : KitaevCheck.every (fun j => validRow (j+188)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0192
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group192 : KitaevCheck.every (fun j => validRow (j+192)) 4 = true := by
+  decide +kernel
+
+theorem group196 : KitaevCheck.every (fun j => validRow (j+196)) 4 = true := by
+  decide +kernel
+
+theorem group200 : KitaevCheck.every (fun j => validRow (j+200)) 4 = true := by
+  decide +kernel
+
+theorem group204 : KitaevCheck.every (fun j => validRow (j+204)) 4 = true := by
+  decide +kernel
+
+theorem group208 : KitaevCheck.every (fun j => validRow (j+208)) 4 = true := by
+  decide +kernel
+
+theorem group212 : KitaevCheck.every (fun j => validRow (j+212)) 4 = true := by
+  decide +kernel
+
+theorem group216 : KitaevCheck.every (fun j => validRow (j+216)) 4 = true := by
+  decide +kernel
+
+theorem group220 : KitaevCheck.every (fun j => validRow (j+220)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0224
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group224 : KitaevCheck.every (fun j => validRow (j+224)) 4 = true := by
+  decide +kernel
+
+theorem group228 : KitaevCheck.every (fun j => validRow (j+228)) 4 = true := by
+  decide +kernel
+
+theorem group232 : KitaevCheck.every (fun j => validRow (j+232)) 4 = true := by
+  decide +kernel
+
+theorem group236 : KitaevCheck.every (fun j => validRow (j+236)) 4 = true := by
+  decide +kernel
+
+theorem group240 : KitaevCheck.every (fun j => validRow (j+240)) 4 = true := by
+  decide +kernel
+
+theorem group244 : KitaevCheck.every (fun j => validRow (j+244)) 4 = true := by
+  decide +kernel
+
+theorem group248 : KitaevCheck.every (fun j => validRow (j+248)) 4 = true := by
+  decide +kernel
+
+theorem group252 : KitaevCheck.every (fun j => validRow (j+252)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0256
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group256 : KitaevCheck.every (fun j => validRow (j+256)) 4 = true := by
+  decide +kernel
+
+theorem group260 : KitaevCheck.every (fun j => validRow (j+260)) 4 = true := by
+  decide +kernel
+
+theorem group264 : KitaevCheck.every (fun j => validRow (j+264)) 4 = true := by
+  decide +kernel
+
+theorem group268 : KitaevCheck.every (fun j => validRow (j+268)) 4 = true := by
+  decide +kernel
+
+theorem group272 : KitaevCheck.every (fun j => validRow (j+272)) 4 = true := by
+  decide +kernel
+
+theorem group276 : KitaevCheck.every (fun j => validRow (j+276)) 4 = true := by
+  decide +kernel
+
+theorem group280 : KitaevCheck.every (fun j => validRow (j+280)) 4 = true := by
+  decide +kernel
+
+theorem group284 : KitaevCheck.every (fun j => validRow (j+284)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0288
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group288 : KitaevCheck.every (fun j => validRow (j+288)) 4 = true := by
+  decide +kernel
+
+theorem group292 : KitaevCheck.every (fun j => validRow (j+292)) 4 = true := by
+  decide +kernel
+
+theorem group296 : KitaevCheck.every (fun j => validRow (j+296)) 4 = true := by
+  decide +kernel
+
+theorem group300 : KitaevCheck.every (fun j => validRow (j+300)) 4 = true := by
+  decide +kernel
+
+theorem group304 : KitaevCheck.every (fun j => validRow (j+304)) 4 = true := by
+  decide +kernel
+
+theorem group308 : KitaevCheck.every (fun j => validRow (j+308)) 4 = true := by
+  decide +kernel
+
+theorem group312 : KitaevCheck.every (fun j => validRow (j+312)) 4 = true := by
+  decide +kernel
+
+theorem group316 : KitaevCheck.every (fun j => validRow (j+316)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0320
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group320 : KitaevCheck.every (fun j => validRow (j+320)) 4 = true := by
+  decide +kernel
+
+theorem group324 : KitaevCheck.every (fun j => validRow (j+324)) 4 = true := by
+  decide +kernel
+
+theorem group328 : KitaevCheck.every (fun j => validRow (j+328)) 4 = true := by
+  decide +kernel
+
+theorem group332 : KitaevCheck.every (fun j => validRow (j+332)) 4 = true := by
+  decide +kernel
+
+theorem group336 : KitaevCheck.every (fun j => validRow (j+336)) 4 = true := by
+  decide +kernel
+
+theorem group340 : KitaevCheck.every (fun j => validRow (j+340)) 4 = true := by
+  decide +kernel
+
+theorem group344 : KitaevCheck.every (fun j => validRow (j+344)) 4 = true := by
+  decide +kernel
+
+theorem group348 : KitaevCheck.every (fun j => validRow (j+348)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0352
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group352 : KitaevCheck.every (fun j => validRow (j+352)) 4 = true := by
+  decide +kernel
+
+theorem group356 : KitaevCheck.every (fun j => validRow (j+356)) 4 = true := by
+  decide +kernel
+
+theorem group360 : KitaevCheck.every (fun j => validRow (j+360)) 4 = true := by
+  decide +kernel
+
+theorem group364 : KitaevCheck.every (fun j => validRow (j+364)) 4 = true := by
+  decide +kernel
+
+theorem group368 : KitaevCheck.every (fun j => validRow (j+368)) 4 = true := by
+  decide +kernel
+
+theorem group372 : KitaevCheck.every (fun j => validRow (j+372)) 4 = true := by
+  decide +kernel
+
+theorem group376 : KitaevCheck.every (fun j => validRow (j+376)) 4 = true := by
+  decide +kernel
+
+theorem group380 : KitaevCheck.every (fun j => validRow (j+380)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0384
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group384 : KitaevCheck.every (fun j => validRow (j+384)) 4 = true := by
+  decide +kernel
+
+theorem group388 : KitaevCheck.every (fun j => validRow (j+388)) 4 = true := by
+  decide +kernel
+
+theorem group392 : KitaevCheck.every (fun j => validRow (j+392)) 4 = true := by
+  decide +kernel
+
+theorem group396 : KitaevCheck.every (fun j => validRow (j+396)) 4 = true := by
+  decide +kernel
+
+theorem group400 : KitaevCheck.every (fun j => validRow (j+400)) 4 = true := by
+  decide +kernel
+
+theorem group404 : KitaevCheck.every (fun j => validRow (j+404)) 4 = true := by
+  decide +kernel
+
+theorem group408 : KitaevCheck.every (fun j => validRow (j+408)) 4 = true := by
+  decide +kernel
+
+theorem group412 : KitaevCheck.every (fun j => validRow (j+412)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0416
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group416 : KitaevCheck.every (fun j => validRow (j+416)) 4 = true := by
+  decide +kernel
+
+theorem group420 : KitaevCheck.every (fun j => validRow (j+420)) 4 = true := by
+  decide +kernel
+
+theorem group424 : KitaevCheck.every (fun j => validRow (j+424)) 4 = true := by
+  decide +kernel
+
+theorem group428 : KitaevCheck.every (fun j => validRow (j+428)) 4 = true := by
+  decide +kernel
+
+theorem group432 : KitaevCheck.every (fun j => validRow (j+432)) 4 = true := by
+  decide +kernel
+
+theorem group436 : KitaevCheck.every (fun j => validRow (j+436)) 4 = true := by
+  decide +kernel
+
+theorem group440 : KitaevCheck.every (fun j => validRow (j+440)) 4 = true := by
+  decide +kernel
+
+theorem group444 : KitaevCheck.every (fun j => validRow (j+444)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0448
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group448 : KitaevCheck.every (fun j => validRow (j+448)) 4 = true := by
+  decide +kernel
+
+theorem group452 : KitaevCheck.every (fun j => validRow (j+452)) 4 = true := by
+  decide +kernel
+
+theorem group456 : KitaevCheck.every (fun j => validRow (j+456)) 4 = true := by
+  decide +kernel
+
+theorem group460 : KitaevCheck.every (fun j => validRow (j+460)) 4 = true := by
+  decide +kernel
+
+theorem group464 : KitaevCheck.every (fun j => validRow (j+464)) 4 = true := by
+  decide +kernel
+
+theorem group468 : KitaevCheck.every (fun j => validRow (j+468)) 4 = true := by
+  decide +kernel
+
+theorem group472 : KitaevCheck.every (fun j => validRow (j+472)) 4 = true := by
+  decide +kernel
+
+theorem group476 : KitaevCheck.every (fun j => validRow (j+476)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0480
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group480 : KitaevCheck.every (fun j => validRow (j+480)) 4 = true := by
+  decide +kernel
+
+theorem group484 : KitaevCheck.every (fun j => validRow (j+484)) 4 = true := by
+  decide +kernel
+
+theorem group488 : KitaevCheck.every (fun j => validRow (j+488)) 4 = true := by
+  decide +kernel
+
+theorem group492 : KitaevCheck.every (fun j => validRow (j+492)) 4 = true := by
+  decide +kernel
+
+theorem group496 : KitaevCheck.every (fun j => validRow (j+496)) 4 = true := by
+  decide +kernel
+
+theorem group500 : KitaevCheck.every (fun j => validRow (j+500)) 4 = true := by
+  decide +kernel
+
+theorem group504 : KitaevCheck.every (fun j => validRow (j+504)) 4 = true := by
+  decide +kernel
+
+theorem group508 : KitaevCheck.every (fun j => validRow (j+508)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0512
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group512 : KitaevCheck.every (fun j => validRow (j+512)) 4 = true := by
+  decide +kernel
+
+theorem group516 : KitaevCheck.every (fun j => validRow (j+516)) 4 = true := by
+  decide +kernel
+
+theorem group520 : KitaevCheck.every (fun j => validRow (j+520)) 4 = true := by
+  decide +kernel
+
+theorem group524 : KitaevCheck.every (fun j => validRow (j+524)) 4 = true := by
+  decide +kernel
+
+theorem group528 : KitaevCheck.every (fun j => validRow (j+528)) 4 = true := by
+  decide +kernel
+
+theorem group532 : KitaevCheck.every (fun j => validRow (j+532)) 4 = true := by
+  decide +kernel
+
+theorem group536 : KitaevCheck.every (fun j => validRow (j+536)) 4 = true := by
+  decide +kernel
+
+theorem group540 : KitaevCheck.every (fun j => validRow (j+540)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0544
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group544 : KitaevCheck.every (fun j => validRow (j+544)) 4 = true := by
+  decide +kernel
+
+theorem group548 : KitaevCheck.every (fun j => validRow (j+548)) 4 = true := by
+  decide +kernel
+
+theorem group552 : KitaevCheck.every (fun j => validRow (j+552)) 4 = true := by
+  decide +kernel
+
+theorem group556 : KitaevCheck.every (fun j => validRow (j+556)) 4 = true := by
+  decide +kernel
+
+theorem group560 : KitaevCheck.every (fun j => validRow (j+560)) 4 = true := by
+  decide +kernel
+
+theorem group564 : KitaevCheck.every (fun j => validRow (j+564)) 4 = true := by
+  decide +kernel
+
+theorem group568 : KitaevCheck.every (fun j => validRow (j+568)) 4 = true := by
+  decide +kernel
+
+theorem group572 : KitaevCheck.every (fun j => validRow (j+572)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0576
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group576 : KitaevCheck.every (fun j => validRow (j+576)) 4 = true := by
+  decide +kernel
+
+theorem group580 : KitaevCheck.every (fun j => validRow (j+580)) 4 = true := by
+  decide +kernel
+
+theorem group584 : KitaevCheck.every (fun j => validRow (j+584)) 4 = true := by
+  decide +kernel
+
+theorem group588 : KitaevCheck.every (fun j => validRow (j+588)) 4 = true := by
+  decide +kernel
+
+theorem group592 : KitaevCheck.every (fun j => validRow (j+592)) 4 = true := by
+  decide +kernel
+
+theorem group596 : KitaevCheck.every (fun j => validRow (j+596)) 4 = true := by
+  decide +kernel
+
+theorem group600 : KitaevCheck.every (fun j => validRow (j+600)) 4 = true := by
+  decide +kernel
+
+theorem group604 : KitaevCheck.every (fun j => validRow (j+604)) 4 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict
+-- begin module InsetStrictBatch0608
+import InsetStrictValues
+
+set_option autoImplicit false
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+namespace Theory.KitaevCut.Inset.Machine.Guard.Strict
+
+theorem group608 : KitaevCheck.every (fun j => validRow (j+608)) 4 = true := by
+  decide +kernel
+
+theorem group612 : KitaevCheck.every (fun j => validRow (j+612)) 4 = true := by
+  decide +kernel
+
+theorem group616 : KitaevCheck.every (fun j => validRow (j+616)) 4 = true := by
+  decide +kernel
+
+theorem group620 : KitaevCheck.every (fun j => validRow (j+620)) 4 = true := by
+  decide +kernel
+
+theorem group624 : KitaevCheck.every (fun j => validRow (j+624)) 4 = true := by
+  decide +kernel
+
+theorem group628 : KitaevCheck.every (fun j => validRow (j+628)) 4 = true := by
+  decide +kernel
+
+theorem group632 : KitaevCheck.every (fun j => validRow (j+632)) 3 = true := by
+  decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Guard.Strict

@@ -1,0 +1,30 @@
+-- begin module InsetBeamEven0
+import InsetBeamEven
+import InsetSlotPass0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+namespace Theory.KitaevCut.Inset.Machine.Iron.Plans
+open Ends
+
+theorem even0 (t : Fin 525) :
+    Sector (Light.l0.basis 26).tag (Shell.r0.basis 38).tag 1 (plan0.triples t).x :=
+  Slot.Plan.even_ok (Guard.complete (plan0.even Light.l0 Shell.r0) 988 (by decide +kernel)) t
+
+end Theory.KitaevCut.Inset.Machine.Iron.Plans
+-- begin module InsetBeamEven1
+import InsetBeamEven
+import InsetSlotPass1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+namespace Theory.KitaevCut.Inset.Machine.Iron.Plans
+open Ends
+
+theorem even1 (t : Fin 525) :
+    Sector (Light.l1.basis 26).tag (Shell.r1.basis 38).tag 1 (plan1.triples t).x :=
+  Slot.Plan.even_ok (Guard.complete (plan1.even Light.l1 Shell.r1) 988 (by decide +kernel)) t
+
+end Theory.KitaevCut.Inset.Machine.Iron.Plans

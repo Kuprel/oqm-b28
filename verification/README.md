@@ -1,12 +1,26 @@
 # Verification records
 
+## The new upper bound
+
+[Research note](../output/pdf/B28-below.pdf) · [Periodic model](../Kitaev/Model.lean) · [Main declaration](../extensions/below/B28Quantitative.lean) · [Upper bound and cuts](../extensions/below/proof/conclusion/InsetWaveResult.lean) · [Bracket](../extensions/below/InsetRidgeBracket.lean)
+
+Follow the [build instructions](../README.md#verify-the-proofs) and the [proof guide](../extensions/below/README.md). The source manifest covers the entire release except itself. The final applications have [twelve axiom reports](../extensions/below/records/axioms.txt) and [three kernel replay records](../extensions/below/records/replay.log). The counts in the latter record refer to those three modules alone. The full verifier also builds and replays the 3,101 modules in the upper certificate's [dependency list](../extensions/below/sources.json), including its own copy of `InsetWaveResult`.
+
+**Without Lean**, the following checks have different scopes.
+
+1. [Exact fractions](../extensions/below/quick.py) check the final scalar inequalities given the estimates in the note. These include the two inverse tests, weighted radius steps, initial error and the entire geometric tail.
+2. The [source check](../extensions/below/check.py) expands all 3,101 modules and requires each dependency in the list to appear before use. It compares each file with its expected SHA-256 digest. The separate `--inputs-only` option regenerates the binary inputs. Neither operation checks a Lean proof.
+3. The [second certificate](../extensions/strict/README.md) has a [twelve-page argument](../extensions/strict/strict.pdf), [three-part numerical verifier](../extensions/strict/verify.py), [run log](../extensions/strict/verification.log) and two small regression tests. It uses different auxiliary series and radii. Its finite form checks require substantial memory. The regression tests exercise the algorithms on smaller cases.
+
+## Earlier results from version 1.7.0
+
 [Research note](../output/pdf/B28-lean.pdf) · [Main declaration](../extensions/results/B28Bounds.lean) · [Audit and kernel replay](lean438/B28Bounds.log) · [Source manifest](sources.sha256)
 
-## Reproduce version 1.7.0
+### Reproduce the earlier results
 
 Follow the [build instructions](../README.md#verify-the-proofs) from a clean checkout. The manifest covers the proof, generators, certificate data, logs, pinned build inputs and papers. On a Mac the hash command is `shasum -a 256 -c verification/sources.sha256`.
 
-The [driver](../extensions/results/check.sh) performs these stages in order.
+Run `nice -n 19 bash extensions/results/check.sh` with Bash, gzip and a C++17 compiler with 128-bit integer support. The [driver](../extensions/results/check.sh) performs these stages in order.
 
 1. Build the root library, audit declarations and run the negative tests. The [base driver](../checks/theorem1.py) generates the finite proofs and checks the original theorem.
 2. Check `floor` and `rise`. The scripts generate candidate factors locally. Lean verifies their entries in batches and audits the final statements. The two external integer checkers use different factors.

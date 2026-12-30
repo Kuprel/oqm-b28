@@ -1,0 +1,256 @@
+-- begin module InsetHubL0
+import InsetHubTest
+import InsetRotorL0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+def bL0 : Hub where
+  G := guardRows% "tiles/L0G.bin" size 8208 count 26
+  Tt := guardRows% "tiles/L0Tt.bin" size 1872 count 114
+  Z := guardRows% "tiles/L0Z.bin" size 1872 count 26
+  E := guardRows% "tiles/L0E.bin" size 1872 count 26
+  U := guardRows% "tiles/L0U.bin" size 1872 count 26
+  V := guardRows% "tiles/L0V.bin" size 1872 count 114
+  TV := guardRows% "tiles/L0TV.bin" size 1872 count 26
+  Ub := guardRows% "tiles/L0Ub.bin" size 72 count 26
+  Vb := guardRows% "tiles/L0Vb.bin" size 72 count 114
+  UA := fun d => if d then guardRows% "tiles/L0UA1.bin" size 1872 count 26 else guardRows% "tiles/L0UA0.bin" size 1872 count 26
+  VA := fun d => if d then guardRows% "tiles/L0VA1.bin" size 1872 count 114 else guardRows% "tiles/L0VA0.bin" size 1872 count 114
+  AA := fun d => if d then guardRows% "tiles/L0AA1.bin" size 1872 count 26 else guardRows% "tiles/L0AA0.bin" size 1872 count 26
+  Two := guardRows% "tiles/L0Two.bin" size 1872 count 26
+
+theorem doneL0 : bL0.Checked aL0 Light.z0 lowL0 fL0 rGL0 26 114 where
+  common := Guard.complete _ 26 (by decide +kernel)
+  mirror := Guard.complete _ 114 (by decide +kernel)
+  original := Guard.complete _ 26 (by decide +kernel)
+  U := Guard.complete _ 26 (by decide +kernel)
+  V := Guard.complete _ 114 (by decide +kernel)
+  TV := Guard.complete _ 26 (by decide +kernel)
+  Ub := Guard.complete _ 26 (by decide +kernel)
+  Vb := Guard.complete _ 114 (by decide +kernel)
+  UA := by
+    intro d
+    cases d <;> exact Guard.complete _ 26 (by decide +kernel)
+  VA := by
+    intro d
+    cases d <;> exact Guard.complete _ 114 (by decide +kernel)
+  AA := by
+    intro d
+    cases d <;> exact Guard.complete _ 26 (by decide +kernel)
+  Two := Guard.complete _ 26 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubR0
+import InsetHubTest
+import InsetRotorR0Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+def bR0 : Hub where
+  G := guardRows% "tiles/R0G.bin" size 6336 count 38
+  Tt := guardRows% "tiles/R0Tt.bin" size 2736 count 88
+  Z := guardRows% "tiles/R0Z.bin" size 2736 count 38
+  E := guardRows% "tiles/R0E.bin" size 2736 count 38
+  U := guardRows% "tiles/R0U.bin" size 2736 count 38
+  V := guardRows% "tiles/R0V.bin" size 2736 count 88
+  TV := guardRows% "tiles/R0TV.bin" size 2736 count 38
+  Ub := guardRows% "tiles/R0Ub.bin" size 72 count 38
+  Vb := guardRows% "tiles/R0Vb.bin" size 72 count 88
+  UA := fun d => if d then guardRows% "tiles/R0UA1.bin" size 2736 count 38 else guardRows% "tiles/R0UA0.bin" size 2736 count 38
+  VA := fun d => if d then guardRows% "tiles/R0VA1.bin" size 2736 count 88 else guardRows% "tiles/R0VA0.bin" size 2736 count 88
+  AA := fun d => if d then guardRows% "tiles/R0AA1.bin" size 2736 count 38 else guardRows% "tiles/R0AA0.bin" size 2736 count 38
+  Two := guardRows% "tiles/R0Two.bin" size 2736 count 38
+
+theorem doneR0 : bR0.Checked aR0 Low.delta lowR0 fR0 rGR0 38 88 where
+  common := Guard.complete _ 38 (by decide +kernel)
+  mirror := Guard.complete _ 88 (by decide +kernel)
+  original := Guard.complete _ 38 (by decide +kernel)
+  U := Guard.complete _ 38 (by decide +kernel)
+  V := Guard.complete _ 88 (by decide +kernel)
+  TV := Guard.complete _ 38 (by decide +kernel)
+  Ub := Guard.complete _ 38 (by decide +kernel)
+  Vb := Guard.complete _ 88 (by decide +kernel)
+  UA := by
+    intro d
+    cases d <;> exact Guard.complete _ 38 (by decide +kernel)
+  VA := by
+    intro d
+    cases d <;> exact Guard.complete _ 88 (by decide +kernel)
+  AA := by
+    intro d
+    cases d <;> exact Guard.complete _ 38 (by decide +kernel)
+  Two := Guard.complete _ 38 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubReadyL0
+import InsetHubValues
+import InsetHubL0
+import InsetRotorIdentityL0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem factsL0 :
+    bL0.Facts aL0 Light.z0 lowL0 fL0 rGL0 unitL0S 26 26 :=
+  ⟨doneL0,checkedL0,soundL0,passGL0,by decide,by decide,commonL0⟩
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubReadyR0
+import InsetHubValues
+import InsetHubR0
+import InsetRotorIdentityR0
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem factsR0 :
+    bR0.Facts aR0 Low.delta lowR0 fR0 rGR0 unitR0S 38 0 :=
+  ⟨doneR0,checkedR0,soundR0,passGR0,by decide,by decide,commonR0⟩
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubL1
+import InsetHubTest
+import InsetRotorL1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+def bL1 : Hub where
+  G := guardRows% "tiles/L1G.bin" size 8208 count 26
+  Tt := guardRows% "tiles/L1Tt.bin" size 1872 count 114
+  Z := guardRows% "tiles/L1Z.bin" size 1872 count 26
+  E := guardRows% "tiles/L1E.bin" size 1872 count 26
+  U := guardRows% "tiles/L1U.bin" size 1872 count 26
+  V := guardRows% "tiles/L1V.bin" size 1872 count 114
+  TV := guardRows% "tiles/L1TV.bin" size 1872 count 26
+  Ub := guardRows% "tiles/L1Ub.bin" size 72 count 26
+  Vb := guardRows% "tiles/L1Vb.bin" size 72 count 114
+  UA := fun d => if d then guardRows% "tiles/L1UA1.bin" size 1872 count 26 else guardRows% "tiles/L1UA0.bin" size 1872 count 26
+  VA := fun d => if d then guardRows% "tiles/L1VA1.bin" size 1872 count 114 else guardRows% "tiles/L1VA0.bin" size 1872 count 114
+  AA := fun d => if d then guardRows% "tiles/L1AA1.bin" size 1872 count 26 else guardRows% "tiles/L1AA0.bin" size 1872 count 26
+  Two := guardRows% "tiles/L1Two.bin" size 1872 count 26
+
+theorem doneL1 : bL1.Checked aL1 Light.z1 lowL1 fL1 rGL1 26 114 where
+  common := Guard.complete _ 26 (by decide +kernel)
+  mirror := Guard.complete _ 114 (by decide +kernel)
+  original := Guard.complete _ 26 (by decide +kernel)
+  U := Guard.complete _ 26 (by decide +kernel)
+  V := Guard.complete _ 114 (by decide +kernel)
+  TV := Guard.complete _ 26 (by decide +kernel)
+  Ub := Guard.complete _ 26 (by decide +kernel)
+  Vb := Guard.complete _ 114 (by decide +kernel)
+  UA := by
+    intro d
+    cases d <;> exact Guard.complete _ 26 (by decide +kernel)
+  VA := by
+    intro d
+    cases d <;> exact Guard.complete _ 114 (by decide +kernel)
+  AA := by
+    intro d
+    cases d <;> exact Guard.complete _ 26 (by decide +kernel)
+  Two := Guard.complete _ 26 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubR1
+import InsetHubTest
+import InsetRotorR1Data
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows
+def bR1 : Hub where
+  G := guardRows% "tiles/R1G.bin" size 6336 count 38
+  Tt := guardRows% "tiles/R1Tt.bin" size 2736 count 88
+  Z := guardRows% "tiles/R1Z.bin" size 2736 count 38
+  E := guardRows% "tiles/R1E.bin" size 2736 count 38
+  U := guardRows% "tiles/R1U.bin" size 2736 count 38
+  V := guardRows% "tiles/R1V.bin" size 2736 count 88
+  TV := guardRows% "tiles/R1TV.bin" size 2736 count 38
+  Ub := guardRows% "tiles/R1Ub.bin" size 72 count 38
+  Vb := guardRows% "tiles/R1Vb.bin" size 72 count 88
+  UA := fun d => if d then guardRows% "tiles/R1UA1.bin" size 2736 count 38 else guardRows% "tiles/R1UA0.bin" size 2736 count 38
+  VA := fun d => if d then guardRows% "tiles/R1VA1.bin" size 2736 count 88 else guardRows% "tiles/R1VA0.bin" size 2736 count 88
+  AA := fun d => if d then guardRows% "tiles/R1AA1.bin" size 2736 count 38 else guardRows% "tiles/R1AA0.bin" size 2736 count 38
+  Two := guardRows% "tiles/R1Two.bin" size 2736 count 38
+
+theorem doneR1 : bR1.Checked aR1 Low.delta lowR1 fR1 rGR1 38 88 where
+  common := Guard.complete _ 38 (by decide +kernel)
+  mirror := Guard.complete _ 88 (by decide +kernel)
+  original := Guard.complete _ 38 (by decide +kernel)
+  U := Guard.complete _ 38 (by decide +kernel)
+  V := Guard.complete _ 88 (by decide +kernel)
+  TV := Guard.complete _ 38 (by decide +kernel)
+  Ub := Guard.complete _ 38 (by decide +kernel)
+  Vb := Guard.complete _ 88 (by decide +kernel)
+  UA := by
+    intro d
+    cases d <;> exact Guard.complete _ 38 (by decide +kernel)
+  VA := by
+    intro d
+    cases d <;> exact Guard.complete _ 88 (by decide +kernel)
+  AA := by
+    intro d
+    cases d <;> exact Guard.complete _ 38 (by decide +kernel)
+  Two := Guard.complete _ 38 (by decide +kernel)
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubReadyL1
+import InsetHubValues
+import InsetHubL1
+import InsetRotorIdentityL1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem factsL1 :
+    bL1.Facts aL1 Light.z1 lowL1 fL1 rGL1 unitL1S 26 26 :=
+  ⟨doneL1,checkedL1,soundL1,passGL1,by decide,by decide,commonL1⟩
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetHubReadyR1
+import InsetHubValues
+import InsetHubR1
+import InsetRotorIdentityR1
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+theorem factsR1 :
+    bR1.Facts aR1 Low.delta lowR1 fR1 rGR1 unitR1S 38 0 :=
+  ⟨doneR1,checkedR1,soundR1,passGR1,by decide,by decide,commonR1⟩
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

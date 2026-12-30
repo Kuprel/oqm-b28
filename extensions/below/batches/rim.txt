@@ -1,0 +1,82 @@
+-- begin module InsetRimSetup0
+import InsetRimSupports
+import InsetRotorIdentityL0
+import InsetRotorIdentityR0
+import InsetIronUnitL0BPass
+import InsetIronUnitR0BPass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables Ends Ends.Line
+noncomputable def cfg0 : Setting :=
+  ⟨aL0,aR0,Light.z0,307/1000,unitL0B,unitR0B,unitL0S,unitR0S⟩
+
+theorem basic0 : cfg0.Basic where
+  left := rfl
+  right := rfl
+  low := gradeL0true
+  upper := Vault.gradeR0
+  extra := gradeL0false
+  start := soundL0.clean gradeL0true
+  final := soundR0.clean Vault.gradeR0
+  margin := by change (1:ℝ)/4 ≤ 307/1000; norm_num
+
+theorem known0 : cfg0.Known where
+  toBasic := basic0
+  a := passL0B
+  b := passR0B
+  w := passL0S
+  v := passR0S
+  wRep := repL0
+  vRep := repR0
+  front := strongL0
+  back := strongR0
+  l := engineL0
+  r := engineR0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRimSetup1
+import InsetRimSupports
+import InsetRotorIdentityL1
+import InsetRotorIdentityR1
+import InsetIronUnitL1BPass
+import InsetIronUnitR1BPass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables Ends Ends.Line
+noncomputable def cfg1 : Setting :=
+  ⟨aL1,aR1,Light.z1,299/1000,unitL1B,unitR1B,unitL1S,unitR1S⟩
+
+theorem basic1 : cfg1.Basic where
+  left := rfl
+  right := rfl
+  low := gradeL1true
+  upper := Vault.gradeR1
+  extra := gradeL1false
+  start := soundL1.clean gradeL1true
+  final := soundR1.clean Vault.gradeR1
+  margin := by change (1:ℝ)/4 ≤ 299/1000; norm_num
+
+theorem known1 : cfg1.Known where
+  toBasic := basic1
+  a := passL1B
+  b := passR1B
+  w := passL1S
+  v := passR1S
+  wRep := repL1
+  vRep := repR1
+  front := strongL1
+  back := strongR1
+  l := engineL1
+  r := engineR1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

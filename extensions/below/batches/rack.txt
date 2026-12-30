@@ -1,0 +1,2070 @@
+-- begin module InsetRackrack0AP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0AP00000 : Nat → Nat := metalRows% "tiles/rack0AP00000.bin" size 1872 count 26
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0B0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0B0P00000 : Nat → Nat := metalRows% "tiles/rack0B0P00000.bin" size 2736 count 38
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0B1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0B1P00000 : Nat → Nat := metalRows% "tiles/rack0B1P00000.bin" size 2736 count 38
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0GP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0GP00000 : Nat → Nat := metalRows% "tiles/rack0GP00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0X0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0X0P00000 : Nat → Nat := metalRows% "tiles/rack0X0P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0Y0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0Y0P00000 : Nat → Nat := metalRows% "tiles/rack0Y0P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0X1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0X1P00000 : Nat → Nat := metalRows% "tiles/rack0X1P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack0Y1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack0Y1P00000 : Nat → Nat := metalRows% "tiles/rack0Y1P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Base
+import InsetRackTest
+import InsetMist0Base
+import InsetArchL0Base
+import InsetArchR0Base
+import InsetRackrack0AP00000
+import InsetRackrack0B0P00000
+import InsetRackrack0B1P00000
+import InsetRackrack0GP00000
+import InsetRackrack0X0P00000
+import InsetRackrack0Y0P00000
+import InsetRackrack0X1P00000
+import InsetRackrack0Y1P00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+def rack0A : Guard.Rows := fun i => rack0AP00000 i
+def rack0B0 : Guard.Rows := fun i => rack0B0P00000 i
+def rack0B1 : Guard.Rows := fun i => rack0B1P00000 i
+def rack0G : Guard.Rows := fun i => rack0GP00000 i
+def rack0X0 : Guard.Rows := fun i => rack0X0P00000 i
+def rack0Y0 : Guard.Rows := fun i => rack0Y0P00000 i
+def rack0X1 : Guard.Rows := fun i => rack0X1P00000 i
+def rack0Y1 : Guard.Rows := fun i => rack0Y1P00000 i
+
+def rack0 : Rack where
+  A := rack0A
+  B := fun d => if d then rack0B1 else rack0B0
+  G := rack0G
+  X := fun d => if d then rack0X1 else rack0X0
+  Y := fun d => if d then rack0Y1 else rack0Y0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Image00000
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01image0 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+0)) 160 = true := by decide +kernel
+
+theorem linkedRack01image160 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+160)) 160 = true := by decide +kernel
+
+theorem linkedRack01image320 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+320)) 160 = true := by decide +kernel
+
+theorem linkedRack01image480 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+480)) 160 = true := by decide +kernel
+
+theorem linkedRack01image640 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+640)) 160 = true := by decide +kernel
+
+theorem linkedRack01image800 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+800)) 160 = true := by decide +kernel
+
+theorem linkedRack01image960 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+960)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1120 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1120)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1280 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1280)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1440 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1440)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1600 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1600)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1760 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1760)) 160 = true := by decide +kernel
+
+theorem linkedRack01image1920 : KitaevCheck.every (fun i => (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) (i+1920)) 82 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Rail00000
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01rail0 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+0)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail260 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+260)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail520 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+520)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail780 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+780)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail1040 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+1040)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail1300 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+1300)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail1560 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+1560)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail1820 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+1820)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail2080 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+2080)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail2340 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+2340)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail2600 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+2600)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail2860 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+2860)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail3120 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+3120)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail3380 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+3380)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail3640 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+3640)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail3900 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+3900)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Rail04160
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01rail4160 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+4160)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail4420 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+4420)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail4680 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+4680)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail4940 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+4940)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail5200 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+5200)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail5460 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+5460)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail5720 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+5720)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail5980 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+5980)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail6240 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+6240)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail6500 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+6500)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail6760 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+6760)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail7020 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+7020)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail7280 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+7280)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail7540 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+7540)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail7800 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+7800)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail8060 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+8060)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Rail08320
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01rail8320 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+8320)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail8580 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+8580)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail8840 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+8840)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail9100 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+9100)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail9360 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+9360)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail9620 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+9620)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail9880 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+9880)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail10140 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+10140)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail10400 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+10400)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail10660 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+10660)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail10920 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+10920)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail11180 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+11180)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail11440 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+11440)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail11700 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+11700)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail11960 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+11960)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail12220 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+12220)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Rail12480
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01rail12480 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+12480)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail12740 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+12740)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail13000 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+13000)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail13260 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+13260)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail13520 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+13520)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail13780 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+13780)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail14040 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+14040)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail14300 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+14300)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail14560 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+14560)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail14820 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+14820)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail15080 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+15080)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail15340 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+15340)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail15600 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+15600)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail15860 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+15860)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail16120 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+16120)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail16380 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+16380)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Rail16640
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp01Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01rail16640 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+16640)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail16900 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+16900)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail17160 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+17160)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail17420 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+17420)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail17680 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+17680)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail17940 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+17940)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail18200 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+18200)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail18460 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+18460)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail18720 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+18720)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail18980 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+18980)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail19240 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+19240)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail19500 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+19500)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail19760 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+19760)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail20020 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+20020)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail20280 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+20280)) 260 = true := by decide +kernel
+
+theorem linkedRack01rail20540 : KitaevCheck.every (fun i => (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) (i+20540)) 250 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack01Pass
+import InsetRack01Image00000
+import InsetRack01Rail00000
+import InsetRack01Rail04160
+import InsetRack01Rail08320
+import InsetRack01Rail12480
+import InsetRack01Rail16640
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack01 : Links.Checked Lights.w01 archL0 archR0 525 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1)) (rack0.rail archL0 archR0 525) where
+  signs := by decide +kernel
+  cap := by decide +kernel
+  image := Guard.complete (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 2002 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 0 960 1042 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 0 480 480 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 0 160 320 linkedRack01image0 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 160 160 160 linkedRack01image160 linkedRack01image320)) (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 480 160 320 linkedRack01image480 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 640 160 160 linkedRack01image640 linkedRack01image800))) (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 960 480 562 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 960 160 320 linkedRack01image960 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 1120 160 160 linkedRack01image1120 linkedRack01image1280)) (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 1440 320 242 (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 1440 160 160 linkedRack01image1440 linkedRack01image1600) (Guard.join (Links.image Lights.w01 archR0 (plan0.grid 0) (fun d => if d then (plan0.grid 2) else (plan0.grid 1))) 1760 160 82 linkedRack01image1760 linkedRack01image1920))))
+  rail := Guard.complete (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 20790 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 10400 10390 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 5200 5200 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 2600 2600 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 0 260 260 linkedRack01rail0 linkedRack01rail260) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 520 260 520 linkedRack01rail520 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 780 260 260 linkedRack01rail780 linkedRack01rail1040))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 1300 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 1300 260 260 linkedRack01rail1300 linkedRack01rail1560) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 1820 260 520 linkedRack01rail1820 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 2080 260 260 linkedRack01rail2080 linkedRack01rail2340)))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 2600 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 2600 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 2600 260 260 linkedRack01rail2600 linkedRack01rail2860) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 3120 260 520 linkedRack01rail3120 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 3380 260 260 linkedRack01rail3380 linkedRack01rail3640))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 3900 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 3900 260 260 linkedRack01rail3900 linkedRack01rail4160) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 4420 260 520 linkedRack01rail4420 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 4680 260 260 linkedRack01rail4680 linkedRack01rail4940))))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5200 2600 2600 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5200 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5200 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5200 260 260 linkedRack01rail5200 linkedRack01rail5460) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5720 260 520 linkedRack01rail5720 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 5980 260 260 linkedRack01rail5980 linkedRack01rail6240))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 6500 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 6500 260 260 linkedRack01rail6500 linkedRack01rail6760) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 7020 260 520 linkedRack01rail7020 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 7280 260 260 linkedRack01rail7280 linkedRack01rail7540)))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 7800 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 7800 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 7800 260 260 linkedRack01rail7800 linkedRack01rail8060) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 8320 260 520 linkedRack01rail8320 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 8580 260 260 linkedRack01rail8580 linkedRack01rail8840))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 9100 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 9100 260 260 linkedRack01rail9100 linkedRack01rail9360) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 9620 260 520 linkedRack01rail9620 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 9880 260 260 linkedRack01rail9880 linkedRack01rail10140)))))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10400 5200 5190 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10400 2600 2600 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10400 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10400 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10400 260 260 linkedRack01rail10400 linkedRack01rail10660) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 10920 260 520 linkedRack01rail10920 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 11180 260 260 linkedRack01rail11180 linkedRack01rail11440))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 11700 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 11700 260 260 linkedRack01rail11700 linkedRack01rail11960) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 12220 260 520 linkedRack01rail12220 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 12480 260 260 linkedRack01rail12480 linkedRack01rail12740)))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 13000 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 13000 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 13000 260 260 linkedRack01rail13000 linkedRack01rail13260) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 13520 260 520 linkedRack01rail13520 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 13780 260 260 linkedRack01rail13780 linkedRack01rail14040))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 14300 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 14300 260 260 linkedRack01rail14300 linkedRack01rail14560) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 14820 260 520 linkedRack01rail14820 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 15080 260 260 linkedRack01rail15080 linkedRack01rail15340))))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 15600 2600 2590 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 15600 1300 1300 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 15600 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 15600 260 260 linkedRack01rail15600 linkedRack01rail15860) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 16120 260 520 linkedRack01rail16120 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 16380 260 260 linkedRack01rail16380 linkedRack01rail16640))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 16900 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 16900 260 260 linkedRack01rail16900 linkedRack01rail17160) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 17420 260 520 linkedRack01rail17420 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 17680 260 260 linkedRack01rail17680 linkedRack01rail17940)))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 18200 1300 1290 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 18200 520 780 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 18200 260 260 linkedRack01rail18200 linkedRack01rail18460) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 18720 260 520 linkedRack01rail18720 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 18980 260 260 linkedRack01rail18980 linkedRack01rail19240))) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 19500 520 770 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 19500 260 260 linkedRack01rail19500 linkedRack01rail19760) (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 20020 260 510 linkedRack01rail20020 (Guard.join (Links.offset Lights.w01 archL0 archR0 525 (rack0.rail archL0 archR0 525)) 20280 260 250 linkedRack01rail20280 linkedRack01rail20540)))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Low00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0low0 : KitaevCheck.every (fun i => (checkTurn 26 (archL0.c.A false) rack0.A) (i+0)) 13 = true := by decide +kernel
+
+theorem rackCheckedL0low13 : KitaevCheck.every (fun i => (checkTurn 26 (archL0.c.A false) rack0.A) (i+13)) 13 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0First00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0first0 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A false) (rack0.B false)) (i+0)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0first10 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A false) (rack0.B false)) (i+10)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0first20 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A false) (rack0.B false)) (i+20)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0first30 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A false) (rack0.B false)) (i+30)) 8 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Last00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0last0 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A true) (rack0.B true)) (i+0)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0last10 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A true) (rack0.B true)) (i+10)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0last20 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A true) (rack0.B true)) (i+20)) 10 = true := by decide +kernel
+
+theorem rackCheckedL0last30 : KitaevCheck.every (fun i => (checkTurn 38 (archR0.c.A true) (rack0.B true)) (i+30)) 8 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Mark00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0mark0 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+0)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark120 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+120)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark240 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+240)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark360 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+360)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark480 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+480)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark600 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+600)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark720 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+720)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark840 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+840)) 120 = true := by decide +kernel
+
+theorem rackCheckedL0mark960 : KitaevCheck.every (fun i => (rack0.signedRow archL0 archR0 525 mist0.G) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Left00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0left0 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left64 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left128 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left192 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left256 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left320 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left384 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left448 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left512 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left576 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left640 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left704 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left768 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left832 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left896 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0left960 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 false) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Right00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0right0 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right64 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right128 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right192 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right256 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right320 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right384 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right448 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right512 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right576 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right640 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right704 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right768 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right832 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right896 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0right960 : KitaevCheck.every (fun i => (rack0.rotate archR0 525 true) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Head00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0head0 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head64 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head128 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head192 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head256 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head320 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head384 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head448 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head512 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head576 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head640 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head704 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head768 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head832 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head896 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0head960 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 false) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Tail00000
+import InsetRackL0Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0tail0 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail64 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail128 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail192 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail256 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail320 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail384 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail448 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail512 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail576 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail640 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail704 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail768 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail832 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail896 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL0tail960 : KitaevCheck.every (fun i => (rack0.next archL0 archR0 525 true) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL0Pass
+import InsetRackL0Low00000
+import InsetRackL0First00000
+import InsetRackL0Last00000
+import InsetRackL0Mark00000
+import InsetRackL0Left00000
+import InsetRackL0Right00000
+import InsetRackL0Head00000
+import InsetRackL0Tail00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL0 : rack0.Checked archL0 archR0 525 mist0.G where
+  low := Guard.complete (checkTurn 26 (archL0.c.A false) rack0.A) 26 (Guard.join (checkTurn 26 (archL0.c.A false) rack0.A) 0 13 13 rackCheckedL0low0 rackCheckedL0low13)
+  first := Guard.complete (checkTurn 38 (archR0.c.A false) (rack0.B false)) 38 (Guard.join (checkTurn 38 (archR0.c.A false) (rack0.B false)) 0 20 18 (Guard.join (checkTurn 38 (archR0.c.A false) (rack0.B false)) 0 10 10 rackCheckedL0first0 rackCheckedL0first10) (Guard.join (checkTurn 38 (archR0.c.A false) (rack0.B false)) 20 10 8 rackCheckedL0first20 rackCheckedL0first30))
+  last := Guard.complete (checkTurn 38 (archR0.c.A true) (rack0.B true)) 38 (Guard.join (checkTurn 38 (archR0.c.A true) (rack0.B true)) 0 20 18 (Guard.join (checkTurn 38 (archR0.c.A true) (rack0.B true)) 0 10 10 rackCheckedL0last0 rackCheckedL0last10) (Guard.join (checkTurn 38 (archR0.c.A true) (rack0.B true)) 20 10 8 rackCheckedL0last20 rackCheckedL0last30))
+  mark := Guard.complete (rack0.signedRow archL0 archR0 525 mist0.G) 988 (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 0 480 508 (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 0 240 240 (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 0 120 120 rackCheckedL0mark0 rackCheckedL0mark120) (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 240 120 120 rackCheckedL0mark240 rackCheckedL0mark360)) (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 480 240 268 (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 480 120 120 rackCheckedL0mark480 rackCheckedL0mark600) (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 720 120 148 rackCheckedL0mark720 (Guard.join (rack0.signedRow archL0 archR0 525 mist0.G) 840 120 28 rackCheckedL0mark840 rackCheckedL0mark960))))
+  left := Guard.complete (rack0.rotate archR0 525 false) 988 (Guard.join (rack0.rotate archR0 525 false) 0 512 476 (Guard.join (rack0.rotate archR0 525 false) 0 256 256 (Guard.join (rack0.rotate archR0 525 false) 0 128 128 (Guard.join (rack0.rotate archR0 525 false) 0 64 64 rackCheckedL0left0 rackCheckedL0left64) (Guard.join (rack0.rotate archR0 525 false) 128 64 64 rackCheckedL0left128 rackCheckedL0left192)) (Guard.join (rack0.rotate archR0 525 false) 256 128 128 (Guard.join (rack0.rotate archR0 525 false) 256 64 64 rackCheckedL0left256 rackCheckedL0left320) (Guard.join (rack0.rotate archR0 525 false) 384 64 64 rackCheckedL0left384 rackCheckedL0left448))) (Guard.join (rack0.rotate archR0 525 false) 512 256 220 (Guard.join (rack0.rotate archR0 525 false) 512 128 128 (Guard.join (rack0.rotate archR0 525 false) 512 64 64 rackCheckedL0left512 rackCheckedL0left576) (Guard.join (rack0.rotate archR0 525 false) 640 64 64 rackCheckedL0left640 rackCheckedL0left704)) (Guard.join (rack0.rotate archR0 525 false) 768 128 92 (Guard.join (rack0.rotate archR0 525 false) 768 64 64 rackCheckedL0left768 rackCheckedL0left832) (Guard.join (rack0.rotate archR0 525 false) 896 64 28 rackCheckedL0left896 rackCheckedL0left960))))
+  right := Guard.complete (rack0.rotate archR0 525 true) 988 (Guard.join (rack0.rotate archR0 525 true) 0 512 476 (Guard.join (rack0.rotate archR0 525 true) 0 256 256 (Guard.join (rack0.rotate archR0 525 true) 0 128 128 (Guard.join (rack0.rotate archR0 525 true) 0 64 64 rackCheckedL0right0 rackCheckedL0right64) (Guard.join (rack0.rotate archR0 525 true) 128 64 64 rackCheckedL0right128 rackCheckedL0right192)) (Guard.join (rack0.rotate archR0 525 true) 256 128 128 (Guard.join (rack0.rotate archR0 525 true) 256 64 64 rackCheckedL0right256 rackCheckedL0right320) (Guard.join (rack0.rotate archR0 525 true) 384 64 64 rackCheckedL0right384 rackCheckedL0right448))) (Guard.join (rack0.rotate archR0 525 true) 512 256 220 (Guard.join (rack0.rotate archR0 525 true) 512 128 128 (Guard.join (rack0.rotate archR0 525 true) 512 64 64 rackCheckedL0right512 rackCheckedL0right576) (Guard.join (rack0.rotate archR0 525 true) 640 64 64 rackCheckedL0right640 rackCheckedL0right704)) (Guard.join (rack0.rotate archR0 525 true) 768 128 92 (Guard.join (rack0.rotate archR0 525 true) 768 64 64 rackCheckedL0right768 rackCheckedL0right832) (Guard.join (rack0.rotate archR0 525 true) 896 64 28 rackCheckedL0right896 rackCheckedL0right960))))
+  head := Guard.complete (rack0.next archL0 archR0 525 false) 988 (Guard.join (rack0.next archL0 archR0 525 false) 0 512 476 (Guard.join (rack0.next archL0 archR0 525 false) 0 256 256 (Guard.join (rack0.next archL0 archR0 525 false) 0 128 128 (Guard.join (rack0.next archL0 archR0 525 false) 0 64 64 rackCheckedL0head0 rackCheckedL0head64) (Guard.join (rack0.next archL0 archR0 525 false) 128 64 64 rackCheckedL0head128 rackCheckedL0head192)) (Guard.join (rack0.next archL0 archR0 525 false) 256 128 128 (Guard.join (rack0.next archL0 archR0 525 false) 256 64 64 rackCheckedL0head256 rackCheckedL0head320) (Guard.join (rack0.next archL0 archR0 525 false) 384 64 64 rackCheckedL0head384 rackCheckedL0head448))) (Guard.join (rack0.next archL0 archR0 525 false) 512 256 220 (Guard.join (rack0.next archL0 archR0 525 false) 512 128 128 (Guard.join (rack0.next archL0 archR0 525 false) 512 64 64 rackCheckedL0head512 rackCheckedL0head576) (Guard.join (rack0.next archL0 archR0 525 false) 640 64 64 rackCheckedL0head640 rackCheckedL0head704)) (Guard.join (rack0.next archL0 archR0 525 false) 768 128 92 (Guard.join (rack0.next archL0 archR0 525 false) 768 64 64 rackCheckedL0head768 rackCheckedL0head832) (Guard.join (rack0.next archL0 archR0 525 false) 896 64 28 rackCheckedL0head896 rackCheckedL0head960))))
+  tail := Guard.complete (rack0.next archL0 archR0 525 true) 988 (Guard.join (rack0.next archL0 archR0 525 true) 0 512 476 (Guard.join (rack0.next archL0 archR0 525 true) 0 256 256 (Guard.join (rack0.next archL0 archR0 525 true) 0 128 128 (Guard.join (rack0.next archL0 archR0 525 true) 0 64 64 rackCheckedL0tail0 rackCheckedL0tail64) (Guard.join (rack0.next archL0 archR0 525 true) 128 64 64 rackCheckedL0tail128 rackCheckedL0tail192)) (Guard.join (rack0.next archL0 archR0 525 true) 256 128 128 (Guard.join (rack0.next archL0 archR0 525 true) 256 64 64 rackCheckedL0tail256 rackCheckedL0tail320) (Guard.join (rack0.next archL0 archR0 525 true) 384 64 64 rackCheckedL0tail384 rackCheckedL0tail448))) (Guard.join (rack0.next archL0 archR0 525 true) 512 256 220 (Guard.join (rack0.next archL0 archR0 525 true) 512 128 128 (Guard.join (rack0.next archL0 archR0 525 true) 512 64 64 rackCheckedL0tail512 rackCheckedL0tail576) (Guard.join (rack0.next archL0 archR0 525 true) 640 64 64 rackCheckedL0tail640 rackCheckedL0tail704)) (Guard.join (rack0.next archL0 archR0 525 true) 768 128 92 (Guard.join (rack0.next archL0 archR0 525 true) 768 64 64 rackCheckedL0tail768 rackCheckedL0tail832) (Guard.join (rack0.next archL0 archR0 525 true) 896 64 28 rackCheckedL0tail896 rackCheckedL0tail960))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackActual01
+import InsetRackChildren
+import InsetBudActual01
+import InsetRack01Pass
+import InsetRackL0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Line Setting Metal
+
+theorem explains01 :
+    w01.Describes b01 i j cfg0.h (Frame.ord 525)
+      cfg0.sheet.s.full cfg0.b cfg0.sheet.s.route.low (fun t => cfg0.sheet.frontCost (plan0.triples t))
+      (fun t => cfg0.sheet.s.children cfg0.b (cfg0.Y*(plan0.triples t).x*cfg0.Uᵀ + cfg0.sheet.corrected (plan0.triples t))) := by
+  refine ⟨linkedRack01.tags,demand01,?_⟩
+  have hf := rackCheckedL0.rail (s := Frame.ord 525) suppliedL0 suppliedR0 (by decide) images0.joined
+  have hu := pass01.minor (a := i) (r := j) (s := Frame.ord 525) (p := cfg0.h)
+  have he := linkedRack01.offset (s := Frame.ord 525) hf hu pass01.fz
+  exact he
+
+theorem pairing01 :
+    Near (Frame.ord 525) (Frame.ord 525) (slab 525 F01MP00000) scale
+      (paired trial01.M (fun t => (plan0.triples t).spread cfg0.b)) (1/2^185) := by
+  have hs := linkedRack01.spread (x := archL0) (y := archR0) (s := Frame.ord 525) (T := plan0.triples) pass01.fc
+    (by decide) pass0.root (fun v => by
+      cases v
+      · exact (pass0.child false)
+      · exact (pass0.child true))
+  have hh := pass01.pairing (a := i) (r := j) (s := Frame.ord 525) (p := cfg0.h)
+    (by decide) (by decide) hs
+  exact hh
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Image00000
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp00Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00image0 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+0)) 160 = true := by decide +kernel
+
+theorem linkedRack00image160 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+160)) 160 = true := by decide +kernel
+
+theorem linkedRack00image320 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+320)) 160 = true := by decide +kernel
+
+theorem linkedRack00image480 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+480)) 160 = true := by decide +kernel
+
+theorem linkedRack00image640 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+640)) 160 = true := by decide +kernel
+
+theorem linkedRack00image800 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+800)) 160 = true := by decide +kernel
+
+theorem linkedRack00image960 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+960)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1120 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1120)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1280 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1280)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1440 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1440)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1600 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1600)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1760 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1760)) 160 = true := by decide +kernel
+
+theorem linkedRack00image1920 : KitaevCheck.every (fun i => (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) (i+1920)) 94 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Rail00000
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp00Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00rail0 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+0)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail260 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+260)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail520 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+520)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail780 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+780)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail1040 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+1040)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail1300 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+1300)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail1560 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+1560)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail1820 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+1820)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail2080 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+2080)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail2340 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+2340)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail2600 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+2600)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail2860 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+2860)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail3120 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+3120)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail3380 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+3380)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail3640 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+3640)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail3900 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+3900)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Rail04160
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp00Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00rail4160 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+4160)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail4420 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+4420)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail4680 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+4680)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail4940 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+4940)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail5200 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+5200)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail5460 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+5460)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail5720 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+5720)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail5980 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+5980)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail6240 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+6240)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail6500 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+6500)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail6760 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+6760)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail7020 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+7020)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail7280 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+7280)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail7540 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+7540)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail7800 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+7800)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail8060 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+8060)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Rail08320
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp00Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00rail8320 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+8320)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail8580 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+8580)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail8840 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+8840)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail9100 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+9100)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail9360 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+9360)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail9620 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+9620)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail9880 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+9880)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail10140 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+10140)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail10400 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+10400)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail10660 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+10660)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail10920 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+10920)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail11180 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+11180)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail11440 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+11440)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail11700 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+11700)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail11960 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+11960)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail12220 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+12220)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Rail12480
+import InsetRackL0Base
+import InsetSlotData0
+import InsetLamp00Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00rail12480 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+12480)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail12740 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+12740)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail13000 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+13000)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail13260 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+13260)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail13520 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+13520)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail13780 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+13780)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail14040 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+14040)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail14300 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+14300)) 260 = true := by decide +kernel
+
+theorem linkedRack00rail14560 : KitaevCheck.every (fun i => (Links.offset Lights.w00 archR0 archL0 525 Board.zero) (i+14560)) 174 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack00Pass
+import InsetRack00Image00000
+import InsetRack00Rail00000
+import InsetRack00Rail04160
+import InsetRack00Rail08320
+import InsetRack00Rail12480
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack00 : Links.Checked Lights.w00 archR0 archL0 525 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1))) Board.zero where
+  signs := by decide +kernel
+  cap := by decide +kernel
+  image := Guard.complete (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 2014 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 0 960 1054 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 0 480 480 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 0 160 320 linkedRack00image0 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 160 160 160 linkedRack00image160 linkedRack00image320)) (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 480 160 320 linkedRack00image480 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 640 160 160 linkedRack00image640 linkedRack00image800))) (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 960 480 574 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 960 160 320 linkedRack00image960 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 1120 160 160 linkedRack00image1120 linkedRack00image1280)) (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 1440 320 254 (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 1440 160 160 linkedRack00image1440 linkedRack00image1600) (Guard.join (Links.image Lights.w00 archL0 (swapRows 38 26 (plan0.grid 0)) (fun d => if d then (swapRows 38 26 (plan0.grid 2)) else (swapRows 38 26 (plan0.grid 1)))) 1760 160 94 linkedRack00image1760 linkedRack00image1920))))
+  rail := Guard.complete (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 14734 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 0 7280 7454 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 0 3640 3640 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 0 1820 1820 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 0 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 0 260 520 linkedRack00rail0 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 260 260 260 linkedRack00rail260 linkedRack00rail520)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 780 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 780 260 260 linkedRack00rail780 linkedRack00rail1040) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 1300 260 260 linkedRack00rail1300 linkedRack00rail1560))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 1820 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 1820 260 520 linkedRack00rail1820 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 2080 260 260 linkedRack00rail2080 linkedRack00rail2340)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 2600 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 2600 260 260 linkedRack00rail2600 linkedRack00rail2860) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 3120 260 260 linkedRack00rail3120 linkedRack00rail3380)))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 3640 1820 1820 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 3640 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 3640 260 520 linkedRack00rail3640 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 3900 260 260 linkedRack00rail3900 linkedRack00rail4160)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 4420 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 4420 260 260 linkedRack00rail4420 linkedRack00rail4680) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 4940 260 260 linkedRack00rail4940 linkedRack00rail5200))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 5460 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 5460 260 520 linkedRack00rail5460 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 5720 260 260 linkedRack00rail5720 linkedRack00rail5980)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 6240 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 6240 260 260 linkedRack00rail6240 linkedRack00rail6500) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 6760 260 260 linkedRack00rail6760 linkedRack00rail7020))))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 7280 3640 3814 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 7280 1820 1820 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 7280 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 7280 260 520 linkedRack00rail7280 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 7540 260 260 linkedRack00rail7540 linkedRack00rail7800)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 8060 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 8060 260 260 linkedRack00rail8060 linkedRack00rail8320) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 8580 260 260 linkedRack00rail8580 linkedRack00rail8840))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 9100 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 9100 260 520 linkedRack00rail9100 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 9360 260 260 linkedRack00rail9360 linkedRack00rail9620)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 9880 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 9880 260 260 linkedRack00rail9880 linkedRack00rail10140) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 10400 260 260 linkedRack00rail10400 linkedRack00rail10660)))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 10920 1820 1994 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 10920 780 1040 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 10920 260 520 linkedRack00rail10920 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 11180 260 260 linkedRack00rail11180 linkedRack00rail11440)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 11700 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 11700 260 260 linkedRack00rail11700 linkedRack00rail11960) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 12220 260 260 linkedRack00rail12220 linkedRack00rail12480))) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 12740 1040 954 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 12740 520 520 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 12740 260 260 linkedRack00rail12740 linkedRack00rail13000) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 13260 260 260 linkedRack00rail13260 linkedRack00rail13520)) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 13780 520 434 (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 13780 260 260 linkedRack00rail13780 linkedRack00rail14040) (Guard.join (Links.offset Lights.w00 archR0 archL0 525 Board.zero) 14300 260 174 linkedRack00rail14300 linkedRack00rail14560))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackActual00
+import InsetRackChildren
+import InsetBudActual00
+import InsetRack00Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Line Setting Metal
+
+theorem explains00 :
+    w00.Describes b00 j i cfg0.g (Frame.ord 525)
+      cfg0.sheet.t.full cfg0.a cfg0.sheet.t.route.low (fun t => cfg0.sheet.backCost (plan0.triples t))
+      (fun _ => 0) := by
+  refine ⟨linkedRack00.tags,demand00,?_⟩
+  have hf := Rack.other archR0 archL0 (Frame.ord 525)
+  have hu := pass00.minor (a := j) (r := i) (s := Frame.ord 525) (p := cfg0.g)
+  have he := linkedRack00.offset (s := Frame.ord 525) hf hu pass00.fz
+  exact he
+
+theorem pairing00 :
+    Near (Frame.ord 525) (Frame.ord 525) (slab 525 F00MP00000) scale
+      (paired trial00.M (fun t => (plan0.triples t).turn.spread cfg0.a)) (1/2^185) := by
+  have hs := linkedRack00.spread (x := archR0) (y := archL0) (s := Frame.ord 525) (T := (fun t => (plan0.triples t).turn)) pass00.fc
+    (by decide) pass0.root.exchange (fun v => by
+      cases v
+      · exact (pass0.child false).exchange
+      · exact (pass0.child true).exchange)
+  have hh := pass00.pairing (a := j) (r := i) (s := Frame.ord 525) (p := cfg0.g)
+    (by decide) (by decide) hs
+  exact hh
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1AP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1AP00000 : Nat → Nat := metalRows% "tiles/rack1AP00000.bin" size 1872 count 26
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1B0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1B0P00000 : Nat → Nat := metalRows% "tiles/rack1B0P00000.bin" size 2736 count 38
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1B1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1B1P00000 : Nat → Nat := metalRows% "tiles/rack1B1P00000.bin" size 2736 count 38
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1GP00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1GP00000 : Nat → Nat := metalRows% "tiles/rack1GP00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1X0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1X0P00000 : Nat → Nat := metalRows% "tiles/rack1X0P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1Y0P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1Y0P00000 : Nat → Nat := metalRows% "tiles/rack1Y0P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1X1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1X1P00000 : Nat → Nat := metalRows% "tiles/rack1X1P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackrack1Y1P00000
+import InsetMetalReader
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+def rack1Y1P00000 : Nat → Nat := metalRows% "tiles/rack1Y1P00000.bin" size 37800 count 988
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Base
+import InsetRackTest
+import InsetMist1Base
+import InsetArchL1Base
+import InsetArchR1Base
+import InsetRackrack1AP00000
+import InsetRackrack1B0P00000
+import InsetRackrack1B1P00000
+import InsetRackrack1GP00000
+import InsetRackrack1X0P00000
+import InsetRackrack1Y0P00000
+import InsetRackrack1X1P00000
+import InsetRackrack1Y1P00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+def rack1A : Guard.Rows := fun i => rack1AP00000 i
+def rack1B0 : Guard.Rows := fun i => rack1B0P00000 i
+def rack1B1 : Guard.Rows := fun i => rack1B1P00000 i
+def rack1G : Guard.Rows := fun i => rack1GP00000 i
+def rack1X0 : Guard.Rows := fun i => rack1X0P00000 i
+def rack1Y0 : Guard.Rows := fun i => rack1Y0P00000 i
+def rack1X1 : Guard.Rows := fun i => rack1X1P00000 i
+def rack1Y1 : Guard.Rows := fun i => rack1Y1P00000 i
+
+def rack1 : Rack where
+  A := rack1A
+  B := fun d => if d then rack1B1 else rack1B0
+  G := rack1G
+  X := fun d => if d then rack1X1 else rack1X0
+  Y := fun d => if d then rack1Y1 else rack1Y0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Image00000
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11image0 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+0)) 160 = true := by decide +kernel
+
+theorem linkedRack11image160 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+160)) 160 = true := by decide +kernel
+
+theorem linkedRack11image320 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+320)) 160 = true := by decide +kernel
+
+theorem linkedRack11image480 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+480)) 160 = true := by decide +kernel
+
+theorem linkedRack11image640 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+640)) 160 = true := by decide +kernel
+
+theorem linkedRack11image800 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+800)) 160 = true := by decide +kernel
+
+theorem linkedRack11image960 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+960)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1120 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1120)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1280 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1280)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1440 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1440)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1600 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1600)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1760 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1760)) 160 = true := by decide +kernel
+
+theorem linkedRack11image1920 : KitaevCheck.every (fun i => (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) (i+1920)) 82 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Rail00000
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11rail0 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+0)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail260 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+260)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail520 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+520)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail780 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+780)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail1040 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+1040)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail1300 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+1300)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail1560 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+1560)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail1820 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+1820)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail2080 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+2080)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail2340 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+2340)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail2600 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+2600)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail2860 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+2860)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail3120 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+3120)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail3380 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+3380)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail3640 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+3640)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail3900 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+3900)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Rail04160
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11rail4160 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+4160)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail4420 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+4420)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail4680 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+4680)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail4940 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+4940)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail5200 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+5200)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail5460 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+5460)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail5720 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+5720)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail5980 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+5980)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail6240 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+6240)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail6500 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+6500)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail6760 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+6760)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail7020 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+7020)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail7280 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+7280)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail7540 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+7540)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail7800 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+7800)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail8060 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+8060)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Rail08320
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11rail8320 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+8320)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail8580 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+8580)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail8840 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+8840)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail9100 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+9100)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail9360 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+9360)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail9620 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+9620)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail9880 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+9880)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail10140 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+10140)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail10400 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+10400)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail10660 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+10660)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail10920 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+10920)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail11180 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+11180)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail11440 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+11440)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail11700 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+11700)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail11960 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+11960)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail12220 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+12220)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Rail12480
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11rail12480 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+12480)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail12740 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+12740)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail13000 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+13000)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail13260 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+13260)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail13520 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+13520)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail13780 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+13780)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail14040 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+14040)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail14300 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+14300)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail14560 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+14560)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail14820 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+14820)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail15080 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+15080)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail15340 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+15340)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail15600 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+15600)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail15860 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+15860)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail16120 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+16120)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail16380 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+16380)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Rail16640
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp11Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11rail16640 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+16640)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail16900 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+16900)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail17160 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+17160)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail17420 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+17420)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail17680 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+17680)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail17940 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+17940)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail18200 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+18200)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail18460 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+18460)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail18720 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+18720)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail18980 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+18980)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail19240 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+19240)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail19500 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+19500)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail19760 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+19760)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail20020 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+20020)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail20280 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+20280)) 260 = true := by decide +kernel
+
+theorem linkedRack11rail20540 : KitaevCheck.every (fun i => (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) (i+20540)) 250 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack11Pass
+import InsetRack11Image00000
+import InsetRack11Rail00000
+import InsetRack11Rail04160
+import InsetRack11Rail08320
+import InsetRack11Rail12480
+import InsetRack11Rail16640
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack11 : Links.Checked Lights.w11 archL1 archR1 525 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1)) (rack1.rail archL1 archR1 525) where
+  signs := by decide +kernel
+  cap := by decide +kernel
+  image := Guard.complete (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 2002 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 0 960 1042 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 0 480 480 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 0 160 320 linkedRack11image0 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 160 160 160 linkedRack11image160 linkedRack11image320)) (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 480 160 320 linkedRack11image480 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 640 160 160 linkedRack11image640 linkedRack11image800))) (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 960 480 562 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 960 160 320 linkedRack11image960 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 1120 160 160 linkedRack11image1120 linkedRack11image1280)) (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 1440 320 242 (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 1440 160 160 linkedRack11image1440 linkedRack11image1600) (Guard.join (Links.image Lights.w11 archR1 (plan1.grid 0) (fun d => if d then (plan1.grid 2) else (plan1.grid 1))) 1760 160 82 linkedRack11image1760 linkedRack11image1920))))
+  rail := Guard.complete (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 20790 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 10400 10390 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 5200 5200 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 2600 2600 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 0 260 260 linkedRack11rail0 linkedRack11rail260) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 520 260 520 linkedRack11rail520 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 780 260 260 linkedRack11rail780 linkedRack11rail1040))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 1300 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 1300 260 260 linkedRack11rail1300 linkedRack11rail1560) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 1820 260 520 linkedRack11rail1820 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 2080 260 260 linkedRack11rail2080 linkedRack11rail2340)))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 2600 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 2600 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 2600 260 260 linkedRack11rail2600 linkedRack11rail2860) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 3120 260 520 linkedRack11rail3120 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 3380 260 260 linkedRack11rail3380 linkedRack11rail3640))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 3900 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 3900 260 260 linkedRack11rail3900 linkedRack11rail4160) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 4420 260 520 linkedRack11rail4420 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 4680 260 260 linkedRack11rail4680 linkedRack11rail4940))))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5200 2600 2600 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5200 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5200 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5200 260 260 linkedRack11rail5200 linkedRack11rail5460) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5720 260 520 linkedRack11rail5720 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 5980 260 260 linkedRack11rail5980 linkedRack11rail6240))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 6500 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 6500 260 260 linkedRack11rail6500 linkedRack11rail6760) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 7020 260 520 linkedRack11rail7020 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 7280 260 260 linkedRack11rail7280 linkedRack11rail7540)))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 7800 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 7800 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 7800 260 260 linkedRack11rail7800 linkedRack11rail8060) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 8320 260 520 linkedRack11rail8320 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 8580 260 260 linkedRack11rail8580 linkedRack11rail8840))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 9100 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 9100 260 260 linkedRack11rail9100 linkedRack11rail9360) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 9620 260 520 linkedRack11rail9620 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 9880 260 260 linkedRack11rail9880 linkedRack11rail10140)))))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10400 5200 5190 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10400 2600 2600 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10400 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10400 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10400 260 260 linkedRack11rail10400 linkedRack11rail10660) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 10920 260 520 linkedRack11rail10920 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 11180 260 260 linkedRack11rail11180 linkedRack11rail11440))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 11700 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 11700 260 260 linkedRack11rail11700 linkedRack11rail11960) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 12220 260 520 linkedRack11rail12220 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 12480 260 260 linkedRack11rail12480 linkedRack11rail12740)))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 13000 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 13000 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 13000 260 260 linkedRack11rail13000 linkedRack11rail13260) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 13520 260 520 linkedRack11rail13520 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 13780 260 260 linkedRack11rail13780 linkedRack11rail14040))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 14300 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 14300 260 260 linkedRack11rail14300 linkedRack11rail14560) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 14820 260 520 linkedRack11rail14820 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 15080 260 260 linkedRack11rail15080 linkedRack11rail15340))))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 15600 2600 2590 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 15600 1300 1300 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 15600 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 15600 260 260 linkedRack11rail15600 linkedRack11rail15860) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 16120 260 520 linkedRack11rail16120 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 16380 260 260 linkedRack11rail16380 linkedRack11rail16640))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 16900 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 16900 260 260 linkedRack11rail16900 linkedRack11rail17160) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 17420 260 520 linkedRack11rail17420 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 17680 260 260 linkedRack11rail17680 linkedRack11rail17940)))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 18200 1300 1290 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 18200 520 780 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 18200 260 260 linkedRack11rail18200 linkedRack11rail18460) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 18720 260 520 linkedRack11rail18720 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 18980 260 260 linkedRack11rail18980 linkedRack11rail19240))) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 19500 520 770 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 19500 260 260 linkedRack11rail19500 linkedRack11rail19760) (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 20020 260 510 linkedRack11rail20020 (Guard.join (Links.offset Lights.w11 archL1 archR1 525 (rack1.rail archL1 archR1 525)) 20280 260 250 linkedRack11rail20280 linkedRack11rail20540)))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Low00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1low0 : KitaevCheck.every (fun i => (checkTurn 26 (archL1.c.A false) rack1.A) (i+0)) 13 = true := by decide +kernel
+
+theorem rackCheckedL1low13 : KitaevCheck.every (fun i => (checkTurn 26 (archL1.c.A false) rack1.A) (i+13)) 13 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1First00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1first0 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A false) (rack1.B false)) (i+0)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1first10 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A false) (rack1.B false)) (i+10)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1first20 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A false) (rack1.B false)) (i+20)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1first30 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A false) (rack1.B false)) (i+30)) 8 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Last00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1last0 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A true) (rack1.B true)) (i+0)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1last10 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A true) (rack1.B true)) (i+10)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1last20 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A true) (rack1.B true)) (i+20)) 10 = true := by decide +kernel
+
+theorem rackCheckedL1last30 : KitaevCheck.every (fun i => (checkTurn 38 (archR1.c.A true) (rack1.B true)) (i+30)) 8 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Mark00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1mark0 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+0)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark120 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+120)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark240 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+240)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark360 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+360)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark480 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+480)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark600 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+600)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark720 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+720)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark840 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+840)) 120 = true := by decide +kernel
+
+theorem rackCheckedL1mark960 : KitaevCheck.every (fun i => (rack1.signedRow archL1 archR1 525 mist1.G) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Left00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1left0 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left64 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left128 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left192 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left256 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left320 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left384 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left448 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left512 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left576 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left640 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left704 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left768 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left832 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left896 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1left960 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 false) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Right00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1right0 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right64 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right128 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right192 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right256 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right320 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right384 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right448 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right512 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right576 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right640 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right704 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right768 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right832 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right896 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1right960 : KitaevCheck.every (fun i => (rack1.rotate archR1 525 true) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Head00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1head0 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head64 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head128 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head192 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head256 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head320 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head384 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head448 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head512 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head576 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head640 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head704 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head768 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head832 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head896 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1head960 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 false) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Tail00000
+import InsetRackL1Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1tail0 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+0)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail64 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+64)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail128 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+128)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail192 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+192)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail256 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+256)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail320 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+320)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail384 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+384)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail448 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+448)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail512 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+512)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail576 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+576)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail640 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+640)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail704 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+704)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail768 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+768)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail832 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+832)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail896 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+896)) 64 = true := by decide +kernel
+
+theorem rackCheckedL1tail960 : KitaevCheck.every (fun i => (rack1.next archL1 archR1 525 true) (i+960)) 28 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackL1Pass
+import InsetRackL1Low00000
+import InsetRackL1First00000
+import InsetRackL1Last00000
+import InsetRackL1Mark00000
+import InsetRackL1Left00000
+import InsetRackL1Right00000
+import InsetRackL1Head00000
+import InsetRackL1Tail00000
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem rackCheckedL1 : rack1.Checked archL1 archR1 525 mist1.G where
+  low := Guard.complete (checkTurn 26 (archL1.c.A false) rack1.A) 26 (Guard.join (checkTurn 26 (archL1.c.A false) rack1.A) 0 13 13 rackCheckedL1low0 rackCheckedL1low13)
+  first := Guard.complete (checkTurn 38 (archR1.c.A false) (rack1.B false)) 38 (Guard.join (checkTurn 38 (archR1.c.A false) (rack1.B false)) 0 20 18 (Guard.join (checkTurn 38 (archR1.c.A false) (rack1.B false)) 0 10 10 rackCheckedL1first0 rackCheckedL1first10) (Guard.join (checkTurn 38 (archR1.c.A false) (rack1.B false)) 20 10 8 rackCheckedL1first20 rackCheckedL1first30))
+  last := Guard.complete (checkTurn 38 (archR1.c.A true) (rack1.B true)) 38 (Guard.join (checkTurn 38 (archR1.c.A true) (rack1.B true)) 0 20 18 (Guard.join (checkTurn 38 (archR1.c.A true) (rack1.B true)) 0 10 10 rackCheckedL1last0 rackCheckedL1last10) (Guard.join (checkTurn 38 (archR1.c.A true) (rack1.B true)) 20 10 8 rackCheckedL1last20 rackCheckedL1last30))
+  mark := Guard.complete (rack1.signedRow archL1 archR1 525 mist1.G) 988 (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 0 480 508 (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 0 240 240 (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 0 120 120 rackCheckedL1mark0 rackCheckedL1mark120) (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 240 120 120 rackCheckedL1mark240 rackCheckedL1mark360)) (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 480 240 268 (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 480 120 120 rackCheckedL1mark480 rackCheckedL1mark600) (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 720 120 148 rackCheckedL1mark720 (Guard.join (rack1.signedRow archL1 archR1 525 mist1.G) 840 120 28 rackCheckedL1mark840 rackCheckedL1mark960))))
+  left := Guard.complete (rack1.rotate archR1 525 false) 988 (Guard.join (rack1.rotate archR1 525 false) 0 512 476 (Guard.join (rack1.rotate archR1 525 false) 0 256 256 (Guard.join (rack1.rotate archR1 525 false) 0 128 128 (Guard.join (rack1.rotate archR1 525 false) 0 64 64 rackCheckedL1left0 rackCheckedL1left64) (Guard.join (rack1.rotate archR1 525 false) 128 64 64 rackCheckedL1left128 rackCheckedL1left192)) (Guard.join (rack1.rotate archR1 525 false) 256 128 128 (Guard.join (rack1.rotate archR1 525 false) 256 64 64 rackCheckedL1left256 rackCheckedL1left320) (Guard.join (rack1.rotate archR1 525 false) 384 64 64 rackCheckedL1left384 rackCheckedL1left448))) (Guard.join (rack1.rotate archR1 525 false) 512 256 220 (Guard.join (rack1.rotate archR1 525 false) 512 128 128 (Guard.join (rack1.rotate archR1 525 false) 512 64 64 rackCheckedL1left512 rackCheckedL1left576) (Guard.join (rack1.rotate archR1 525 false) 640 64 64 rackCheckedL1left640 rackCheckedL1left704)) (Guard.join (rack1.rotate archR1 525 false) 768 128 92 (Guard.join (rack1.rotate archR1 525 false) 768 64 64 rackCheckedL1left768 rackCheckedL1left832) (Guard.join (rack1.rotate archR1 525 false) 896 64 28 rackCheckedL1left896 rackCheckedL1left960))))
+  right := Guard.complete (rack1.rotate archR1 525 true) 988 (Guard.join (rack1.rotate archR1 525 true) 0 512 476 (Guard.join (rack1.rotate archR1 525 true) 0 256 256 (Guard.join (rack1.rotate archR1 525 true) 0 128 128 (Guard.join (rack1.rotate archR1 525 true) 0 64 64 rackCheckedL1right0 rackCheckedL1right64) (Guard.join (rack1.rotate archR1 525 true) 128 64 64 rackCheckedL1right128 rackCheckedL1right192)) (Guard.join (rack1.rotate archR1 525 true) 256 128 128 (Guard.join (rack1.rotate archR1 525 true) 256 64 64 rackCheckedL1right256 rackCheckedL1right320) (Guard.join (rack1.rotate archR1 525 true) 384 64 64 rackCheckedL1right384 rackCheckedL1right448))) (Guard.join (rack1.rotate archR1 525 true) 512 256 220 (Guard.join (rack1.rotate archR1 525 true) 512 128 128 (Guard.join (rack1.rotate archR1 525 true) 512 64 64 rackCheckedL1right512 rackCheckedL1right576) (Guard.join (rack1.rotate archR1 525 true) 640 64 64 rackCheckedL1right640 rackCheckedL1right704)) (Guard.join (rack1.rotate archR1 525 true) 768 128 92 (Guard.join (rack1.rotate archR1 525 true) 768 64 64 rackCheckedL1right768 rackCheckedL1right832) (Guard.join (rack1.rotate archR1 525 true) 896 64 28 rackCheckedL1right896 rackCheckedL1right960))))
+  head := Guard.complete (rack1.next archL1 archR1 525 false) 988 (Guard.join (rack1.next archL1 archR1 525 false) 0 512 476 (Guard.join (rack1.next archL1 archR1 525 false) 0 256 256 (Guard.join (rack1.next archL1 archR1 525 false) 0 128 128 (Guard.join (rack1.next archL1 archR1 525 false) 0 64 64 rackCheckedL1head0 rackCheckedL1head64) (Guard.join (rack1.next archL1 archR1 525 false) 128 64 64 rackCheckedL1head128 rackCheckedL1head192)) (Guard.join (rack1.next archL1 archR1 525 false) 256 128 128 (Guard.join (rack1.next archL1 archR1 525 false) 256 64 64 rackCheckedL1head256 rackCheckedL1head320) (Guard.join (rack1.next archL1 archR1 525 false) 384 64 64 rackCheckedL1head384 rackCheckedL1head448))) (Guard.join (rack1.next archL1 archR1 525 false) 512 256 220 (Guard.join (rack1.next archL1 archR1 525 false) 512 128 128 (Guard.join (rack1.next archL1 archR1 525 false) 512 64 64 rackCheckedL1head512 rackCheckedL1head576) (Guard.join (rack1.next archL1 archR1 525 false) 640 64 64 rackCheckedL1head640 rackCheckedL1head704)) (Guard.join (rack1.next archL1 archR1 525 false) 768 128 92 (Guard.join (rack1.next archL1 archR1 525 false) 768 64 64 rackCheckedL1head768 rackCheckedL1head832) (Guard.join (rack1.next archL1 archR1 525 false) 896 64 28 rackCheckedL1head896 rackCheckedL1head960))))
+  tail := Guard.complete (rack1.next archL1 archR1 525 true) 988 (Guard.join (rack1.next archL1 archR1 525 true) 0 512 476 (Guard.join (rack1.next archL1 archR1 525 true) 0 256 256 (Guard.join (rack1.next archL1 archR1 525 true) 0 128 128 (Guard.join (rack1.next archL1 archR1 525 true) 0 64 64 rackCheckedL1tail0 rackCheckedL1tail64) (Guard.join (rack1.next archL1 archR1 525 true) 128 64 64 rackCheckedL1tail128 rackCheckedL1tail192)) (Guard.join (rack1.next archL1 archR1 525 true) 256 128 128 (Guard.join (rack1.next archL1 archR1 525 true) 256 64 64 rackCheckedL1tail256 rackCheckedL1tail320) (Guard.join (rack1.next archL1 archR1 525 true) 384 64 64 rackCheckedL1tail384 rackCheckedL1tail448))) (Guard.join (rack1.next archL1 archR1 525 true) 512 256 220 (Guard.join (rack1.next archL1 archR1 525 true) 512 128 128 (Guard.join (rack1.next archL1 archR1 525 true) 512 64 64 rackCheckedL1tail512 rackCheckedL1tail576) (Guard.join (rack1.next archL1 archR1 525 true) 640 64 64 rackCheckedL1tail640 rackCheckedL1tail704)) (Guard.join (rack1.next archL1 archR1 525 true) 768 128 92 (Guard.join (rack1.next archL1 archR1 525 true) 768 64 64 rackCheckedL1tail768 rackCheckedL1tail832) (Guard.join (rack1.next archL1 archR1 525 true) 896 64 28 rackCheckedL1tail896 rackCheckedL1tail960))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackActual11
+import InsetRackChildren
+import InsetBudActual11
+import InsetRack11Pass
+import InsetRackL1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Line Setting Metal
+
+theorem explains11 :
+    w11.Describes b11 i j cfg1.h (Frame.ord 525)
+      cfg1.sheet.s.full cfg1.b cfg1.sheet.s.route.low (fun t => cfg1.sheet.frontCost (plan1.triples t))
+      (fun t => cfg1.sheet.s.children cfg1.b (cfg1.Y*(plan1.triples t).x*cfg1.Uᵀ + cfg1.sheet.corrected (plan1.triples t))) := by
+  refine ⟨linkedRack11.tags,demand11,?_⟩
+  have hf := rackCheckedL1.rail (s := Frame.ord 525) suppliedL1 suppliedR1 (by decide) images1.joined
+  have hu := pass11.minor (a := i) (r := j) (s := Frame.ord 525) (p := cfg1.h)
+  have he := linkedRack11.offset (s := Frame.ord 525) hf hu pass11.fz
+  exact he
+
+theorem pairing11 :
+    Near (Frame.ord 525) (Frame.ord 525) (slab 525 F11MP00000) scale
+      (paired trial11.M (fun t => (plan1.triples t).spread cfg1.b)) (1/2^185) := by
+  have hs := linkedRack11.spread (x := archL1) (y := archR1) (s := Frame.ord 525) (T := plan1.triples) pass11.fc
+    (by decide) pass1.root (fun v => by
+      cases v
+      · exact (pass1.child false)
+      · exact (pass1.child true))
+  have hh := pass11.pairing (a := i) (r := j) (s := Frame.ord 525) (p := cfg1.h)
+    (by decide) (by decide) hs
+  exact hh
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Image00000
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp10Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10image0 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+0)) 160 = true := by decide +kernel
+
+theorem linkedRack10image160 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+160)) 160 = true := by decide +kernel
+
+theorem linkedRack10image320 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+320)) 160 = true := by decide +kernel
+
+theorem linkedRack10image480 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+480)) 160 = true := by decide +kernel
+
+theorem linkedRack10image640 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+640)) 160 = true := by decide +kernel
+
+theorem linkedRack10image800 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+800)) 160 = true := by decide +kernel
+
+theorem linkedRack10image960 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+960)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1120 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1120)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1280 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1280)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1440 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1440)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1600 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1600)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1760 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1760)) 160 = true := by decide +kernel
+
+theorem linkedRack10image1920 : KitaevCheck.every (fun i => (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) (i+1920)) 94 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Rail00000
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp10Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10rail0 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+0)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail260 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+260)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail520 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+520)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail780 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+780)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail1040 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+1040)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail1300 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+1300)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail1560 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+1560)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail1820 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+1820)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail2080 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+2080)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail2340 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+2340)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail2600 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+2600)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail2860 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+2860)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail3120 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+3120)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail3380 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+3380)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail3640 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+3640)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail3900 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+3900)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Rail04160
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp10Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10rail4160 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+4160)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail4420 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+4420)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail4680 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+4680)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail4940 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+4940)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail5200 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+5200)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail5460 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+5460)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail5720 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+5720)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail5980 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+5980)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail6240 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+6240)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail6500 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+6500)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail6760 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+6760)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail7020 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+7020)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail7280 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+7280)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail7540 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+7540)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail7800 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+7800)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail8060 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+8060)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Rail08320
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp10Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10rail8320 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+8320)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail8580 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+8580)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail8840 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+8840)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail9100 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+9100)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail9360 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+9360)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail9620 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+9620)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail9880 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+9880)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail10140 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+10140)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail10400 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+10400)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail10660 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+10660)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail10920 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+10920)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail11180 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+11180)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail11440 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+11440)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail11700 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+11700)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail11960 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+11960)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail12220 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+12220)) 260 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Rail12480
+import InsetRackL1Base
+import InsetSlotData1
+import InsetLamp10Base
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10rail12480 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+12480)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail12740 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+12740)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail13000 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+13000)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail13260 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+13260)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail13520 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+13520)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail13780 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+13780)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail14040 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+14040)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail14300 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+14300)) 260 = true := by decide +kernel
+
+theorem linkedRack10rail14560 : KitaevCheck.every (fun i => (Links.offset Lights.w10 archR1 archL1 525 Board.zero) (i+14560)) 174 = true := by decide +kernel
+
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRack10Pass
+import InsetRack10Image00000
+import InsetRack10Rail00000
+import InsetRack10Rail04160
+import InsetRack10Rail08320
+import InsetRack10Rail12480
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Metal Flows Plans
+
+theorem linkedRack10 : Links.Checked Lights.w10 archR1 archL1 525 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1))) Board.zero where
+  signs := by decide +kernel
+  cap := by decide +kernel
+  image := Guard.complete (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 2014 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 0 960 1054 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 0 480 480 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 0 160 320 linkedRack10image0 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 160 160 160 linkedRack10image160 linkedRack10image320)) (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 480 160 320 linkedRack10image480 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 640 160 160 linkedRack10image640 linkedRack10image800))) (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 960 480 574 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 960 160 320 linkedRack10image960 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 1120 160 160 linkedRack10image1120 linkedRack10image1280)) (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 1440 320 254 (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 1440 160 160 linkedRack10image1440 linkedRack10image1600) (Guard.join (Links.image Lights.w10 archL1 (swapRows 38 26 (plan1.grid 0)) (fun d => if d then (swapRows 38 26 (plan1.grid 2)) else (swapRows 38 26 (plan1.grid 1)))) 1760 160 94 linkedRack10image1760 linkedRack10image1920))))
+  rail := Guard.complete (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 14734 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 0 7280 7454 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 0 3640 3640 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 0 1820 1820 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 0 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 0 260 520 linkedRack10rail0 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 260 260 260 linkedRack10rail260 linkedRack10rail520)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 780 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 780 260 260 linkedRack10rail780 linkedRack10rail1040) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 1300 260 260 linkedRack10rail1300 linkedRack10rail1560))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 1820 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 1820 260 520 linkedRack10rail1820 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 2080 260 260 linkedRack10rail2080 linkedRack10rail2340)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 2600 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 2600 260 260 linkedRack10rail2600 linkedRack10rail2860) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 3120 260 260 linkedRack10rail3120 linkedRack10rail3380)))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 3640 1820 1820 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 3640 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 3640 260 520 linkedRack10rail3640 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 3900 260 260 linkedRack10rail3900 linkedRack10rail4160)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 4420 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 4420 260 260 linkedRack10rail4420 linkedRack10rail4680) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 4940 260 260 linkedRack10rail4940 linkedRack10rail5200))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 5460 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 5460 260 520 linkedRack10rail5460 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 5720 260 260 linkedRack10rail5720 linkedRack10rail5980)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 6240 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 6240 260 260 linkedRack10rail6240 linkedRack10rail6500) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 6760 260 260 linkedRack10rail6760 linkedRack10rail7020))))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 7280 3640 3814 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 7280 1820 1820 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 7280 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 7280 260 520 linkedRack10rail7280 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 7540 260 260 linkedRack10rail7540 linkedRack10rail7800)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 8060 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 8060 260 260 linkedRack10rail8060 linkedRack10rail8320) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 8580 260 260 linkedRack10rail8580 linkedRack10rail8840))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 9100 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 9100 260 520 linkedRack10rail9100 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 9360 260 260 linkedRack10rail9360 linkedRack10rail9620)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 9880 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 9880 260 260 linkedRack10rail9880 linkedRack10rail10140) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 10400 260 260 linkedRack10rail10400 linkedRack10rail10660)))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 10920 1820 1994 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 10920 780 1040 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 10920 260 520 linkedRack10rail10920 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 11180 260 260 linkedRack10rail11180 linkedRack10rail11440)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 11700 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 11700 260 260 linkedRack10rail11700 linkedRack10rail11960) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 12220 260 260 linkedRack10rail12220 linkedRack10rail12480))) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 12740 1040 954 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 12740 520 520 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 12740 260 260 linkedRack10rail12740 linkedRack10rail13000) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 13260 260 260 linkedRack10rail13260 linkedRack10rail13520)) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 13780 520 434 (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 13780 260 260 linkedRack10rail13780 linkedRack10rail14040) (Guard.join (Links.offset Lights.w10 archR1 archL1 525 Board.zero) 14300 260 174 linkedRack10rail14300 linkedRack10rail14560))))))
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetRackActual10
+import InsetRackChildren
+import InsetBudActual10
+import InsetRack10Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Lights Fuel Ends Ends.Line Setting Metal
+
+theorem explains10 :
+    w10.Describes b10 j i cfg1.g (Frame.ord 525)
+      cfg1.sheet.t.full cfg1.a cfg1.sheet.t.route.low (fun t => cfg1.sheet.backCost (plan1.triples t))
+      (fun _ => 0) := by
+  refine ⟨linkedRack10.tags,demand10,?_⟩
+  have hf := Rack.other archR1 archL1 (Frame.ord 525)
+  have hu := pass10.minor (a := j) (r := i) (s := Frame.ord 525) (p := cfg1.g)
+  have he := linkedRack10.offset (s := Frame.ord 525) hf hu pass10.fz
+  exact he
+
+theorem pairing10 :
+    Near (Frame.ord 525) (Frame.ord 525) (slab 525 F10MP00000) scale
+      (paired trial10.M (fun t => (plan1.triples t).turn.spread cfg1.a)) (1/2^185) := by
+  have hs := linkedRack10.spread (x := archR1) (y := archL1) (s := Frame.ord 525) (T := (fun t => (plan1.triples t).turn)) pass10.fc
+    (by decide) pass1.root.exchange (fun v => by
+      cases v
+      · exact (pass1.child false).exchange
+      · exact (pass1.child true).exchange)
+  have hh := pass10.pairing (a := j) (r := i) (s := Frame.ord 525) (p := cfg1.g)
+    (by decide) (by decide) hs
+  exact hh
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
