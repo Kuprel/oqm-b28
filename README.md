@@ -32,6 +32,7 @@ This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8
 * If a second transition exists, [a whole interval of couplings](extensions/descent/README.md) must have negative energy response on every sufficiently long cut, even for nearly minimizing trial vectors. [The resulting test](extensions/descent/FallTest.lean) only asks for trials at rational couplings and allows a different sequence of lengths for each coupling and tolerance.
 * [An inverse matrix comparison](extensions/green/README.md) bounds the scaled periodic energies at two couplings. The Lean implication works at all sizes under its matrix hypotheses. The [exact polynomial tests](extensions/green/verification.log) cover 3 through 16 sites and the full open parameter range.
 * On 3 through 30 sites, a [secant test](extensions/slope/README.md) gives strict increase of $2E_N/\alpha^2$ in $t=1/\alpha-2$ for $0.129\le t\le0.174$. Lean verifies the implication from the integer inequalities. The numerical check covers 300 intervals.
+* The [polynomial criterion](extensions/momentsum/README.md) is equivalent to a single transition. For each length it asks for two integer polynomials with opposite signs on adjoining intervals. [Exact calculations](extensions/momentsum/records/coefficients.log) give the required pairs for the first eight lengths. The proof for unbounded lengths remains open.
 
 ## Reading the proof
 
