@@ -75,3 +75,40 @@ N 2^n (20N)^{2m}.
 $$
 
 The radix exceeds twice this bound. Each coefficient is therefore determined uniquely as a balanced digit. The script requires every digit to lie in the positive part of the allowed range and the final quotient to vanish. A negative coefficient would give a residue exceeding half the radix at the first such digit. It also compares three direct evaluations at $0,1,-2$ using two applications of the charge per step. The recorded SHA-256 digest uses decimal ASCII in increasing degree order with a line feed after every coefficient.
+
+## A faster exact calculation
+
+The [GMP implementation](packed.cpp) checks all 2,045 coefficients through 15 sites ($0\le n\le 14$). Each is strictly positive. [The digests](records/packed.log) agree with the separate calculation above at every shared length.
+
+For a short comparison, build with a C++17 compiler and GMP development headers. The [driver](packed.py) uses Python 3.9 or later with NumPy.
+
+~~~sh
+cd extensions/walk
+nice -n 10 g++ -std=c++17 -O3 packed.cpp -lgmp -o /tmp/b28-packed
+nice -n 10 python3 -B packed.py /tmp/b28-packed --last 9 > /tmp/b28-short.log
+head -n 10 records/packed.log | cmp - /tmp/b28-short.log
+~~~
+
+For the full run use `--last 14` and compare against all of `records/packed.log`. The largest rows need several gigabytes of memory. Each row can be checked separately by setting `--first` and `--last` to the same $n$.
+
+### Recurrence and radix
+
+Propagate $X=(M/2)^m\delta$. Both coefficient matrices of $M/2$ have nonnegative integer entries. At $t=1$ the sum of a row of $M/2$ is bounded by $7N-4h+n+2h\le 8N$. After $j$ steps each coordinate polynomial thus has sum at most $(8N)^j$. The program packs the digits of an entire coordinate into a single multi-precision integer. It occasionally widens the digit slots. It uses at least
+
+$$
+j\lceil\log_2(8N)\rceil+n+\lceil\log_2(8N)\rceil+4
+$$
+
+bits per digit, so neither the nonnegative updates nor the sum over adjacent coordinates can carry between slots.
+
+Let $f_j$ be the flip mask at $j$. The identity $C x_m=t y_m$ gives the following alternative pairing.
+
+$$
+\frac{t F_{n,m}}{4^m}
+=\langle C X,\Gamma X\rangle
+=\sum_i X_i\left[(Nt+2|i|)X_i-\sum_{j=0}^{n-1}X_{i\mathbin{\mathrm{xor}} f_j}\right].
+$$
+
+The last equality uses the symmetric part of $C\Gamma$, half the derivative of $C^2$. Before these products the program doubles the slot width. The original bilinear formula and the same row bound for $(M/2)^m\Gamma\delta$ bound the sum of absolute coefficients of $F_{n,m}/4^m$ by $N2^n(8N)^{2m}$. This is less than half the new radix. The verifier checks the zero constant term before dividing by $t$, checks all balanced digits, and multiplies by $4^m$ to restore the original coefficients.
+
+Finally, the Python driver recomputes the recurrence with two charge applications per step at $0,1,-2,257$ modulo $2^{31}-1$. These four checks use the original $M$ and serve as cross-checks of the exact calculation. The positivity test uses the full integers.
