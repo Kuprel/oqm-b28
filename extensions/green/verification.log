@@ -1,0 +1,14 @@
+N=3 orbits=2 degree=4 adjacent=9 PASS
+N=4 orbits=2 degree=4 adjacent=9 PASS
+N=5 orbits=4 degree=8 adjacent=70 PASS
+N=6 orbits=6 degree=12 adjacent=231 PASS
+N=7 orbits=10 degree=20 adjacent=1045 PASS
+N=8 orbits=16 degree=32 adjacent=4216 PASS
+N=9 orbits=30 degree=60 adjacent=27435 PASS
+N=10 orbits=52 degree=104 adjacent=141934 PASS
+N=11 orbits=94 degree=188 adjacent=834955 PASS
+N=12 orbits=172 degree=344 adjacent=5103154 PASS
+N=13 orbits=316 degree=632 adjacent=31604266 PASS
+N=14 orbits=586 degree=1172 adjacent=201401461 PASS
+N=15 orbits=1096 degree=2192 adjacent=1317132796 PASS
+N=16 orbits=2048 degree=4096 adjacent=8592030720 PASS
