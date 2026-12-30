@@ -14,7 +14,7 @@ The [interval theorem](ReturnInterval.lean) gives an equivalent form of the sing
 
 > For each integer $n\ge 1$, can one find an integer $m>n$ and a positive rational $r$ with $P_n<0$ on $[0,r]$ and $P_m>0$ on $[r,\infty)$?
 
-The answer for all $n$ is open. The [finite checks](records/brackets.log) below give such pairs for $1\le n\le 14$, with $m=n+1$. The two polynomials in a pair have different sizes. The separating rational need not be the physical transition point.
+The answer for all $n$ is open. The [finite checks](records/brackets.log) below give such pairs for $1\le n\le 15$, with $m=n+1$. The two polynomials in a pair have different sizes. The separating rational need not be the physical transition point.
 
 ## The polynomials
 
@@ -85,14 +85,14 @@ nice -n 10 lake env python3 -B extensions/return/check.py
 
 The [checker](check.py) compiles the 14 modules and their 35 project prerequisites into a fresh directory, replays [551 declaration types](records/replay.log) with no skipped entries and checks [90 axiom lists](records/axioms.txt). The calculations below are separate from Lean.
 
-For $1\le n\le 15$ (through 16 sites), the normalized coefficients decrease strictly after $u_1$ on their positive support. All 2,465 interior log concavity comparisons are strict. Each row of $P_n$ has a strictly negative prefix and a strictly positive suffix. The column `split` is the first positive index starting at zero. Each SHA-256 digest uses all $4n^2+1$ signed coefficients of $P_n$ in increasing degree order, in decimal ASCII with a line feed after each integer.
+For $1\le n\le 16$ (through 17 sites), the normalized coefficients decrease strictly after $u_1$ on their positive support. All 2,976 interior log concavity comparisons are strict. Each row of $P_n$ has a strictly negative prefix and a strictly positive suffix. The column `split` is the first positive index starting at zero. Each SHA-256 digest uses all $4n^2+1$ signed coefficients of $P_n$ in increasing degree order, in decimal ASCII with a line feed after each integer.
 
 ### Integer checks
 
 For a bit string $x$ of weight $h$, the diagonal of $T$ is $9N-4h+(6N-4h)t$. A flip at $j$ and $j+1$ has weight $2t+4x_{j-1}$, with $x_{-1}=0$ and the last flip affecting only bit $n-1$. At $t=1$ the row sum is at most $15N-8h+2n+4h\le17N$. Hence a coordinate of $T^j\delta$ has coefficient sum at most $(17N)^j$ and the coefficient sum of $A_{n,m}$ is at most $2^n(17N)^{2m}$.
 
 * [polys.py](polys.py) evaluates $T^m\delta$ at a power of two strictly exceeding the last bound. This recovers every coefficient from unsigned digits of the squared norm. The script checks three evaluations at $0,1,-2$ by applying the charge twice per step. It uses Python 3.10 or later and python-flint. The [records](records/coefficients.log) run through $n=14$.
-* [packed.cpp](packed.cpp) widens the digit slots as it goes. At step $j$ each digit has at least $j\lceil\log_2(17N)\rceil+n+1$ bits. The final dot product doubles the last width. These choices prevent carries between slots. [packed.py](packed.py) checks the resulting coefficients and compares the norm at $0,1,-2,257$ modulo $2^{31}-1$ by direct charge applications. It uses NumPy and the C++17 program uses GMP. The [records](records/packed.log) run through $n=15$. Both digests agree at every shared length.
+* [packed.cpp](packed.cpp) widens the digit slots as it goes. At step $j$ each digit has at least $j\lceil\log_2(17N)\rceil+n+1$ bits. The final dot product doubles the last width. These choices prevent carries between slots. [packed.py](packed.py) checks the resulting coefficients and compares the norm at $0,1,-2,257$ modulo $2^{31}-1$ by direct charge applications. It uses NumPy and the C++17 program uses GMP. The [records](records/packed.log) run through $n=16$. Both digests agree at every shared length.
 
 For short runs use
 
@@ -105,7 +105,7 @@ cmp /tmp/return-a.log /tmp/return-b.log
 head -n 9 records/coefficients.log | cmp - /tmp/return-a.log
 ~~~
 
-For the full checks set `--last 14` and `--last 15` respectively. Each accepts `--first` to start at a later length. The largest rows require several gigabytes.
+For the full checks set `--last 14` and `--last 16` respectively. Each accepts `--first` to start at a later length. The largest rows require several gigabytes.
 
 ### Rational endpoints
 
@@ -116,5 +116,5 @@ The program checks strict signs on both sides of the target squared norm $2^{110
 ~~~sh
 cd extensions/return
 nice -n 10 g++ -O3 -std=c++17 brackets.cpp -o /tmp/return-brackets
-nice -n 10 /tmp/return-brackets 15 | cmp - records/brackets.log
+nice -n 10 /tmp/return-brackets 16 | cmp - records/brackets.log
 ~~~

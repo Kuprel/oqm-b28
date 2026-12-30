@@ -13,3 +13,4 @@ n=12 sites=13 steps=288 degree=576 split=148 strict=287 sha256=4b9b39e26d562ad0b
 n=13 sites=14 steps=338 degree=676 split=170 strict=337 sha256=323a835dafcccc0e1bbcd156a41dc5c06de794ff924af047e0af39b654d6bb86
 n=14 sites=15 steps=392 degree=784 split=192 strict=391 sha256=93fb77b64c87bc431198226bcb4dd9c100d766db5f8451a6271ef3dbdfc7e72a
 n=15 sites=16 steps=450 degree=900 split=216 strict=449 sha256=2cca598f7ab80522608f42743719c623ee09ff17bfd4684532d34bd08cae05ef
+n=16 sites=17 steps=512 degree=1024 split=240 strict=511 sha256=6aea5bb650d095ffa5e724c75c80b2155516ff18728d560f77e77a6d2d8d165e
