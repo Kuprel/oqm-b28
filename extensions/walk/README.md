@@ -4,7 +4,7 @@ Let $p$ be the first zero of the periodic energy density $e$ in $[0,1/2]$. [Theo
 
 > For arbitrarily large integers $n$, the polynomial $F_{n,n^2}$ defined below has no negative coefficients.
 
-The condition remains open. The [integer computation](records/coefficients.log) checks it for $0\le n\le 13$ (through 14 sites). All 1,652 coefficients in these rows are strictly positive. These finite computations run separately from Lean.
+The condition remains open. The [integer computation](records/coefficients.log) checks it for $0\le n\le 14$ (through 15 sites). All 2,045 coefficients in these rows are strictly positive. These finite computations run separately from Lean.
 
 [Theorem negative_pairs](WalkTest.lean) gives a stronger obstruction to a second transition. If there is one, there are $0<b<c<1$ and an integer $K$ such that
 
@@ -64,7 +64,7 @@ The [kernel record](records/replay.log) covers 393 declaration types in 36 modul
 The [separate coefficient verifier](integer.py) uses Python and python-flint. A quick check can stop at nine free bits.
 
 ~~~sh
-nice -n 10 python3 -B extensions/walk/integer.py --last 13 > /tmp/b28-walk.log
+nice -n 10 python3 -B extensions/walk/integer.py --last 14 > /tmp/b28-walk.log
 cmp /tmp/b28-walk.log extensions/walk/records/coefficients.log
 ~~~
 
