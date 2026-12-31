@@ -82,6 +82,19 @@ Use `--resume` only with your own trusted output. It verifies the sources and in
 * `python3 -B extensions/certified/check.py --sources-only` expands and checks all 3,303 [Lean source files](sources.json).
 * `python3 -B extensions/certified/check.py --inputs-only` also reconstructs 872 binary witnesses totaling 26,305,088,445 bytes. The [support code](support.py) prepares 75 files. The [compressed archives](witness.json) provide another 303 directly and the compact data for [494 reconstructed tables](tables.json). Each expanded file has a fixed size and SHA-256 digest.
 
+### Checking the reconstructed inputs separately
+
+The [reconstruction log](records/inputs.log) records a fresh run from the published archive. All 872 binary inputs matched the earlier reconstruction byte for byte. The [combined list of hashes](records/witness.sha256) can also be used with GNU Coreutils. From the repository root use a fresh directory or skip the first two lines if the files are already in `$work/data`.
+
+~~~sh
+work=$(mktemp -d)
+nice -n 10 python3 -B extensions/certified/check.py --work "$work" --inputs-only
+list="$PWD/extensions/certified/records/witness.sha256"
+(cd "$work/data" && nice -n 10 sha256sum --check --quiet "$list")
+~~~
+
+This checks the files used in the proof. The kernel replay checks the declarations separately.
+
 ### Verification record
 
 The [kernel replay](records/full.log) checked 87,906 declaration types in 3,303 modules. The replay excludes 38 compiler-generated recursion helpers and one generated constructor index implementation (`Theory.KitaevCut.Inset.Machine.Storage.Part.ctorIdx._impl`). The separate bracket module added 2 verified declarations with no skipped entries.

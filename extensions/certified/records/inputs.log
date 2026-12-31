@@ -1,0 +1,53 @@
+Reconstruction of the point proof inputs
+The source was a fresh Git archive of 1f185c4b513954ff947feb91cd63981cf2614669.
+The run used Python 3.12.3 and python-flint 0.9.0 on Linux.
+An external launcher called check.py's run function in inputs-only mode
+with niceness 10. The working directory is shown as $work.
+
+Thu Dec 31 09:32:52 UTC 2026
+Verified the source archive
+B28 runner at nice 10
+Working in $work
+inset 962 states, 925444 active entries, numerator 24207143919439216960676937564032039727170549739520
+window 1115 states, 1243225 active entries, numerator 24212756085726550854476880686689770595971170742496
+Verified 3303 Lean source files
+Packing 1115 rows
+Forward 24.55 s
+Reverse 49.36 s
+Prepared seed and stability witnesses
+Vectors ready
+Columns ready
+Block row 0 ready
+Block row 1 ready
+Block row 2 ready
+Block row 3 ready
+Block row 4 ready
+Prepared residual witnesses
+Prepared change-of-model witnesses
+Unpacked local
+Unpacked point0
+Unpacked point1
+Unpacked small
+Radius 0, central transfer checked
+Block 01, edge equations checked
+Block 01, stationarity matrices checked
+Block 01, square comparison checked
+Block 00, edge equations checked
+Block 00, stationarity matrices checked
+Block 00, square comparison checked
+Radius 1, central transfer checked
+Block 11, edge equations checked
+Block 11, stationarity matrices checked
+Block 11, square comparison checked
+Block 10, edge equations checked
+Block 10, stationarity matrices checked
+Block 10, square comparison checked
+Verified 872 binary witnesses with 26305088445 bytes
+Thu Dec 31 09:54:19 UTC 2026
+
+The exit status was 0. A subsequent byte comparison against an earlier
+reconstruction matched all 998 data files, including the 872 binary
+inputs referenced by Lean. The other files are intermediate outputs.
+The sorted list of SHA-256 hashes for the 872 inputs is witness.sha256.
+Its own SHA-256 digest is
+319a082b28627c34028ca4afaf3c28f2ff5a48de9e370a7a3eb0e9ec8ef1abec
