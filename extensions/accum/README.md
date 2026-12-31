@@ -70,7 +70,7 @@ The last term vanishes in the limit by the same rate estimate. For the first, $H
 
 ## Integer checks
 
-The [run log](records/counts.log) records 232,526 comparisons at $d=0$ across cuts of 1 through 14 bits. Of these, 228,992 favored the singleton and 3,534 tied. All ties were at $i=0,1$. The summed comparison passes even at the one-bit exception to the [fixed-position test](../arrow/README.md#integer-checks). These checks are separate from Lean and do not settle unbounded lengths.
+The [run log](records/counts.log) records 249,073 comparisons at $d=0$ across cuts of 1 through 22 bits. Of these, 244,909 favored the singleton and 4,164 tied. All ties were at $i=0,1$. The summed comparison passes even at the one-bit exception to the [fixed-position test](../arrow/README.md#integer-checks). These checks are separate from Lean and do not settle unbounded lengths.
 
 The experiment packs polynomial coefficients into binary blocks. At maximum length $L$, each of the four counts has sum of coefficients bounded by $nL(1+10n)^L$ from the maximum row sum at $t=1$ and the number of possible distinctions. The block base exceeds the square of this bound, so multiplication also has no carries across blocks. The checks include degree bounds, low-degree counts, limits on the number of distinctions, and independent evaluations of both products at $t=1$.
 
@@ -82,7 +82,7 @@ The [audit](AccumAudit.lean) covers 52 theorems. The [kernel replay](records/rep
 nice -n 10 lake env python3 -B extensions/accum/check.py
 nice -n 10 python3 -B extensions/accum/experiment.py \
   1:144 2:144 3:144 4:144 5:144 6:144 7:144 8:144 9:128 10:112 11:104 \
-  12:96 13:88 14:80
+  12:96 13:88 14:80 15:72 16:64 17:54 18:44 19:32 20:22 21:14 22:9
 ~~~
 
 The checker accepts `--lake` for a separate directory with the same prerequisite outputs. Running the experiment without arguments uses three small examples.
