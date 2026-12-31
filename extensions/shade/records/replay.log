@@ -1,0 +1,285 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PinRowWalk
+Checking PinRowCharge
+Checking PinRowContract
+Checking PinRowLimit
+Checking PinRowIdle
+Checking PinRowEigen
+Checking PinRowTail
+Checking PinRowTable
+Checking PinRowSeries
+Checking PinRowOrder
+Checking PinRowCompare
+Checking PinRowDensity
+Checking PinRowEscape
+Checking PinRowTest
+Checking HingeSignal
+Checking HingePairs
+Checking HingeDegree
+Checking HingeChange
+Checking HingeInversion
+Checking HingeLimit
+Checking HingeReturn
+Checking ShadeCone
+Checking ShadeFlips
+Checking ShadeBlocks
+Checking ShadeStable
+Checking ShadeReserve
+Checking ShadeReplace
+Checking ShadeFields
+Checking ShadePairing
+Checking ShadeRatio
+Checking ShadeSearch
+'Theory.KitaevCut.Shade.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.sum_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.sum_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.diff_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.diff_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.plain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.paint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.block_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.plain_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.paint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.two_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.symm_idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.symm_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.unmarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Cone.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Cone.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Cone.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.free_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.zero_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.halves_hold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Fourier.save' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.atMark_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.atMark_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.part_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.part_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.part_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.part_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.part_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.overlap_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.le_straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.all_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.straight_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.successive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Spike.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.Spike.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Shade.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 68 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of PinRowWalk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCharge complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowContract complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PinRowLimit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowIdle complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEigen complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTail complete.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTable complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowSeries complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowOrder complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCompare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PinRowDensity complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEscape complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTest complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HingeSignal complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of HingePairs complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HingeDegree complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of HingeChange complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of HingeInversion complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeLimit complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeReturn complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeCone complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFlips complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ShadeBlocks complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeStable complete.
+Read 19 declarations from 1 project modules.
+Distinct constants 19. Unsafe or partial entries 0.
+Verified 19 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReserve complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReplace complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFields complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ShadePairing complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ShadeRatio complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of ShadeSearch complete.
+Replayed 482 declarations across 43 modules.
