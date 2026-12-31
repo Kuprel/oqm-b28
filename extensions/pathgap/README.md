@@ -67,7 +67,7 @@ For $1\Rightarrow3$, fix $\varepsilon=1/d$. All selected centers eventually exce
 
 ## Reproducibility
 
-For $3\le N\le 18$ the selected indices are consecutive, so $G_N=1$. At $N=18$ the final selected index is 235. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
+For $3\le N\le 19$ the selected indices are consecutive, so $G_N=1$. At $N=19$ the final selected index is 258. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
 
 With the project built through [Kitaev.Cut.Extremes](../../Kitaev/Cut/Extremes.lean), run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
 
@@ -76,9 +76,30 @@ d=extensions/pathgap
 nice -n 10 python3 -B "$d/selected.py" "$d/records/counts.txt" > /tmp/b28-selected.log
 diff -u "$d/records/selected.log" /tmp/b28-selected.log
 nice -n 10 c++ -O3 -std=c++17 extensions/survival/tally.cpp -lgmpxx -lgmp -o /tmp/b28-tally
-nice -n 10 /tmp/b28-tally --counts {3..18} > /tmp/b28-table.txt
+nice -n 10 /tmp/b28-tally --counts {3..19} > /tmp/b28-table.txt
 cmp "$d/records/counts.txt" /tmp/b28-table.txt
 nice -n 10 lake env python3 -B "$d/check.py"
 ~~~
+
+### A second way to compute the table
+
+[packed.cpp](packed.cpp) evaluates the path vector at a large power of two, then reads off digits. At each step the number of alternatives at a chosen site is at most four. For $L=N^2+(N\bmod 2)$ choose the digit width $b$ so that
+
+$$
+2^b > 2^{N-1}(4N)^{L+2}.
+$$
+
+Every coefficient of every total used by the program is smaller than the base. This follows by bounding the number of paths even if all marks are allowed. Hence there are no carries between coefficients.
+
+For $k=u+v$ symmetry gives $P_k=\sum_x (K^u\mathbf1)_x (K^v\mathbf1)_x$. The program splits at the middle, computing only the two vectors one step apart, and weights each product by the size of its rotation orbit. For the count table it uses $(u,v)=(\lfloor k/2\rfloor,\lceil k/2\rceil)$. The option `--all` separately computes the adjacent comparisons for every length from 1 to $N^2$ using the full recurrence. This can take considerably longer.
+
+~~~sh
+d=extensions/pathgap
+nice -n 10 c++ -O3 -std=c++17 "$d/packed.cpp" -lgmpxx -lgmp -o /tmp/b28-packed
+nice -n 10 /tmp/b28-packed --counts {3..19} > /tmp/b28-packed.txt
+cmp "$d/records/counts.txt" /tmp/b28-packed.txt
+~~~
+
+The entire output agrees with the earlier coefficient-by-coefficient implementation through 18 sites.
 
 The [replay](records/replay.log) verified 503 declarations across 34 modules, including thirteen new modules and dependencies from [single](../single/README.md), [survival](../survival/README.md) and [surface](../surface/README.md). The [axiom audit](PathGapAudit.lean) covers all 93 new theorems. The proof is independent of the count table.
