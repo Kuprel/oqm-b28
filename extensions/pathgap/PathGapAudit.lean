@@ -1,4 +1,4 @@
-import PathGapLimit
+import PathGapMaximum
 
 #print axioms Theory.KitaevPauli.Ring.PathGap.profile_nonneg
 #print axioms Theory.KitaevPauli.Ring.PathGap.power_id
@@ -53,3 +53,43 @@ import PathGapLimit
 #print axioms Theory.KitaevPauli.Ring.PathGap.Interval.shrink
 #print axioms Theory.KitaevPauli.Ring.PathGap.interval_iff_shrink
 #print axioms Theory.KitaevPauli.Ring.PathGap.interval_iff_eventually
+#print axioms Theory.KitaevPauli.Ring.PathGap.in_indices
+#print axioms Theory.KitaevPauli.Ring.PathGap.indices_nonempty
+#print axioms Theory.KitaevPauli.Ring.PathGap.last_selected
+#print axioms Theory.KitaevPauli.Ring.PathGap.Selected.le_last
+#print axioms Theory.KitaevPauli.Ring.PathGap.Selected.left
+#print axioms Theory.KitaevPauli.Ring.PathGap.leftEnd_formula
+#print axioms Theory.KitaevPauli.Ring.PathGap.FirstZero.tendsto_left
+#print axioms Theory.KitaevPauli.Ring.PathGap.FirstZero.tendsto_ratio
+#print axioms Theory.KitaevPauli.Ring.PathGap.zeros_compact
+#print axioms Theory.KitaevPauli.Ring.PathGap.zeros_half
+#print axioms Theory.KitaevPauli.Ring.PathGap.points_half
+#print axioms Theory.KitaevPauli.Ring.PathGap.points_compact
+#print axioms Theory.KitaevPauli.Ring.PathGap.points_domain
+#print axioms Theory.KitaevPauli.Ring.PathGap.FirstZero.cover_zeros
+#print axioms Theory.KitaevPauli.Ring.PathGap.cover_centers
+#print axioms Theory.KitaevPauli.Ring.PathGap.zero_size
+#print axioms Theory.KitaevPauli.Ring.PathGap.size_bdd
+#print axioms Theory.KitaevPauli.Ring.PathGap.width_nonneg
+#print axioms Theory.KitaevPauli.Ring.PathGap.Hole.le_width
+#print axioms Theory.KitaevPauli.Ring.PathGap.bridge_hole
+#print axioms Theory.KitaevPauli.Ring.PathGap.width_transfer
+#print axioms Theory.KitaevPauli.Ring.PathGap.in_diffs
+#print axioms Theory.KitaevPauli.Ring.PathGap.diffs_nonempty
+#print axioms Theory.KitaevPauli.Ring.PathGap.exists_largest
+#print axioms Theory.KitaevPauli.Ring.PathGap.StepGap.le_largest
+#print axioms Theory.KitaevPauli.Ring.PathGap.StepGap.hole
+#print axioms Theory.KitaevPauli.Ring.PathGap.Hole.indices
+#print axioms Theory.KitaevPauli.Ring.PathGap.width_points
+#print axioms Theory.KitaevPauli.Ring.PathGap.zeros_domain
+#print axioms Theory.KitaevPauli.Ring.PathGap.FirstZero.pos
+#print axioms Theory.KitaevPauli.Ring.PathGap.first_exists
+#print axioms Theory.KitaevPauli.Ring.PathGap.width_limit
+#print axioms Theory.KitaevPauli.Ring.PathGap.Interval.no_gap
+#print axioms Theory.KitaevPauli.Ring.PathGap.interval_of_width
+#print axioms Theory.KitaevPauli.Ring.PathGap.FirstZero.width_iff
+#print axioms Theory.KitaevPauli.Ring.PathGap.width_attained
+#print axioms Theory.KitaevPauli.Ring.PathGap.Hole.positive_inside
+#print axioms Theory.KitaevPauli.Ring.PathGap.widest_positive
+#print axioms Theory.KitaevPauli.Ring.PathGap.length_bound
+#print axioms Theory.KitaevPauli.Ring.PathGap.interval_iff_limit

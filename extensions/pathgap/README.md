@@ -22,6 +22,20 @@ The following statements are equivalent.
 
 The last statement says $G_N=o(N^2)$. In Lean, [Gaps](PathGapSteps.lean) requires that each positive selected $j$ have some smaller selected $i$ with $d(j-i)<4k$. This is equivalent to the bound on $G_N$. [interval_iff_shrink and interval_iff_eventually](PathGapLimit.lean) give the two equivalences. The Lean size index is $n=N-3$.
 
+## Two limits without the single-transition hypothesis
+
+Let $J_N$ be the last selected index. Let $\Delta$ be the greatest possible length of an open interval of positive density bounded by zeros. Use zero when there is no such interval. Then
+
+$$
+p = \lim_{N\to\infty}\left(\frac12-\frac{J_N}{4N^2}\right),
+\qquad
+\Delta = \lim_{N\to\infty}\frac{G_N}{4N^2}.
+$$
+
+The [first limit](PathGapEdge.lean) recovers the least zero. For the [second limit](PathGapSignal.lean), [both approximations](PathGapScope.lean) below show that the finite sets of selected centers converge to the entire zero set in Hausdorff distance. The [widest gap](PathGapWidth.lean) can change by at most twice that distance. Indeed if the distance is below $\varepsilon$, a gap $(a,b)$ longer than $2\varepsilon$ in one set leaves $(a+\varepsilon,b-\varepsilon)$ empty in the other. There are points near both endpoints, so the second set has a gap of length at least $b-a-2\varepsilon$. Exchange the sets for the opposite inequality.
+
+The normalized [integer gap](PathGapDiscrete.lean) is exactly this width for the selected centers. A [maximum exists](PathGapMaximum.lean) because possible endpoint pairs form a closed subset of the square of the compact zero set. If $\Delta>0$, the density is strictly positive throughout an interval of length $\Delta$ with zeros at both ends.
+
 ## Why gaps detect the zero set
 
 For $0<\alpha\le1/2$, put $q=1-2\alpha$. Each count has a preferred coupling $a_j$ and a contribution $m_j$ to the [normalized path sum](PathGapTerms.lean).
@@ -55,7 +69,7 @@ For $1\Rightarrow3$, fix $\varepsilon=1/d$. All selected centers eventually exce
 
 For $3\le N\le 18$ the selected indices are consecutive, so $G_N=1$. At $N=18$ the final selected index is 235. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
 
-With the base Lean modules built, run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
+With the project built through [Kitaev.Cut.Extremes](../../Kitaev/Cut/Extremes.lean), run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
 
 ~~~sh
 d=extensions/pathgap
@@ -67,4 +81,4 @@ cmp "$d/records/counts.txt" /tmp/b28-table.txt
 nice -n 10 lake env python3 -B "$d/check.py"
 ~~~
 
-The [replay](records/replay.log) verified 444 declarations across 28 modules, including seven new modules and dependencies from [single](../single/README.md), [survival](../survival/README.md) and [surface](../surface/README.md). The [axiom audit](PathGapAudit.lean) covers all 53 new theorems. The proof is independent of the count table.
+The [replay](records/replay.log) verified 503 declarations across 34 modules, including thirteen new modules and dependencies from [single](../single/README.md), [survival](../survival/README.md) and [surface](../surface/README.md). The [axiom audit](PathGapAudit.lean) covers all 93 new theorems. The proof is independent of the count table.

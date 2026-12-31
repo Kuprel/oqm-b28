@@ -13,7 +13,7 @@ BASE = ("RingCharacter", "RingTransform", "RingCommutation", "RingWeight", "Ring
 SURVIVAL = ('SurvivalMass', 'SurvivalWalk', 'SurvivalState', 'SurvivalBounds', 'SurvivalCount', 'SurvivalOrder', 'SurvivalLimit', 'SurvivalWindow', 'SurvivalThreshold', 'SurvivalCrossing')
 
 SURFACE = ("SurfaceMove", "SurfacePad", "SurfaceEnd", "SurfaceCertificate", "SurfaceWitness", "SurfaceRing")
-MODULES = ('PathGapPeak', 'PathGapTerms', 'PathGapSize', 'PathGapScore', 'PathGapEnergy', 'PathGapSteps', 'PathGapLimit')
+MODULES = ('PathGapPeak', 'PathGapTerms', 'PathGapSize', 'PathGapScore', 'PathGapEnergy', 'PathGapSteps', 'PathGapLimit', 'PathGapEdge', 'PathGapScope', 'PathGapWidth', 'PathGapDiscrete', 'PathGapSignal', 'PathGapMaximum')
 
 
 def main():

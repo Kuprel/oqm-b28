@@ -26,6 +26,12 @@ Checking PathGapScore
 Checking PathGapEnergy
 Checking PathGapSteps
 Checking PathGapLimit
+Checking PathGapEdge
+Checking PathGapScope
+Checking PathGapWidth
+Checking PathGapDiscrete
+Checking PathGapSignal
+Checking PathGapMaximum
 'Theory.KitaevPauli.Ring.PathGap.profile_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theory.KitaevPauli.Ring.PathGap.power_id' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theory.KitaevPauli.Ring.PathGap.profile_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -79,7 +85,47 @@ Checking PathGapLimit
 'Theory.KitaevPauli.Ring.PathGap.Interval.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theory.KitaevPauli.Ring.PathGap.interval_iff_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Theory.KitaevPauli.Ring.PathGap.interval_iff_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
-Audited 53 statements.
+'Theory.KitaevPauli.Ring.PathGap.in_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.indices_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.last_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Selected.le_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Selected.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.leftEnd_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.FirstZero.tendsto_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.FirstZero.tendsto_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.zeros_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.zeros_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.points_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.points_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.points_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.FirstZero.cover_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.cover_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.zero_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.size_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.width_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Hole.le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.bridge_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.width_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.in_diffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.diffs_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.exists_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.StepGap.le_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.StepGap.hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Hole.indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.width_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.zeros_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.FirstZero.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.first_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.width_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Interval.no_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.interval_of_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.FirstZero.width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.width_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.Hole.positive_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.widest_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.PathGap.interval_iff_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 93 statements.
 Read 29 declarations from 1 project modules.
 Distinct constants 29. Unsafe or partial entries 0.
 Verified 29 declaration types in the replayed kernel environment.
@@ -192,4 +238,28 @@ Read 11 declarations from 1 project modules.
 Distinct constants 11. Unsafe or partial entries 0.
 Verified 11 declaration types in the replayed kernel environment.
 Kernel replay of PathGapLimit complete.
-Replayed 444 declarations across 28 modules.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PathGapEdge complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PathGapScope complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PathGapWidth complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PathGapDiscrete complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PathGapSignal complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PathGapMaximum complete.
+Replayed 503 declarations across 34 modules.
