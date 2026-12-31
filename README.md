@@ -25,6 +25,8 @@ The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three
 
 This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8.0). The existence of a single transition remains open.
 
+The [12-page paper on endpoint fractions](output/pdf/B28-endpoints.pdf) proves that a return to positive energy density would force some endpoint fractions to fall by a factor proportional to the ring size. It also proves two ranges of total count inequalities and includes the [Typst source](paper/B28-endpoints.typ).
+
 The [nine-page note on path counts](output/pdf/B28-paths.pdf) gives integer sequences converging to the first zero and to the width of the widest interval of positive density between zeros. It includes the finite walk, the proof of both limits, a table through 18 sites and links to Lean. The [Typst source](paper/B28-paths.typ) is included.
 
 The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero density from one spin and how to certify positive density from a finite sum of boundary responses. It includes the sign argument and links each theorem to its Lean proof. The [Typst source](paper/B28-spin.typ) is included.
