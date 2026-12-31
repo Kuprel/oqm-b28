@@ -1,0 +1,57 @@
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutPin complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of CutPinRing complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalMargin complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalSegment complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalCharge complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalAlgebra complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalEven complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalWindow complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalExistence complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalZero complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of InsetLocalRing complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of InsetOpen43 complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of OpenBracket43 complete.
+Base certified. Replayed 14 modules and 99 declaration types. No skipped entries. Checked 24 axiom lists.

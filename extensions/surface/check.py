@@ -22,7 +22,7 @@ STATEMENTS = [
     "ring_ceiling", "physical", "periodic_iff", "cut_iff", "positive_iff",
     "restored_bound", "sizes", "near_047", "near_046961",
 ]
-BASES = {"below": "SurfaceBelow"}
+BASES = {"below": "SurfaceBelow", "certified": "SurfaceWindow"}
 
 
 def verify(work, base=None, point=None):

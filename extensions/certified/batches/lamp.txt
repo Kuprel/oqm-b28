@@ -1,0 +1,196 @@
+-- begin module InsetLamp01Base
+import InsetLampTest
+import InsetMetal01Base
+import InsetMetalF01MP00000
+import InsetIronUnitL0BData
+import InsetIronUnitR0SData
+import InsetLampD01lamP00000
+import InsetLampD01lamP01680
+import InsetLampD01lamP03360
+import InsetLampD01lamP05040
+import InsetLampD01lamP06720
+import InsetLampD01lamP08400
+import InsetLampD01lamP10080
+import InsetLampD01muP00000
+import InsetLampD01muP01680
+import InsetLampD01pP00000
+import InsetLampD01pP01680
+import InsetLampD01pP03360
+import InsetLampD01pP05040
+import InsetLampD01pP06720
+import InsetLampD01pP08400
+import InsetLampD01pP10080
+import InsetLampD01zP00000
+import InsetLampD01zP01680
+import InsetLampD01zP03360
+import InsetLampD01cP00000
+import InsetLampD01cP01680
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Lights
+
+open Metal
+def D01lam : Guard.Rows := fun i => cond (Nat.ble i 5039) (cond (Nat.ble i 1679) (D01lamP00000 i) (cond (Nat.ble i 3359) (D01lamP01680 (Nat.sub i 1680)) (D01lamP03360 (Nat.sub i 3360)))) (cond (Nat.ble i 8399) (cond (Nat.ble i 6719) (D01lamP05040 (Nat.sub i 5040)) (D01lamP06720 (Nat.sub i 6720))) (cond (Nat.ble i 10079) (D01lamP08400 (Nat.sub i 8400)) (D01lamP10080 (Nat.sub i 10080))))
+def D01mu : Guard.Rows := fun i => cond (Nat.ble i 1679) (D01muP00000 i) (D01muP01680 (Nat.sub i 1680))
+def D01p : Guard.Rows := fun i => cond (Nat.ble i 5039) (cond (Nat.ble i 1679) (D01pP00000 i) (cond (Nat.ble i 3359) (D01pP01680 (Nat.sub i 1680)) (D01pP03360 (Nat.sub i 3360)))) (cond (Nat.ble i 8399) (cond (Nat.ble i 6719) (D01pP05040 (Nat.sub i 5040)) (D01pP06720 (Nat.sub i 6720))) (cond (Nat.ble i 10079) (D01pP08400 (Nat.sub i 8400)) (D01pP10080 (Nat.sub i 10080))))
+def D01z : Guard.Rows := fun i => cond (Nat.ble i 1679) (D01zP00000 i) (cond (Nat.ble i 3359) (D01zP01680 (Nat.sub i 1680)) (D01zP03360 (Nat.sub i 3360)))
+def D01c : Guard.Rows := fun i => cond (Nat.ble i 1679) (D01cP00000 i) (D01cP01680 (Nat.sub i 1680))
+
+def w01 : Lamp where
+  lam := D01lam
+  mu := D01mu
+  p := D01p
+  z := D01z
+  c := D01c
+  high := 1264886713294290659462891162532971659592583509624660138158908640368721219573597082
+  low := 97781315862882117654120
+
+end Theory.KitaevCut.Inset.Machine.Iron.Lights
+-- begin module InsetLamp00Base
+import InsetLampTest
+import InsetMetal00Base
+import InsetMetalF00MP00000
+import InsetIronUnitR0BData
+import InsetIronUnitL0SData
+import InsetLampD00lamP00000
+import InsetLampD00lamP01680
+import InsetLampD00lamP03360
+import InsetLampD00lamP05040
+import InsetLampD00lamP06720
+import InsetLampD00muP00000
+import InsetLampD00muP01680
+import InsetLampD00pP00000
+import InsetLampD00pP01680
+import InsetLampD00pP03360
+import InsetLampD00pP05040
+import InsetLampD00pP06720
+import InsetLampD00zP00000
+import InsetLampD00zP01680
+import InsetLampD00zP03360
+import InsetLampD00cP00000
+import InsetLampD00cP01680
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Lights
+
+open Metal
+def D00lam : Guard.Rows := fun i => cond (Nat.ble i 3359) (cond (Nat.ble i 1679) (D00lamP00000 i) (D00lamP01680 (Nat.sub i 1680))) (cond (Nat.ble i 5039) (D00lamP03360 (Nat.sub i 3360)) (cond (Nat.ble i 6719) (D00lamP05040 (Nat.sub i 5040)) (D00lamP06720 (Nat.sub i 6720))))
+def D00mu : Guard.Rows := fun i => cond (Nat.ble i 1679) (D00muP00000 i) (D00muP01680 (Nat.sub i 1680))
+def D00p : Guard.Rows := fun i => cond (Nat.ble i 3359) (cond (Nat.ble i 1679) (D00pP00000 i) (D00pP01680 (Nat.sub i 1680))) (cond (Nat.ble i 5039) (D00pP03360 (Nat.sub i 3360)) (cond (Nat.ble i 6719) (D00pP05040 (Nat.sub i 5040)) (D00pP06720 (Nat.sub i 6720))))
+def D00z : Guard.Rows := fun i => cond (Nat.ble i 1679) (D00zP00000 i) (cond (Nat.ble i 3359) (D00zP01680 (Nat.sub i 1680)) (D00zP03360 (Nat.sub i 3360)))
+def D00c : Guard.Rows := fun i => cond (Nat.ble i 1679) (D00cP00000 i) (D00cP01680 (Nat.sub i 1680))
+
+def w00 : Lamp where
+  lam := D00lam
+  mu := D00mu
+  p := D00p
+  z := D00z
+  c := D00c
+  high := 86006751861425173904307824916908028085599070312139546666410488696017457930528312116
+  low := 6005408672679732
+
+end Theory.KitaevCut.Inset.Machine.Iron.Lights
+-- begin module InsetLamp11Base
+import InsetLampTest
+import InsetMetal11Base
+import InsetMetalF11MP00000
+import InsetIronUnitL1BData
+import InsetIronUnitR1SData
+import InsetLampD11lamP00000
+import InsetLampD11lamP01680
+import InsetLampD11lamP03360
+import InsetLampD11lamP05040
+import InsetLampD11lamP06720
+import InsetLampD11lamP08400
+import InsetLampD11lamP10080
+import InsetLampD11muP00000
+import InsetLampD11muP01680
+import InsetLampD11pP00000
+import InsetLampD11pP01680
+import InsetLampD11pP03360
+import InsetLampD11pP05040
+import InsetLampD11pP06720
+import InsetLampD11pP08400
+import InsetLampD11pP10080
+import InsetLampD11zP00000
+import InsetLampD11zP01680
+import InsetLampD11zP03360
+import InsetLampD11cP00000
+import InsetLampD11cP01680
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Lights
+
+open Metal
+def D11lam : Guard.Rows := fun i => cond (Nat.ble i 5039) (cond (Nat.ble i 1679) (D11lamP00000 i) (cond (Nat.ble i 3359) (D11lamP01680 (Nat.sub i 1680)) (D11lamP03360 (Nat.sub i 3360)))) (cond (Nat.ble i 8399) (cond (Nat.ble i 6719) (D11lamP05040 (Nat.sub i 5040)) (D11lamP06720 (Nat.sub i 6720))) (cond (Nat.ble i 10079) (D11lamP08400 (Nat.sub i 8400)) (D11lamP10080 (Nat.sub i 10080))))
+def D11mu : Guard.Rows := fun i => cond (Nat.ble i 1679) (D11muP00000 i) (D11muP01680 (Nat.sub i 1680))
+def D11p : Guard.Rows := fun i => cond (Nat.ble i 5039) (cond (Nat.ble i 1679) (D11pP00000 i) (cond (Nat.ble i 3359) (D11pP01680 (Nat.sub i 1680)) (D11pP03360 (Nat.sub i 3360)))) (cond (Nat.ble i 8399) (cond (Nat.ble i 6719) (D11pP05040 (Nat.sub i 5040)) (D11pP06720 (Nat.sub i 6720))) (cond (Nat.ble i 10079) (D11pP08400 (Nat.sub i 8400)) (D11pP10080 (Nat.sub i 10080))))
+def D11z : Guard.Rows := fun i => cond (Nat.ble i 1679) (D11zP00000 i) (cond (Nat.ble i 3359) (D11zP01680 (Nat.sub i 1680)) (D11zP03360 (Nat.sub i 3360)))
+def D11c : Guard.Rows := fun i => cond (Nat.ble i 1679) (D11cP00000 i) (D11cP01680 (Nat.sub i 1680))
+
+def w11 : Lamp where
+  lam := D11lam
+  mu := D11mu
+  p := D11p
+  z := D11z
+  c := D11c
+  high := 1264886713295153167131656842063429460486101397039695950379426431285523065372754842
+  low := 97781315862882117654120
+
+end Theory.KitaevCut.Inset.Machine.Iron.Lights
+-- begin module InsetLamp10Base
+import InsetLampTest
+import InsetMetal10Base
+import InsetMetalF10MP00000
+import InsetIronUnitR1BData
+import InsetIronUnitL1SData
+import InsetLampD10lamP00000
+import InsetLampD10lamP01680
+import InsetLampD10lamP03360
+import InsetLampD10lamP05040
+import InsetLampD10lamP06720
+import InsetLampD10muP00000
+import InsetLampD10muP01680
+import InsetLampD10pP00000
+import InsetLampD10pP01680
+import InsetLampD10pP03360
+import InsetLampD10pP05040
+import InsetLampD10pP06720
+import InsetLampD10zP00000
+import InsetLampD10zP01680
+import InsetLampD10zP03360
+import InsetLampD10cP00000
+import InsetLampD10cP01680
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Lights
+
+open Metal
+def D10lam : Guard.Rows := fun i => cond (Nat.ble i 3359) (cond (Nat.ble i 1679) (D10lamP00000 i) (D10lamP01680 (Nat.sub i 1680))) (cond (Nat.ble i 5039) (D10lamP03360 (Nat.sub i 3360)) (cond (Nat.ble i 6719) (D10lamP05040 (Nat.sub i 5040)) (D10lamP06720 (Nat.sub i 6720))))
+def D10mu : Guard.Rows := fun i => cond (Nat.ble i 1679) (D10muP00000 i) (D10muP01680 (Nat.sub i 1680))
+def D10p : Guard.Rows := fun i => cond (Nat.ble i 3359) (cond (Nat.ble i 1679) (D10pP00000 i) (D10pP01680 (Nat.sub i 1680))) (cond (Nat.ble i 5039) (D10pP03360 (Nat.sub i 3360)) (cond (Nat.ble i 6719) (D10pP05040 (Nat.sub i 5040)) (D10pP06720 (Nat.sub i 6720))))
+def D10z : Guard.Rows := fun i => cond (Nat.ble i 1679) (D10zP00000 i) (cond (Nat.ble i 3359) (D10zP01680 (Nat.sub i 1680)) (D10zP03360 (Nat.sub i 3360)))
+def D10c : Guard.Rows := fun i => cond (Nat.ble i 1679) (D10cP00000 i) (D10cP01680 (Nat.sub i 1680))
+
+def w10 : Lamp where
+  lam := D10lam
+  mu := D10mu
+  p := D10p
+  z := D10z
+  c := D10c
+  high := 85991934092505582727225693353925072466244715143515862457715169557538187676349844276
+  low := 6005408672679732
+
+end Theory.KitaevCut.Inset.Machine.Iron.Lights

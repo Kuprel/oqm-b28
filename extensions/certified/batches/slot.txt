@@ -1,0 +1,44 @@
+-- begin module InsetSlotData0
+import InsetMetalReader
+import InsetSlotPlan
+import InsetLightInput0
+import InsetShellInput0
+import InsetGuardJoin
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Plans
+
+def plan0 : Slot.Plan where
+  free := metalRows% "tiles/0free.bin" size 8 count 525
+  den := metalRows% "tiles/0den.bin" size 48 count 2964
+  times := metalRows% "tiles/0times.bin" size 48 count 2964
+  radius := metalRows% "tiles/0radius.bin" size 48 count 2964
+  terms := metalRows% "tiles/0terms.bin" size 1112 count 2964
+  proof := metalRows% "tiles/0proof.bin" size 2112 count 2964
+  image := metalRows% "tiles/0image.bin" size 37800 count 2964
+end Theory.KitaevCut.Inset.Machine.Iron.Plans
+-- begin module InsetSlotData1
+import InsetMetalReader
+import InsetSlotPlan
+import InsetLightInput1
+import InsetShellInput1
+import InsetGuardJoin
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Plans
+
+def plan1 : Slot.Plan where
+  free := metalRows% "tiles/1free.bin" size 8 count 525
+  den := metalRows% "tiles/1den.bin" size 48 count 2964
+  times := metalRows% "tiles/1times.bin" size 48 count 2964
+  radius := metalRows% "tiles/1radius.bin" size 48 count 2964
+  terms := metalRows% "tiles/1terms.bin" size 1112 count 2964
+  proof := metalRows% "tiles/1proof.bin" size 2112 count 2964
+  image := metalRows% "tiles/1image.bin" size 37800 count 2964
+end Theory.KitaevCut.Inset.Machine.Iron.Plans

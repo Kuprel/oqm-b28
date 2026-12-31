@@ -106,7 +106,7 @@ def verify(base, point, work, bracket):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--base", choices=[k for k in PROOFS if (ROOT / "extensions" / k).is_dir()], required=True)
+    ap.add_argument("--base", choices=PROOFS, required=True)
     ap.add_argument("--work", type=Path, required=True, help="Completed point proof work directory")
     ap.add_argument("--bracket", action="store_true", help="Include the lower bound from RiseTotal")
     ap.add_argument("--out", type=Path, help="Keep this run in a new directory")

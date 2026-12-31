@@ -25,7 +25,7 @@ STATEMENTS = [
     "variational_aux", "variational", "optimized", "tighter", "criterion", "one_ring",
     "rational", "total", "sizes", "near_047", "near_046961",
 ]
-BASES = {"below": "ClosureBelow"}
+BASES = {"below": "ClosureBelow", "certified": "ClosureWindow"}
 
 
 def verify(work, base=None, point=None):

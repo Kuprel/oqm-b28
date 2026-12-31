@@ -1,0 +1,80 @@
+-- begin module InsetArchL0Base
+import InsetArchTest
+import InsetHubReadyL0
+import InsetIronUnitL0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archL0 : Arch :=
+  ⟨aL0,Light.z0,lowL0,fL0,rGL0,unitL0S,bL0,26,26,30637⟩
+
+theorem suppliedL0 : archL0.Ready := factsL0
+theorem capL0 : archL0.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR0Base
+import InsetArchTest
+import InsetHubReadyR0
+import InsetIronUnitR0BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archR0 : Arch :=
+  ⟨aR0,Low.delta,lowR0,fR0,rGR0,unitR0S,bR0,38,0,30637⟩
+
+theorem suppliedR0 : archR0.Ready := factsR0
+theorem capR0 : archR0.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchL1Base
+import InsetArchTest
+import InsetHubReadyL1
+import InsetIronUnitL1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archL1 : Arch :=
+  ⟨aL1,Light.z1,lowL1,fL1,rGL1,unitL1S,bL1,26,26,29743⟩
+
+theorem suppliedL1 : archL1.Ready := factsL1
+theorem capL1 : archL1.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetArchR1Base
+import InsetArchTest
+import InsetHubReadyR1
+import InsetIronUnitR1BData
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Flows Tables
+
+noncomputable def archR1 : Arch :=
+  ⟨aR1,Low.delta,lowR1,fR1,rGR1,unitR1S,bR1,38,0,29743⟩
+
+theorem suppliedR1 : archR1.Ready := factsR1
+theorem capR1 : archR1.secure = true := by decide +kernel
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

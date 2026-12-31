@@ -1,0 +1,62 @@
+-- begin module InsetMistReal0
+import InsetGlowActual0
+import InsetMistCentral
+import InsetBeamEven0
+import InsetMist0Pass
+import InsetMistL0Pass
+import InsetMistR0Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Ends Ends.Line Setting
+
+private theorem rightCap0 :
+    KitaevCheck.every (Metal.clipped 38 (2^226) lowR0.Y) 38 = true := by decide +kernel
+
+theorem images0 : cfg0.Images (Frame.ord 525) mist0 plan0.triples :=
+  known0.images (T := plan0.triples) (s := Frame.ord 525) mistChecked0
+    suppliedR0.low.weight (cap_four (p := Frame.ord 38) (q := Frame.ord 38)
+      (A := lowR0.Y) (KitaevCheck.every_eq.mp rightCap0)) suppliedL0.E pass0.root yx0 coreX0 even0
+
+theorem middle0 :
+    Near (Frame.ord 525) (Frame.ord 525) (net mist0 wingL0 wingR0 525) scale
+      (cfg0.sheet.middle plan0.triples) (1/2^77) :=
+  images0.middle wingCheckedL0 wingCheckedR0 suppliedL0.unpack suppliedR0.unpack
+    zLeft0 zRight0
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields
+-- begin module InsetMistReal1
+import InsetGlowActual1
+import InsetMistCentral
+import InsetBeamEven1
+import InsetMist1Pass
+import InsetMistL1Pass
+import InsetMistR1Pass
+
+set_option autoImplicit false
+set_option maxRecDepth 120000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 4096
+namespace Theory.KitaevCut.Inset.Machine.Iron.Fields
+
+open Matrix Plans Flows Ends Ends.Line Setting
+
+private theorem rightCap1 :
+    KitaevCheck.every (Metal.clipped 38 (2^226) lowR1.Y) 38 = true := by decide +kernel
+
+theorem images1 : cfg1.Images (Frame.ord 525) mist1 plan1.triples :=
+  known1.images (T := plan1.triples) (s := Frame.ord 525) mistChecked1
+    suppliedR1.low.weight (cap_four (p := Frame.ord 38) (q := Frame.ord 38)
+      (A := lowR1.Y) (KitaevCheck.every_eq.mp rightCap1)) suppliedL1.E pass1.root yx1 coreX1 even1
+
+theorem middle1 :
+    Near (Frame.ord 525) (Frame.ord 525) (net mist1 wingL1 wingR1 525) scale
+      (cfg1.sheet.middle plan1.triples) (1/2^77) :=
+  images1.middle wingCheckedL1 wingCheckedR1 suppliedL1.unpack suppliedR1.unpack
+    zLeft1 zRight1
+
+end Theory.KitaevCut.Inset.Machine.Iron.Fields

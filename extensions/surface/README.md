@@ -30,7 +30,7 @@ The [end calculations](SurfaceEnd.lean) give these terms. Each difference is a s
 
 If $2C_N>h^2$, the right side has strictly positive lower bound $2C_N-h^2$. Dividing $A$ and $B$ by this number gives the [local witness for positive density](../../Kitaev/Witness.lean). Thus at zero density, $C_N\le h^2/2$. The [ring comparison](../../Kitaev/SpinEstimate.lean) yields $E_N\le C_N+h^2/2\le h^2$. Conversely, dividing by $N$ and passing to the limit proves zero density.
 
-## The submitted coupling
+## The two explicit couplings
 
 On the interior of the parameter interval, the [finite energy](../../Kitaev/FiniteEnergy.lean) is strictly positive. The total energy and the energy per site therefore obey
 $$
@@ -42,15 +42,16 @@ at any interior zero. These estimates improve the [boundary interpolation test](
 | Certified zero | Total energy for $N\ge3$ | Energy per site for $N\ge503$ | Lean statement |
 |---|---:|---:|---|
 | $50000/106383$ | $<0.220899912$ | $<0.000439165$ | [Submitted point](SurfaceBelow.lean) |
+| $100000/212943$ | $<0.220533$ | $<0.000438436$ | [Sharper point](SurfaceWindow.lean) |
 
-The [source for the size estimates](SurfaceSizes.lean) checks the decimal comparisons using exact arithmetic.
+The [source for the size estimates](SurfaceSizes.lean) checks the decimal comparisons using exact arithmetic. The two instances use the same theorem names and must be compiled separately.
 
 ## Verification
 
 From the B28 root, first [build the pinned library](../../README.md#verify-the-proofs). The general proof needs no numerical witnesses.
 
 ~~~sh
-nice -n 19 lake env python3 -B extensions/surface/check.py
+nice -n 10 lake env python3 -B extensions/surface/check.py
 ~~~
 
 For an explicit coupling, run the corresponding point proof with a retained work directory and supply that directory to the second command. Reuse previously compiled objects only from a trusted local run.
@@ -58,8 +59,11 @@ For an explicit coupling, run the corresponding point proof with a retained work
 ~~~sh
 base=below
 work=$(mktemp -d)
-nice -n 19 lake env python3 -B "extensions/$base/check.py" --work "$work"
-nice -n 19 lake env python3 -B extensions/surface/check.py --base "$base" --work "$work"
+nice -n 10 lake env python3 -B "extensions/$base/check.py" --work "$work"
+nice -n 10 lake env python3 -B extensions/surface/check.py --base "$base" --work "$work"
 ~~~
 
+For the [sharper point](../certified/README.md) use `base=certified` in a separate run. See the [kernel replay](records/certified/replay.log) and [axiom checks](records/certified/axioms.txt).
+
 The general proof replays 82 declaration types in seven modules with zero skipped entries. All 20 audited statements use only `propext`, `Classical.choice` and `Quot.sound`. The [submitted point replay](records/below/replay.log) adds three theorems to the general proof. The corresponding [axiom checks](records/below/axioms.txt) have the same dependencies.
+

@@ -1,25 +1,26 @@
-# The first zero lies below 0.47 in the supersymmetric Kitaev chain
+# The first zero lies below 0.46961 in the supersymmetric Kitaev chain
 
-**Brett Kuprel** · Stanford University · Version 1.8.0 · 30 December 2026
+**Brett Kuprel** · Stanford University · Research branch · 31 December 2026
 
-[Research note](output/pdf/B28-below.pdf) · [Periodic ground energies in Lean](extensions/below/B28Quantitative.lean) · [Proof guide](extensions/below/README.md) · [Verification](verification/README.md) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
+[Strict bounds in Lean](extensions/neighborhood/OpenBracket43.lean) · [Proof at the rational endpoint](extensions/certified/README.md) · [Verification](#verify-the-proofs) · [Earlier research note](output/pdf/B28-below.pdf) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
 
-Let $E_N(\alpha)$ be the ground energy of the periodic interacting Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Let $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. The [two-sided theorem](extensions/below/InsetRidgeBracket.lean) gives
+Let $E_N(\alpha)$ denote the ground energy of the periodic interacting Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Let $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. The [strict bracket theorem](extensions/neighborhood/OpenBracket43.lean) gives
 
 $$
-0.460135 < p \le \frac{50000}{106383}=\frac{47}{100}-\frac{1}{10638300}<0.47.
+0.460135 < p < \frac{100000}{212943}=0.4696092381529329\ldots < 0.46961.
 $$
 
-At $u=50000/106383$ the earlier estimate was $0\le e(u)<1.95\cdot10^{-22}$. We now prove **$e(u)=0$**. This answers the quantitative question in B28. Whether $e$ vanishes everywhere from its first zero to $1/2$ remains open. The argument uses no assumption about the number of transitions.
+At $u=100000/212943$ the limiting density vanishes. A [perturbation argument](extensions/neighborhood/README.md) proves the same for all couplings in some neighborhood of $u$. Whether the density vanishes on the entire interval $[p,1/2]$ remains open.
 
 | Statement | Lean proof |
 | --- | --- |
-| A least zero exists and is below $0.47$ in the periodic model. | [`Theory.B28.quantitative`](extensions/below/B28Quantitative.lean) |
-| For each ring of $N\ge3$ sites, $0<E_N(u)<0.665$. Its energy per site tends to zero. | [`finite_ring` and `ring_at_point`](extensions/below/B28Quantitative.lean) |
-| At $\varepsilon=1/u-2=0.12766$, the cut has negative signed ground eigenvalue and nonzero determinant at **every** length, including 503 sites. | [`all_lengths` and `from_503_sites`](extensions/below/proof/conclusion/InsetWaveResult.lean) |
-| The largest positive cut root exceeds $0.12766$ at every length. | [`root_bounds`](extensions/below/proof/conclusion/InsetWaveResult.lean) |
+| A first zero $p$ exists in the periodic model. Below $p$ the density is strictly positive. | [Periodic formulation](extensions/neighborhood/OpenBracket43.lean) |
+| At $p$ and $u$, $0<E_N<0.152468363$ for every $N\ge4$. At $u$, $E_N/N<0.000303118018$ whenever $N\ge503$. | [Joint boundary estimate](extensions/interference/CrossWindow.lean) |
+| At $\varepsilon=1/u-2=0.12943$, the signed cut ground value is negative and the determinant is nonzero at every length. The largest positive cut root exceeds $0.12943$ at every length. | [Cut theorems](extensions/certified/proof/conclusion/InsetWaveResult.lean) |
 
-The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three concluding modules](extensions/below/records/replay.log) cover the results above. The original preprint's uniform gap bound continues to apply on $[500/1031,1/2]$.
+The [point verification](extensions/certified/records/full.log) covers 3,303 modules and the separate bracket proof. It checks 87,908 declaration types with [23 axiom lists](extensions/certified/records/axioms.txt). The [strict bracket](extensions/neighborhood/records/certified/replay.log) and [sharper bounds for finite rings](extensions/interference/records/certified/replay.log) have their own checks.
+
+The [submission to OQM](https://github.com/jpbruneton/open_quantum_problems/issues/242) used the [earlier bound](extensions/below/README.md) $p\le50000/106383<0.47$. This branch strengthens that result. The original preprint's uniform gap bound continues to apply on $[500/1031,1/2]$.
 
 ## Progress on the single-transition question
 
@@ -42,9 +43,9 @@ The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero
 * [Paths with one occupied site at each end](extensions/returns/README.md) give an exact recurrence for the free path counts. [Lean proves](extensions/returns/ReturnStrict.lean) the first four adjacent comparisons at every ring size and every length, including strict inequalities at indices 1, 2 and 3 when those indices occur.
 * The [last selected index and largest gap](extensions/pathgap/README.md) in a table of path counts give two limits. They recover $p$ and the width of the widest possible return to positive density between zeros. The latter limit exists unconditionally. Lean proves that a single transition is equivalent to a largest gap of $o(N^2)$. The [largest gap](extensions/pathgap/records/selected.log) equals one through 21 sites.
 * A [path count on the ring](extensions/survival/README.md) detects zero density using one polynomial inequality per size. A single change of coefficient sign at arbitrarily large sizes would [prove a single transition](extensions/survival/SurvivalCrossing.lean). [Integer checks](extensions/survival/records/counts.log) verify the sign pattern through 20 sites.
-* The [neighborhood theorem](extensions/neighborhood/README.md) proves zero density on an open interval about the certified point. It makes the upper bound [strict](extensions/neighborhood/OpenBracket635.lean), giving $0.460135<p<50000/106383$.
+* The [neighborhood theorem](extensions/neighborhood/README.md) makes both upper estimates strict. It applies at [the sharper point](extensions/neighborhood/InsetOpen43.lean) and at [the point submitted to OQM](extensions/neighborhood/InsetOpen635.lean).
 * The [one-pin criterion](extensions/splice/README.md) detects positive density from a single cut whose least squared charge reaches $1/2$. The [comparison theorem](extensions/splice/SpliceInterval.lean) reduces the interval question to a bound on ratios of ground-state amplitudes at two couplings. The comparison must hold uniformly in the length.
-* A [finite-ring test](extensions/surface/README.md) and [two trial states](extensions/closure/README.md) bound the total periodic energy at every zero. Using [both trials together](extensions/interference/README.md) gives $E_N<0.1529962621$ for $N\ge4$ at $p$ and at $50000/106383$. At the latter coupling, [the energy per site](extensions/interference/CrossBelow.lean) is below $0.0003041675191$ for $N\ge503$.
+* A [finite-ring test](extensions/surface/README.md) and [two trial states](extensions/closure/README.md) bound the total periodic energy at every zero. The [joint trial](extensions/interference/README.md) improves the bound for all $N\ge4$ in the transition window.
 * The [positive-root test](extensions/localize/README.md) gives a sufficient condition for the signed cut determinant to have exactly one positive root. Lean verifies the criterion. [Integer calculations](extensions/localize/roots.log) check it through 30 free bits (31 sites), extending the [exact determinant calculation](extensions/krylov/README.md) through 16 bits.
 * If a second transition exists, [a whole interval of couplings](extensions/descent/README.md) must have negative energy response on every sufficiently long cut, even for nearly minimizing trial vectors. [The resulting test](extensions/descent/FallTest.lean) only asks for trials at rational couplings and allows a different sequence of lengths for each coupling and tolerance. [A sharper test](extensions/relative/README.md) allows the response to be negative by any fixed multiple of the trial energy. A [sufficient matrix inequality](extensions/relative/RelativeCone.lean) reduces the check at one length to a linear feasibility problem.
 * [The first bond](extensions/boundary/README.md) detects zero bulk energy through a local expectation in the one-pin ground state. The [finite error estimate](extensions/boundary/BoundaryGrid.lean) is independent of the starting length. A single transition is [equivalent to a comparison](extensions/boundary/BoundaryLocal.lean) of that bond at two arbitrarily close rational couplings. The comparison at unbounded lengths remains open.
@@ -64,7 +65,7 @@ The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero
 
 ## Reading the proof
 
-- **The new upper bound** comes from an exact solution of a nonlinear equation for trial amplitudes. One series supplies states at all lengths. The [proof guide](extensions/below/README.md) explains how Lean verifies the residual, the two inverse bounds and the convergence argument. A [second calculation](extensions/strict/README.md) uses the same starting series with different radii and separate numerical checks.
+- **The new upper bound** comes from solving a nonlinear equation for the amplitudes of trial states. A single series supplies states at every length. The [point proof](extensions/certified/README.md) gives the residual, two inverse estimates and the convergence argument. The [perturbation proof](extensions/neighborhood/README.md) uses the strict slack in the estimates to move the endpoint.
 - **The lower bound** starts with the [previous witness](checks/spin/README.md). A new [boundary correction](extensions/floor/README.md) extends it through $0.46013$. A [second witness](extensions/rise/RiseTotal.lean) covers the remaining interval. The [inequality in two couplings](Kitaev/Modulus.lean) gives the strict margin.
 - **The earlier zero interval** uses the [least positive determinant root](Kitaev/Cut/Roots.lean) of a signed cut operator on $n$ free bits. At every size the first root is strictly greater than $49/500$. The proof [joins the estimates over consecutive intervals](verification/README.md#zero-density-at-all-lengths) and passes to the limit in $n$.
 - **Possible returns to positive density** are constrained by variational estimates. Set $S(x)=\sqrt{2e(x)}$. If $S(x)\ge687/400000$ after a zero, then $x\ge0.460135(1+687/400000)$. The first fifteen [trial points](extensions/envelope/README.md) successively force $x$ to the right until it lies in the interval where the density vanishes. In particular $e(x)<1.474903125\cdot10^{-6}$ throughout $[p,1/2]$ by the [earlier theorem](extensions/results/B28Bounds.lean).
@@ -74,25 +75,29 @@ The [determinant criterion](extensions/roots/README.md) identifies the first zer
 
 ## Verify the proofs
 
-This branch fixes a collision between two generated Lean module names on case-insensitive file systems. It also reads UTF-8 source files consistently across platforms. The [source tests](extensions/below/test_sources.py) cover name collisions, CRLF line endings and detection of modified inputs. Start a fresh work directory when switching from the tagged release.
-
-Use the pinned Lean 4.38.0-rc2 and [Mathlib revision](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). From the project root on Linux, these three quick checks need only the usual hash utility and Python 3.11 or newer.
+Use the pinned Lean 4.38.0-rc2 and [Mathlib revision](https://github.com/leanprover-community/mathlib4/tree/3b556f815b813d7d43e156c4ffc2c07abb413ce0). From the project root on Linux, these quick checks need a SHA-256 utility and Python 3.11 or newer.
 
 ~~~sh
 sha256sum --check --quiet verification/sources.sha256
-python3 -B extensions/below/quick.py
-python3 -B extensions/below/check.py --sources-only
+python3 -B extensions/certified/quick.py
+python3 -B extensions/certified/check.py --sources-only
 ~~~
 
-To rebuild the new upper bound, use Elan, Git and a Python environment with NumPy and python-flint. Allow ample RAM, disk space and CPU time. The full check can take days on one worker.
+For the full result, use Elan, Git and a Python environment with NumPy and python-flint. Allow ample RAM, disk space and CPU time. The full check can take days on one worker. The [proof guide](extensions/certified/README.md#reproduce-the-proof) describes the intermediate checks. Use a fresh work directory for each certificate.
 
 ~~~sh
 lake exe cache get
-LEAN_NUM_THREADS=1 nice -n 19 lake build Kitaev
-nice -n 19 lake env python3 -B extensions/below/check.py --jobs 1
+LEAN_NUM_THREADS=1 nice -n 10 lake build Kitaev
+nice -n 10 lake env python3 -B checks/theorem1.py --jobs 1
+nice -n 10 lake env python3 -B extensions/floor/check.py --jobs 1
+nice -n 10 lake env python3 -B extensions/rise/check.py --jobs 1
+work=$(mktemp -d)
+nice -n 10 lake env python3 -B extensions/certified/check.py --work "$work" --jobs 1 --bracket
+nice -n 10 lake env python3 -B extensions/neighborhood/check.py --base certified --work "$work" --bracket
+nice -n 10 lake env python3 -B extensions/interference/check.py --base certified --work "$work"
 ~~~
 
-The [proof guide](extensions/below/README.md#reproduce-the-proof) includes the joint check with the lower bound. The [verification guide](verification/README.md) lists the non-Lean checks and the separate driver for the previous [six-page note](output/pdf/B28-lean.pdf). The earlier results and their verification records remain available below.
+The [earlier proof](extensions/below/README.md#reproduce-the-proof) remains available. Both verifiers use distinct module names on case-insensitive file systems and generate UTF-8 sources with LF line endings. The [source tests](extensions/below/test_sources.py) cover name collisions, CRLF line endings and detection of modified inputs. See the [verification guide](verification/README.md) for the earlier numerical checks.
 
 ## Original preprint
 

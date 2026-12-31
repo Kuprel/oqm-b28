@@ -67,18 +67,21 @@ Take $t=hl/(A+\sqrt{A^2+2h^2l^2})$ to obtain $J(h)$. The denominator is strictly
 
 ## Exact rational comparisons
 
-Using $t=0.27259595$ gives a convex quadratic in $h$ after clearing a positive denominator. Checking its two endpoint values proves the same estimate at every zero up to the indicated coupling, including the first zero. Lean verifies the [interpolation and arithmetic](CrossSizes.lean) over the reals with exact rational constants. The total energy is strictly positive at these couplings for every finite size considered here.
+Using $t=0.27259595$ in the first row and $t=0.27326745$ in the second gives a convex quadratic in $h$ after clearing a positive denominator. Checking its two endpoint values proves the same estimate at every zero up to the indicated coupling, including the first zero. Lean verifies the [interpolation and arithmetic](CrossSizes.lean) over the reals with exact rational constants. The total energy is strictly positive at these couplings for every finite size considered here.
 
 | Zero of the density | Total energy for $N\ge4$ | Energy per site for $N\ge503$ | Lean statement |
 |---|---:|---:|---|
 | $50000/106383$ | $<0.1529962621$ | $<0.0003041675191$ | [Submitted coupling](CrossBelow.lean) |
+| $100000/212943$ | $<0.152468363$ | $<0.000303118018$ | [Sharper point](CrossWindow.lean) |
+
+The two instances use the same theorem names and must be compiled separately.
 
 ## Verification
 
 From the B28 root, first [build the pinned library](../../README.md#verify-the-proofs). The general proof includes the six required [surface modules](../surface/README.md) and the eight [earlier trial modules](../closure/README.md). It needs no numerical witnesses.
 
 ~~~sh
-nice -n 19 lake env python3 -B extensions/interference/check.py
+nice -n 10 lake env python3 -B extensions/interference/check.py
 ~~~
 
 For an explicit coupling, run the corresponding point proof with a retained work directory and supply that directory to the second command. Reuse previously compiled objects only from a trusted local run.
@@ -86,8 +89,11 @@ For an explicit coupling, run the corresponding point proof with a retained work
 ~~~sh
 base=below
 work=$(mktemp -d)
-nice -n 19 lake env python3 -B "extensions/$base/check.py" --work "$work"
-nice -n 19 lake env python3 -B extensions/interference/check.py --base "$base" --work "$work"
+nice -n 10 lake env python3 -B "extensions/$base/check.py" --work "$work"
+nice -n 10 lake env python3 -B extensions/interference/check.py --base "$base" --work "$work"
 ~~~
 
+For the [sharper point](../certified/README.md) use `base=certified` in a separate run. See the [kernel replay](records/certified/replay.log) and [axiom checks](records/certified/axioms.txt).
+
 The general proof replays 248 declaration types in 25 modules with zero skipped entries. All 30 audited statements use only `propext`, `Classical.choice` and `Quot.sound`. The [submitted point replay](records/below/replay.log) adds three theorems to the general proof. The corresponding [axiom checks](records/below/axioms.txt) have the same dependencies.
+

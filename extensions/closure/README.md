@@ -58,13 +58,16 @@ Choosing $t=9/20$ already gives $481 E\le \alpha(742\alpha-180)$. The [numerical
 | Certified zero | Total energy for $N\ge3$ | Energy per site for $N\ge503$ | Lean statement |
 |---|---:|---:|---|
 | $50000/106383$ | $<0.16488098$ | $<0.00032779519$ | [Submitted point](ClosureBelow.lean) |
+| $100000/212943$ | $<0.164460919$ | $<0.00032696008$ | [Sharper point](ClosureWindow.lean) |
+
+The two instances use the same theorem names and must be compiled separately.
 
 ## Verification
 
 From the B28 root, first [build the pinned library](../../README.md#verify-the-proofs). The general proof includes the six required [surface modules](../surface/README.md) and needs no numerical witnesses.
 
 ~~~sh
-nice -n 19 lake env python3 -B extensions/closure/check.py
+nice -n 10 lake env python3 -B extensions/closure/check.py
 ~~~
 
 For an explicit coupling, run the corresponding point proof with a retained work directory and supply that directory to the second command. Reuse previously compiled objects only from a trusted local run.
@@ -72,8 +75,11 @@ For an explicit coupling, run the corresponding point proof with a retained work
 ~~~sh
 base=below
 work=$(mktemp -d)
-nice -n 19 lake env python3 -B "extensions/$base/check.py" --work "$work"
-nice -n 19 lake env python3 -B extensions/closure/check.py --base "$base" --work "$work"
+nice -n 10 lake env python3 -B "extensions/$base/check.py" --work "$work"
+nice -n 10 lake env python3 -B extensions/closure/check.py --base "$base" --work "$work"
 ~~~
 
+For the [sharper point](../certified/README.md) use `base=certified` in a separate run. See the [kernel replay](records/certified/replay.log) and [axiom checks](records/certified/axioms.txt).
+
 The general proof replays 159 declaration types in fourteen modules with zero skipped entries. All 28 audited statements use only `propext`, `Classical.choice` and `Quot.sound`. The [submitted point replay](records/below/replay.log) adds three theorems to the general proof. The corresponding [axiom checks](records/below/axioms.txt) have the same dependencies.
+
