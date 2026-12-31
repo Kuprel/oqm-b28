@@ -1,0 +1,7 @@
+N=3 length=9 balance_coefficients=63 matched_terminal_row=1
+N=4 length=16 balance_coefficients=168 matched_terminal_row=1
+N=5 length=25 balance_coefficients=375 matched_terminal_row=1
+N=6 length=36 balance_coefficients=738 matched_terminal_row=1
+N=7 length=49 balance_coefficients=1323 matched_terminal_row=1
+N=8 length=64 balance_coefficients=2208 matched_terminal_row=1
+N=9 length=81 balance_coefficients=3483 matched_terminal_row=1
