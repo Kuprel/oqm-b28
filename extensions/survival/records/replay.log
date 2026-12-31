@@ -1,0 +1,132 @@
+Checking SurvivalMass
+Checking SurvivalWalk
+Checking SurvivalState
+Checking SurvivalBounds
+Checking SurvivalCount
+Checking SurvivalOrder
+Checking SurvivalLimit
+Checking SurvivalWindow
+Checking SurvivalThreshold
+Checking SurvivalCrossing
+'Theory.KitaevPauli.Ring.Survival.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.mass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.entries_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.super_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.turn_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.turn_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.kernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.kernel_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.kernel_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.parameter_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.parameter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.positive_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.idle_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.jump_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.factor_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.root_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.root_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.mass_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.count_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.advance_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.table_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.advance_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.value_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.table_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.polynomial_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.shift_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.difference_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Adjacent.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Adjacent.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Adjacent.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.order_of_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Adjacent.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Along.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.IntegerComparison.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.single_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.root_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.pass_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.pass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.zero_of_often' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.zero_iff_often' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.zero_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.zero_iff_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.positive_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.single_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.threshold_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Crossing.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Crossing.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.Crossing.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Survival.single_of_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 60 statements.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of RingCharacter complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of RingTransform complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of RingCommutation complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of RingWeight complete.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of RingComparison complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalMass complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalWalk complete.
+Read 25 declarations from 1 project modules.
+Distinct constants 25. Unsafe or partial entries 0.
+Verified 25 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalState complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalBounds complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalCount complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalOrder complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalLimit complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalWindow complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalThreshold complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of SurvivalCrossing complete.
+Replayed 267 declarations across 15 modules.
