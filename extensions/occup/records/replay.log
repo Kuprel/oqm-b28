@@ -1,0 +1,137 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OccupHead
+Checking OccupRows
+Checking OccupSplit
+Checking OccupSector
+Checking OccupMargin
+Checking OccupMarked
+Checking OccupTest
+'Theory.KitaevCut.Occup.gap_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.split_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.norm_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.gap_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.gap_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.charge_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.charge_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.charge_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.charge_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.charge_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.in_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.alternating_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.base_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.base_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.slope_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.sector_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.sector_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.sector_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.sector_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.sector_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.subtotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.pairs_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.exact_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.bad_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.after_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.after_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.after_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.margin_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.margin_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.negative_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.after_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.balance_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.cost_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.root_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.single_of_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Occup.single_of_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 40 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of OccupHead complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of OccupRows complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of OccupSplit complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of OccupSector complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of OccupMargin complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of OccupMarked complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of OccupTest complete.
+Replayed 183 declarations across 19 modules.
