@@ -1,0 +1,15 @@
+N=3 length=9 strict=1 split=9 selected=10 last=9 max_gap=1 last_mod_1000000007=73539576
+N=4 length=16 strict=1 split=16 selected=17 last=16 max_gap=1 last_mod_1000000007=495183373
+N=5 length=25 strict=1 split=25 selected=25 last=24 max_gap=1 last_mod_1000000007=622859570
+N=6 length=36 strict=1 split=34 selected=34 last=33 max_gap=1 last_mod_1000000007=25128499
+N=7 length=49 strict=1 split=46 selected=45 last=44 max_gap=1 last_mod_1000000007=526507460
+N=8 length=64 strict=1 split=58 selected=57 last=56 max_gap=1 last_mod_1000000007=140667011
+N=9 length=81 strict=1 split=71 selected=70 last=69 max_gap=1 last_mod_1000000007=171793987
+N=10 length=100 strict=1 split=86 selected=84 last=83 max_gap=1 last_mod_1000000007=228762152
+N=11 length=121 strict=1 split=102 selected=100 last=99 max_gap=1 last_mod_1000000007=350661953
+N=12 length=144 strict=1 split=118 selected=116 last=115 max_gap=1 last_mod_1000000007=787059211
+N=13 length=169 strict=1 split=136 selected=134 last=133 max_gap=1 last_mod_1000000007=718606821
+N=14 length=196 strict=1 split=155 selected=152 last=151 max_gap=1 last_mod_1000000007=665784625
+N=15 length=225 strict=1 split=174 selected=171 last=170 max_gap=1 last_mod_1000000007=209395777
+N=16 length=256 strict=1 split=195 selected=192 last=191 max_gap=1 last_mod_1000000007=959277172
+N=17 length=289 strict=1 split=217 selected=213 last=212 max_gap=1 last_mod_1000000007=400940585

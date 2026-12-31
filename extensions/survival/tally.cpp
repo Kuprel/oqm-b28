@@ -57,7 +57,7 @@ static std::vector<Row> quotient(unsigned n) {
     return rows;
 }
 
-static void run(unsigned n, unsigned depth) {
+static void run(unsigned n, unsigned depth, bool emit) {
     check(3 <= n && n <= 20 && depth >= 1 && depth <= 1024, "range");
     const auto rows = quotient(n);
     const std::size_t m = rows.size(), stride = depth + 1;
@@ -91,7 +91,7 @@ static void run(unsigned n, unsigned depth) {
         expected *= n;
         check(sums[0] == expected, "ordinary paths");
         check(sums[1] == 2*k*sums[0], "first coefficient");
-        for (unsigned j = 1; j < k; ++j) {
+        if (!emit) for (unsigned j = 1; j < k; ++j) {
             if ((j+1)*sums[j+1] >= (2*k-j)*sums[j]) {
                 std::cerr << "Failed at " << n << ' ' << k << ' ' << j << '\n';
                 throw std::runtime_error("strict inequality");
@@ -99,6 +99,12 @@ static void run(unsigned n, unsigned depth) {
             ++strict;
         }
         a.swap(b);
+    }
+    if (emit) {
+        std::cout << n;
+        for (const Integer& x : sums) std::cout << ' ' << x;
+        std::cout << std::endl;
+        return;
     }
     // For the terminal length, check the weaker change-of-sign test directly.
     // The two sides are the natural numbers called 'above' and 'reference' in Lean.
@@ -125,9 +131,11 @@ static void run(unsigned n, unsigned depth) {
 
 int main(int argc, char** argv) try {
     check(argc > 1, "supply one or more ring sizes");
-    for (int j = 1; j < argc; ++j) {
+    const bool emit = std::string(argv[1]) == "--counts";
+    check(!emit || argc > 2, "missing size after --counts");
+    for (int j = emit ? 2 : 1; j < argc; ++j) {
         unsigned n = std::stoul(argv[j]);
-        run(n, n*n);
+        run(n, n*n, emit);
     }
     return 0;
 } catch (const std::exception& e) {
