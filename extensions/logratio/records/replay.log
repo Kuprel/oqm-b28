@@ -1,0 +1,98 @@
+Checking LogRatioScalar
+Checking LogRatioMinimum
+Checking LogRatioRates
+Checking LogRatioEstimate
+Checking LogRatioEdges
+Checking LogRatioChain
+Checking LogRatioSquare
+Checking LogRatioGood
+'Theory.KitaevCut.LogRatio.exp_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.speed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.self_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.other_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.drift_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.major_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.log_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.wpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.cost_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.grad_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.grad_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.grad_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.grad_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.System.harnack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.edge_succ' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.head_twice' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.pair_twice' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.head_edge' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.pair_edge' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.edge_twice' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.edge_comm' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.blocks_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.act_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.act_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.edge_zero' does not depend on any axioms
+'Theory.KitaevCut.LogRatio.rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.rate_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.rate_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.rate_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.price_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.price_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.window_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.outgoing_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.outgoing_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.square_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.square_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.square_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.one_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.first_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.first_pair_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.one_flip_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LogRatio.one_flip_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 56 statements.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioScalar complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioMinimum complete.
+Read 42 declarations from 1 project modules.
+Distinct constants 42. Unsafe or partial entries 0.
+Verified 42 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioRates complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEstimate complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEdges complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioChain complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioSquare complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioGood complete.
+Replayed 147 declarations across 8 modules.
