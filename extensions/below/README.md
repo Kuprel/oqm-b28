@@ -78,3 +78,7 @@ The [upper audit](Audit.lean) and [bracket audit](AuditBracket.lean) print depen
 
 
 The [replay record](records/replay.log) covers the three concluding modules. The full verifier writes an individual log for every module under `log/` in its work directory. Pass `--work` to retain the logs.
+
+The [kernel replay](records/full.log) checked 74,498 declaration types in 3,101 modules. The replay excludes 35 compiler-generated recursion helpers and one generated constructor index implementation (`Theory.KitaevCut.Inset.Machine.StrictStorage.Part.ctorIdx._impl`). The two concluding modules added 6 verified declarations with no skipped entries.
+
+For this branch the verifier used the module name `InsetEndPositivity` to avoid a filename collision on case-insensitive systems. The verification rebuilt and replayed the 1,509 modules affected by the rename. It reused the fresh results for 1,592 modules after checking that their sources and all their prerequisites were identical. The two runs gave identical declaration totals and axiom lists.
