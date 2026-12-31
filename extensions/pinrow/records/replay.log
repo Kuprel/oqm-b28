@@ -1,0 +1,204 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PinRowWalk
+Checking PinRowCharge
+Checking PinRowContract
+Checking PinRowLimit
+Checking PinRowIdle
+Checking PinRowEigen
+Checking PinRowTail
+Checking PinRowTable
+Checking PinRowSeries
+Checking PinRowOrder
+Checking PinRowCompare
+Checking PinRowDensity
+Checking PinRowEscape
+Checking PinRowTest
+'Theory.KitaevCut.PinRow.layer_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.layer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.both_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.scalar_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.layer_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.level_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.root_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.quadratic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.tendsto_sqStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.read_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.tendsto_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.endVec_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.no_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.stay_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.stay_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.stay_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.stay_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.layer_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.radius_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.layer_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.ground_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.end_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.limit_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.vac_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.mode_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.odds_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.odds_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.column_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.home_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.read_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.read_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.read_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.real_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.split_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.column_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.column_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.steps_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.steps_home' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.steps_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.sum_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.steps_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.mix_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.term_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.count_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.total_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.no_two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.cut_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.ground_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.signed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_of_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_of_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.marked_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.all_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.order_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.rule_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PinRow.single_of_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 72 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of PinRowWalk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCharge complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowContract complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PinRowLimit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowIdle complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEigen complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTail complete.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTable complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowSeries complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowOrder complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCompare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PinRowDensity complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEscape complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTest complete.
+Replayed 300 declarations across 26 modules.
