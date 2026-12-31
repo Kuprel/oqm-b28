@@ -1,0 +1,138 @@
+Checking SurfaceMove
+Checking SurfacePad
+Checking SurfaceEnd
+Checking SurfaceCertificate
+Checking SurfaceWitness
+Checking SurfaceRing
+Checking TiltIncrement
+Checking TiltMove
+Checking TiltSum
+Checking TiltBulk
+Checking TiltMatch
+Checking TiltEnergy
+Checking TiltQuarter
+Checking TiltLinks
+Checking TiltAverage
+Checking TiltSquare
+Checking TiltError
+'Theory.KitaevBlock.Tilt.band_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.expand_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.square_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.square_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.report_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.report_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.move_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.front_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.sum_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.scale_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.shifted_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.cut_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.scaled_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.allowance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.allowance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.loss_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_top_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.split_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.split_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.cube_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.remove_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.translate_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.translate_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.unitary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.each_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.cut_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.cut_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.scaled_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.reverse_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.sharp_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.charge_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_bottom_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_bottom_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.ring_error_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Tilt.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 51 statements.
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 0.
+Verified 26 declaration types in the replayed kernel environment.
+Kernel replay of SurfaceMove complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of SurfacePad complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of SurfaceEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SurfaceCertificate complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of SurfaceWitness complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SurfaceRing complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TiltIncrement complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TiltMove complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of TiltSum complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of TiltBulk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of TiltMatch complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TiltEnergy complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TiltQuarter complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TiltLinks complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of TiltAverage complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TiltSquare complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TiltError complete.
+Replayed 172 declarations across 17 modules.
