@@ -1,0 +1,199 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PinRowWalk
+Checking PinRowCharge
+Checking PinRowContract
+Checking PinRowLimit
+Checking PinRowIdle
+Checking PinRowEigen
+Checking PinRowTail
+Checking PinRowTable
+Checking PinRowSeries
+Checking PinRowOrder
+Checking PinRowCompare
+Checking PinRowDensity
+Checking PinRowEscape
+Checking PinRowTest
+Checking HingeSignal
+Checking HingePairs
+Checking HingeDegree
+Checking HingeChange
+Checking HingeInversion
+Checking HingeLimit
+Checking HingeReturn
+'Theory.KitaevCut.Hinge.signal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.signal_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.signal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.flipped_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.put_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.times_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.half_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.straight_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.crossed_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.signal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.Pivot.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.Once.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.pivot_of_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.once_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.free_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.free_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.signal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.long_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.long_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.failure_after_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.excludes_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Hinge.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 32 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of PinRowWalk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCharge complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowContract complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PinRowLimit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowIdle complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEigen complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTail complete.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTable complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowSeries complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowOrder complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCompare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PinRowDensity complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEscape complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTest complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HingeSignal complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of HingePairs complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HingeDegree complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of HingeChange complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of HingeInversion complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeLimit complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeReturn complete.
+Replayed 375 declarations across 33 modules.

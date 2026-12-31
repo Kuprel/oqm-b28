@@ -1,0 +1,34 @@
+import HingeReturn
+
+#print axioms Theory.KitaevCut.Hinge.signal_smul
+#print axioms Theory.KitaevCut.Hinge.signal_continuous
+#print axioms Theory.KitaevCut.Hinge.signal_eq
+#print axioms Theory.KitaevCut.Hinge.flipped_pos
+#print axioms Theory.KitaevCut.Hinge.put_X
+#print axioms Theory.KitaevCut.Hinge.put_C
+#print axioms Theory.KitaevCut.Hinge.put_times
+#print axioms Theory.KitaevCut.Hinge.put_half
+#print axioms Theory.KitaevCut.Hinge.put_straight
+#print axioms Theory.KitaevCut.Hinge.put_crossed
+#print axioms Theory.KitaevCut.Hinge.put_signal
+#print axioms Theory.KitaevCut.Hinge.times_degree
+#print axioms Theory.KitaevCut.Hinge.half_degree
+#print axioms Theory.KitaevCut.Hinge.straight_degree
+#print axioms Theory.KitaevCut.Hinge.crossed_degree
+#print axioms Theory.KitaevCut.Hinge.degree
+#print axioms Theory.KitaevCut.Hinge.signal_sum
+#print axioms Theory.KitaevCut.Hinge.Pivot.order
+#print axioms Theory.KitaevCut.Hinge.Once.sign
+#print axioms Theory.KitaevCut.Hinge.last
+#print axioms Theory.KitaevCut.Hinge.pivot_of_clean
+#print axioms Theory.KitaevCut.Hinge.once_iff
+#print axioms Theory.KitaevCut.Hinge.free_pos
+#print axioms Theory.KitaevCut.Hinge.free_limit
+#print axioms Theory.KitaevCut.Hinge.signal_limit
+#print axioms Theory.KitaevCut.Hinge.long_pos
+#print axioms Theory.KitaevCut.Hinge.long_neg
+#print axioms Theory.KitaevCut.Hinge.failure
+#print axioms Theory.KitaevCut.Hinge.failure_after_root
+#print axioms Theory.KitaevCut.Hinge.excludes_zero
+#print axioms Theory.KitaevCut.Hinge.forced
+#print axioms Theory.KitaevCut.Hinge.single
