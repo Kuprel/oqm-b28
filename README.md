@@ -2,7 +2,7 @@
 
 **Brett Kuprel** · Stanford University · Research branch · 31 December 2026
 
-[Strict bounds in Lean](extensions/neighborhood/OpenBracket43.lean) · [Proof at the rational endpoint](extensions/certified/README.md) · [Verification](#verify-the-proofs) · [Earlier research note](output/pdf/B28-below.pdf) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
+[Strict bounds in Lean](extensions/neighborhood/OpenBracket43.lean) · [Proof at the rational endpoint](extensions/certified/README.md) · [Verification](#verify-the-proofs) · [Research note](output/pdf/B28-strict-bracket.pdf) · [Typst source](paper/B28-strict-bracket.typ) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
 
 Let $E_N(\alpha)$ denote the ground energy of the periodic interacting Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Let $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. The [strict bracket theorem](extensions/neighborhood/OpenBracket43.lean) gives
 
@@ -211,7 +211,13 @@ A four-site spin test proves positivity on $[0,0.44]$. Larger blocks extend the 
 
 ## Paper and attribution
 
-The [new ten-page note](output/pdf/B28-below.pdf) has [Typst source](extensions/below/B28-below.typ). It uses Typst 0.15.2, Lato and Libertinus Serif. To rebuild it, run
+The [15-page research note](output/pdf/B28-strict-bracket.pdf) uses the [Typst source](paper/B28-strict-bracket.typ), Lato and Libertinus Serif. The PDF was built with the Python typst package 0.15.2 and the Typst 0.15.1 engine. To rebuild it from the project root, run
+
+~~~sh
+typst compile --no-pdf-tags paper/B28-strict-bracket.typ output/pdf/B28-strict-bracket.pdf
+~~~
+
+The [earlier ten-page note](output/pdf/B28-below.pdf) has [Typst source](extensions/below/B28-below.typ). It uses Typst 0.15.2, Lato and Libertinus Serif. To rebuild it, run
 
 ~~~sh
 typst compile --no-pdf-tags extensions/below/B28-below.typ output/pdf/B28-below.pdf
