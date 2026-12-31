@@ -1,0 +1,344 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PrefixBlock
+Checking PrefixChain
+Checking PrefixSeparate
+Checking PrefixVectors
+Checking PrefixLink
+Checking PrefixMoment
+Checking PrefixCommute
+Checking PrefixTriangle
+Checking PrefixLocal
+Checking PrefixPythagoras
+Checking PrefixWitness
+Checking PrefixProjection
+Checking PrefixControl
+Checking LogRatioScalar
+Checking LogRatioMinimum
+Checking LogRatioRates
+Checking LogRatioEstimate
+Checking LogRatioEdges
+Checking LogRatioChain
+Checking LogRatioSquare
+Checking LogRatioGood
+Checking FarSignSpin
+Checking WalshHalves
+Checking WalshLift
+Checking WalshAppend
+Checking WalshTransform
+Checking WalshGround
+Checking WalshShift
+Checking WalshMajorize
+Checking WalshCompare
+Checking WalshPrice
+Checking WalshDifference
+Checking WalshBalance
+Checking WalshBudget
+Checking WalshRare
+Checking WalshTest
+'Theory.KitaevCut.Walsh.keep_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.halves_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.pair_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.apply_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.keep_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.add_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.zero_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.zero_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.zero_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.T_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.T_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.D_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.D_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.cross_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.vacuum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.ground_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.first_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.kept_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.abs_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flat_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.twist_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.walsh_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.flip_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.abs_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.vacuum_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.Below.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.Below.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.Below.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.kept_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.added_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.reference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.summand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.mixed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.mixed_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.mixed_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.relative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.price_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.rate_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.outgoing_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.edge_flip' does not depend on any axioms
+'Theory.KitaevCut.Walsh.square_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.cost_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.neighbors_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.doubleFlip_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.top_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.discrepancy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.discrepancy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.sum_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.nonneg_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.single_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.no_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.single_of_excluding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.consequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.single_of_doubleFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Walsh.single_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 102 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of PrefixBlock complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PrefixChain complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PrefixSeparate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of PrefixVectors complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PrefixLink complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of PrefixMoment complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PrefixCommute complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PrefixTriangle complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PrefixLocal complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PrefixPythagoras complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PrefixWitness complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of PrefixProjection complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PrefixControl complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioScalar complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioMinimum complete.
+Read 42 declarations from 1 project modules.
+Distinct constants 42. Unsafe or partial entries 0.
+Verified 42 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioRates complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEstimate complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEdges complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioChain complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioSquare complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioGood complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of FarSignSpin complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of WalshHalves complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of WalshLift complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WalshAppend complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WalshTransform complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WalshGround complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WalshShift complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WalshMajorize complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of WalshCompare complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WalshPrice complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WalshDifference complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WalshBalance complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WalshBudget complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WalshRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WalshTest complete.
+Replayed 562 declarations across 48 modules.
