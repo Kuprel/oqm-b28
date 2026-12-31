@@ -25,6 +25,8 @@ The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three
 
 This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8.0). The existence of a single transition remains open.
 
+The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero density from one spin and how to certify positive density from a finite sum of boundary responses. It includes the sign argument and links each theorem to its Lean proof. The [Typst source](paper/B28-spin.typ) is included.
+
 * The [neighborhood theorem](extensions/neighborhood/README.md) proves zero density on an open interval about the certified point. It makes the upper bound [strict](extensions/neighborhood/OpenBracket635.lean), giving $0.460135<p<50000/106383$.
 * The [one-pin criterion](extensions/splice/README.md) detects positive density from a single cut whose least squared charge reaches $1/2$. The [comparison theorem](extensions/splice/SpliceInterval.lean) reduces the interval question to a bound on ratios of ground-state amplitudes at two couplings. The comparison must hold uniformly in the length.
 * A [finite-ring test](extensions/surface/README.md) and [two trial states](extensions/closure/README.md) bound the total periodic energy at every zero. Using [both trials together](extensions/interference/README.md) gives $E_N<0.1529962621$ for $N\ge4$ at $p$ and at $50000/106383$. At the latter coupling, [the energy per site](extensions/interference/CrossBelow.lean) is below $0.0003041675191$ for $N\ge503$.
