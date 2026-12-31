@@ -12,3 +12,4 @@ N=13 orbits=316 lengths=169 equal=169 strict=14196 split=136 last_mod_1000000007
 N=14 orbits=586 lengths=196 equal=196 strict=19110 split=155 last_mod_1000000007=665784625
 N=15 orbits=1096 lengths=225 equal=225 strict=25200 split=174 last_mod_1000000007=209395777
 N=16 orbits=2048 lengths=256 equal=256 strict=32640 split=195 last_mod_1000000007=959277172
+N=17 orbits=3856 lengths=289 equal=289 strict=41616 split=217 last_mod_1000000007=400940585
