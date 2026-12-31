@@ -1,0 +1,20 @@
+N=3 k=9 cutoff=0 checks_per_row=8 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=4 k=16 cutoff=1 checks_per_row=15 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=5 k=25 cutoff=2 checks_per_row=24 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=6 k=36 cutoff=3 checks_per_row=35 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=7 k=49 cutoff=4 checks_per_row=48 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=8 k=64 cutoff=5 checks_per_row=63 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=9 k=81 cutoff=7 checks_per_row=80 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=10 k=100 cutoff=8 checks_per_row=99 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=11 k=121 cutoff=10 checks_per_row=120 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=12 k=144 cutoff=12 checks_per_row=143 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=13 k=169 cutoff=14 checks_per_row=168 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=14 k=196 cutoff=17 checks_per_row=195 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=15 k=225 cutoff=19 checks_per_row=224 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=16 k=256 cutoff=22 checks_per_row=255 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=17 k=289 cutoff=25 checks_per_row=288 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=18 k=324 cutoff=28 checks_per_row=323 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=19 k=361 cutoff=31 checks_per_row=360 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=20 k=400 cutoff=34 checks_per_row=399 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=21 k=441 cutoff=38 checks_per_row=440 least_relative_drop_at_reset=1 least_relative_drop_at_mark=1
+N=3..21 strict_reset=3287 strict_mark=3287 strict_reset_through_cutoff=262 direct=3..8
