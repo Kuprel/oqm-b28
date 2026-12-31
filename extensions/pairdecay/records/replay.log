@@ -1,0 +1,735 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PinRowWalk
+Checking PinRowCharge
+Checking PinRowContract
+Checking PinRowLimit
+Checking PinRowIdle
+Checking PinRowEigen
+Checking PinRowTail
+Checking PinRowTable
+Checking PinRowSeries
+Checking PinRowOrder
+Checking PinRowCompare
+Checking PinRowDensity
+Checking PinRowEscape
+Checking PinRowTest
+Checking HingeSignal
+Checking HingePairs
+Checking HingeDegree
+Checking HingeChange
+Checking HingeInversion
+Checking HingeLimit
+Checking HingeReturn
+Checking ShadeCone
+Checking ShadeFlips
+Checking ShadeBlocks
+Checking ShadeStable
+Checking ShadeReserve
+Checking ShadeReplace
+Checking ShadeFields
+Checking ShadePairing
+Checking ShadeRatio
+Checking ShadeSearch
+Checking ArrowRaise
+Checking ArrowCopy
+Checking ArrowShift
+Checking ArrowPencil
+Checking ArrowFlux
+Checking ArrowLimit
+Checking ArrowCompare
+Checking ArrowEndpoint
+Checking ArrowReturn
+Checking AccumPowers
+Checking AccumRate
+Checking AccumWord
+Checking AccumCommutator
+Checking AccumProduct
+Checking AccumLimit
+Checking AccumOdds
+Checking AccumCount
+Checking AccumPairs
+Checking AccumScale
+Checking AccumReturn
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking FallEnergy
+Checking FallPair
+Checking FallWindow
+Checking FallTest
+Checking FallSign
+Checking RelativeDrop
+Checking RelativeWindow
+Checking RelativeTrial
+Checking RelativeGround
+Checking DriftShift
+Checking DriftExchange
+Checking DriftProduct
+Checking DriftOdds
+Checking DriftCounts
+Checking DriftLimit
+Checking DriftPin
+Checking DriftCost
+Checking DriftWindow
+Checking DriftReturn
+Checking DriftMean
+Checking DriftInteger
+Checking CascadeHeight
+Checking CascadeDrop
+Checking CascadeCharge
+Checking CascadeGrid
+Checking CascadeSum
+Checking CascadeLevel
+Checking CascadeWindow
+Checking CascadeTail
+Checking CascadeBinary
+Checking CascadeInteger
+Checking CascadePower
+Checking CrowdingSlope
+Checking CrowdingWindows
+Checking CrowdingSupport
+Checking CrowdingCurvature
+Checking CrowdingMarks
+Checking CrowdingHeavy
+Checking CrowdingUniform
+Checking CrowdingClash
+Checking CrowdingRepeat
+Checking CrowdingCount
+Checking CrowdingReturn
+Checking PairDecayEnvelope
+Checking PairDecayLoss
+Checking PairDecayWedge
+Checking PairDecayRate
+Checking PairDecayRemainder
+Checking PairDecayArea
+Checking PairDecayUniform
+Checking PairDecayCircle
+Checking PairDecayMatrices
+Checking PairDecayWalk
+Checking PairDecayRead
+Checking PairDecayArc
+Checking PairDecayFourier
+Checking PairDecayKernel
+Checking PairDecayCoefficient
+Checking PairDecayIndividual
+'Theory.KitaevCut.PairDecay.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.control_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.control_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.fix_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.dom_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.dom_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.one_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.row_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.at_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.wedge_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.area_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.bounded_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.decay_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.choose_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.add_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.small_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.reserve_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.decay_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.ray_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.mix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.mix_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.from_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.split_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.phase_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.select_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.phase_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.plain_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.at_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.at_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.apply_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.apply_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.paths_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.labelled_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.integral_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.continuous_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.continuous_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.integral_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.scalar_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.scalar_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.power_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.difference_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.bound_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.arc_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PairDecay.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 68 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of PinRowWalk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCharge complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowContract complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PinRowLimit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowIdle complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEigen complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTail complete.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTable complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowSeries complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowOrder complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCompare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PinRowDensity complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEscape complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTest complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HingeSignal complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of HingePairs complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HingeDegree complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of HingeChange complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of HingeInversion complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeLimit complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeReturn complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeCone complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFlips complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ShadeBlocks complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeStable complete.
+Read 19 declarations from 1 project modules.
+Distinct constants 19. Unsafe or partial entries 0.
+Verified 19 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReserve complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReplace complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFields complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ShadePairing complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ShadeRatio complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of ShadeSearch complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArrowRaise complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of ArrowCopy complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArrowShift complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ArrowPencil complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ArrowFlux complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of ArrowLimit complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArrowCompare complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArrowEndpoint complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArrowReturn complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of AccumPowers complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of AccumRate complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of AccumWord complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of AccumCommutator complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of AccumProduct complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of AccumLimit complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of AccumOdds complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of AccumCount complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of AccumPairs complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of AccumScale complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of AccumReturn complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutPin complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of SpliceArm complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceEigen complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of SpliceTwin complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of SpliceProduct complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCross complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SpliceBound complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCriterion complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceRate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of SpliceSignal complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceInterval complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of FallEnergy complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of FallPair complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of FallWindow complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of FallTest complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of FallSign complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of RelativeDrop complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of RelativeWindow complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of RelativeTrial complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of RelativeGround complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of DriftShift complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of DriftExchange complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of DriftProduct complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of DriftOdds complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of DriftCounts complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of DriftLimit complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of DriftPin complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of DriftCost complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of DriftWindow complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of DriftReturn complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of DriftMean complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of DriftInteger complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of CascadeHeight complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CascadeDrop complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of CascadeCharge complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of CascadeGrid complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CascadeSum complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of CascadeLevel complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CascadeWindow complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of CascadeTail complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of CascadeBinary complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CascadeInteger complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of CascadePower complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingSlope complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingWindows complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingSupport complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingCurvature complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingMarks complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingHeavy complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingUniform complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingClash complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingRepeat complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingCount complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of CrowdingReturn complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayEnvelope complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayLoss complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayWedge complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayRate complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayRemainder complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayArea complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayUniform complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayCircle complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayMatrices complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayWalk complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayRead complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayArc complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayFourier complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayKernel complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayCoefficient complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PairDecayIndividual complete.
+Replayed 1199 declarations across 133 modules.
