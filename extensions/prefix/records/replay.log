@@ -1,0 +1,230 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PrefixBlock
+Checking PrefixChain
+Checking PrefixSeparate
+Checking PrefixVectors
+Checking PrefixLink
+Checking PrefixMoment
+Checking PrefixCommute
+Checking PrefixTriangle
+Checking PrefixLocal
+Checking PrefixPythagoras
+Checking PrefixWitness
+Checking PrefixProjection
+Checking PrefixControl
+'Theory.KitaevCut.Prefix.Opp.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Opp.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Opp.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Opp.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Opp.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Opp.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.head_opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.lift_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.low_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.lift_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.lift_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.lift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.lift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.split_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.top_opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.front_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.front_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.rest_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.rest_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.front_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Shifts.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Shifts.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Shifts.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.rest_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.opp_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.axis_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.at_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.rest_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.axis_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.axis_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.link_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.link_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.up_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.up_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.twin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.front_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bridge_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.back_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.back_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bond_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bond_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.split_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.back_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.axis_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.left_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.right_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.square_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.commute_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.same_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.swap_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.dot_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.part_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bond_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.up_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.Witness.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.single_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.level_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.quadratic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.positive_of_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.single_of_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.growth_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Prefix.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 103 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of PrefixBlock complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PrefixChain complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PrefixSeparate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of PrefixVectors complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PrefixLink complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of PrefixMoment complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PrefixCommute complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PrefixTriangle complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PrefixLocal complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PrefixPythagoras complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PrefixWitness complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of PrefixProjection complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PrefixControl complete.
+Replayed 271 declarations across 25 modules.
