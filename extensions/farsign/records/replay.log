@@ -1,0 +1,157 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking LogRatioScalar
+Checking LogRatioMinimum
+Checking LogRatioRates
+Checking LogRatioEstimate
+Checking LogRatioEdges
+Checking LogRatioChain
+Checking LogRatioSquare
+Checking LogRatioGood
+Checking FarSignSpin
+Checking FarSignAdvance
+Checking FarSignGeometric
+Checking FarSignGap
+Checking FarSignRemote
+Checking FarSignTest
+'Theory.KitaevCut.FarSign.flip_first' does not depend on any axioms
+'Theory.KitaevCut.FarSign.sign_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.direction_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.direction_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.advance' does not depend on any axioms
+'Theory.KitaevCut.FarSign.two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.walk_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.summand_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.full_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.seed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.seed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.cross_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.far_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.bad_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.chain_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.return_has_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.single_of_remote_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.escape_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FarSign.single_of_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 25 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioScalar complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioMinimum complete.
+Read 42 declarations from 1 project modules.
+Distinct constants 42. Unsafe or partial entries 0.
+Verified 42 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioRates complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEstimate complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioEdges complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioChain complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioSquare complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of LogRatioGood complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of FarSignSpin complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of FarSignAdvance complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of FarSignGeometric complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of FarSignGap complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of FarSignRemote complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of FarSignTest complete.
+Replayed 295 declarations across 26 modules.
