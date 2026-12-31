@@ -1,0 +1,36 @@
+import TerminalMiddle
+
+#print axioms Theory.KitaevPauli.Ring.Terminal.scale_succ
+#print axioms Theory.KitaevPauli.Ring.Terminal.entry_initial
+#print axioms Theory.KitaevPauli.Ring.Terminal.entry_succ
+#print axioms Theory.KitaevPauli.Ring.Terminal.entry_zero
+#print axioms Theory.KitaevPauli.Ring.Terminal.entry_sum
+#print axioms Theory.KitaevPauli.Ring.Terminal.turn_sum
+#print axioms Theory.KitaevPauli.Ring.Terminal.plain_dual
+#print axioms Theory.KitaevPauli.Ring.Terminal.stamp_dual
+#print axioms Theory.KitaevPauli.Ring.Terminal.turn_before
+#print axioms Theory.KitaevPauli.Ring.Terminal.balanced
+#print axioms Theory.KitaevPauli.Ring.Terminal.good_one
+#print axioms Theory.KitaevPauli.Ring.Terminal.Good.total
+#print axioms Theory.KitaevPauli.Ring.Terminal.Good.plain
+#print axioms Theory.KitaevPauli.Ring.Terminal.Good.stamp_pos
+#print axioms Theory.KitaevPauli.Ring.Terminal.pair_log
+#print axioms Theory.KitaevPauli.Ring.Terminal.Good.gain
+#print axioms Theory.KitaevPauli.Ring.Terminal.Good.stamp
+#print axioms Theory.KitaevPauli.Ring.Terminal.weighted
+#print axioms Theory.KitaevPauli.Ring.Terminal.lower
+#print axioms Theory.KitaevPauli.Ring.Terminal.entry_start
+#print axioms Theory.KitaevPauli.Ring.Terminal.debit_succ
+#print axioms Theory.KitaevPauli.Ring.Terminal.tangent_step
+#print axioms Theory.KitaevPauli.Ring.Terminal.shift_bound
+#print axioms Theory.KitaevPauli.Ring.Terminal.scale_nonneg
+#print axioms Theory.KitaevPauli.Ring.Terminal.tangent_bound
+#print axioms Theory.KitaevPauli.Ring.Terminal.tangent_sum
+#print axioms Theory.KitaevPauli.Ring.Terminal.scale_strict
+#print axioms Theory.KitaevPauli.Ring.Terminal.compare
+#print axioms Theory.KitaevPauli.Ring.Terminal.values
+#print axioms Theory.KitaevPauli.Ring.Terminal.thirteen
+#print axioms Theory.KitaevPauli.Ring.Terminal.last_twelfth
+#print axioms Theory.KitaevPauli.Ring.Terminal.increase_location
+#print axioms Theory.KitaevPauli.Ring.Terminal.middle_iff
+#print axioms Theory.KitaevPauli.Ring.Terminal.single_of_middle
