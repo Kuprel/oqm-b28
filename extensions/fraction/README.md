@@ -69,7 +69,7 @@ With ordered rows, apply the same comparison with $q=m$ and pass to arbitrarily 
 
 ## Exact checks at every length through the square
 
-For each size from 3 through 20, an [integer computation](records/ratios.log) checks **362,757 strict inequalities** between adjacent endpoint fractions over all lengths $1\le L\le N^2$. This is finite evidence for the stronger test.
+For each size from 3 through 21, an [integer computation](records/ratios.log) checks **460,218 strict inequalities** between adjacent endpoint fractions over all lengths $1\le L\le N^2$. This is finite evidence for the stronger test.
 
 The [C++ program](../pathgap/packed.cpp) uses rotation orbits and packs a row of nonnegative integer coefficients into a single integer. The digit width exceeds the bit length needed for a path count with up to $N^2+(N\bmod2)+2$ steps, using at most $4N$ choices per step. The program derives each endpoint count from two successive free rows by the return identity. Its last residue comes from the top coefficient of the extra free row at $N^2+1$.
 
@@ -77,7 +77,7 @@ From the repository root in Bash, with GMP installed, run
 
 ~~~sh
 nice -n 10 g++ -std=c++17 -O3 extensions/pathgap/packed.cpp -lgmpxx -lgmp -o /tmp/b28-count
-nice -n 10 /tmp/b28-count --joint {3..20} >/tmp/b28-walk.log 2>/tmp/b28-ratios.log
+nice -n 10 /tmp/b28-count --joint {3..21} >/tmp/b28-walk.log 2>/tmp/b28-ratios.log
 diff -u extensions/fraction/records/ratios.log /tmp/b28-ratios.log
 nice -n 10 /tmp/b28-count --chart {3..9} >/tmp/b28-chart.txt
 nice -n 10 python3 -B extensions/fraction/small.py /tmp/b28-chart.txt
