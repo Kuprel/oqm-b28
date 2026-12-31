@@ -58,7 +58,7 @@ static std::vector<Row> quotient(unsigned n) {
 }
 
 static void run(unsigned n, unsigned depth, bool emit) {
-    check(3 <= n && n <= 21 && depth >= 1 && depth <= 1024, "range");
+    check(3 <= n && n <= 22 && depth >= 1 && depth <= 1024, "range");
     const auto rows = quotient(n);
     const std::size_t m = rows.size(), stride = depth + 1;
     Layer a(m*stride), b(m*stride), sums(stride);

@@ -56,7 +56,7 @@ Now set $\alpha=p$ and suppose $e(\beta)>0$. Choose $b>1$ with $b(1-e(\beta))<1$
 
 The [script](ratios.py) reads the [marked counts](../pathgap/records/counts.txt), removes the optional marks on ordinary steps using the identity $C(s)=(1+s)^k G(s/(1+s))$, and checks the inverse transform. Here $G(r)=\sum_j g_{k,j}r^j$. At sizes 3 through 8 it also recomputes $G$ from the moves on every odd configuration.
 
-The [integer results](records/ratios.log) for $3\le N\le21$ at $k=N^2$ give strict log-concavity at all 3,287 interior positions of the normalized reset rows. The same holds for the original marked counts divided by $\binom{2k}{j}$. For the ratios $R_j=u_{k,j}/u_{k,j-1}$, the exact checks give $1-R_{j+1}/R_j>3N/k^2$ for resets. The corresponding bound for marks is $9N/(10k^2)$. These finite checks are outside Lean.
+The [integer results](records/ratios.log) for $3\le N\le22$ at $k=N^2$ give strict log-concavity at all 3,770 interior positions of the normalized reset rows. The same holds for the original marked counts divided by $\binom{2k}{j}$. For the ratios $R_j=u_{k,j}/u_{k,j-1}$, the exact checks give $1-R_{j+1}/R_j>3N/k^2$ for resets. The corresponding bound for marks is $9N/(10k^2)$. These finite checks are outside Lean.
 
 ## Verification
 

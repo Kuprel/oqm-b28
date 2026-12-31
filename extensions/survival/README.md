@@ -6,7 +6,7 @@ For the physical periodic Kitaev chain, one explicit polynomial inequality per s
 
 > For arbitrarily large $N$, the polynomial $Q_N$ below has at most one change of coefficient sign, reading from low degree to high.
 
-The [exact calculations](records/counts.log) cover $3\le N\le 21$. The assertion for unbounded $N$ remains open. The Lean proof establishes the reduction and the zero test for every size. It uses no numerical results from the calculations.
+The [exact calculations](records/counts.log) cover $3\le N\le 22$. The assertion for unbounded $N$ remains open. The Lean proof establishes the reduction and the zero test for every size. It uses no numerical results from the calculations.
 
 ## The walk
 
@@ -69,14 +69,14 @@ Thus this stronger test at arbitrarily large sizes gives [monotonicity of the de
 
 ## Exact finite checks
 
-The [C++ program](tally.cpp) computes the integers for all $1\le k\le N^2$. It stores one row per rotation orbit and weights the sum by orbit length. The ordinary coefficient equals $2^{N-1}N^k$. Each first comparison is an equality. For $3\le N\le 21$ the remaining 456,912 comparisons were strict. The program also checks the split directly at $k=N^2$. The residue in the output is for reproducibility only. All comparisons use full integers. A [second implementation](small.py) works in the full configuration space through $N=9$.
+The [C++ program](tally.cpp) computes the integers for all $1\le k\le N^2$. It stores one row per rotation orbit and weights the sum by orbit length. The ordinary coefficient equals $2^{N-1}N^k$. Each first comparison is an equality. For $3\le N\le 22$ the remaining 573,798 comparisons were strict. The program also checks the split directly at $k=N^2$. The residue in the output is for reproducibility only. All comparisons use full integers. A [second implementation](small.py) works in the full configuration space through $N=9$.
 
 With the base Lean modules built, C++17, GMP and Python 3.10 or later, run from the project root in Bash.
 
 ~~~sh
 d=extensions/survival
 nice -n 10 c++ -O3 -std=c++17 "$d/tally.cpp" -lgmpxx -lgmp -o /tmp/b28-tally
-nice -n 10 /tmp/b28-tally {3..21} > /tmp/b28-counts.log
+nice -n 10 /tmp/b28-tally {3..22} > /tmp/b28-counts.log
 diff -u "$d/records/counts.log" /tmp/b28-counts.log
 nice -n 10 python3 -B "$d/small.py" /tmp/b28-counts.log
 nice -n 10 python3 -B "$d/diagonal.py"

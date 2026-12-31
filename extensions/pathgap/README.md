@@ -67,7 +67,7 @@ For $1\Rightarrow3$, fix $\varepsilon=1/d$. All selected centers eventually exce
 
 ## Reproducibility
 
-For $3\le N\le 21$ the selected indices are consecutive, so $G_N=1$. At $N=21$ the final selected index is 307. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
+For $3\le N\le 22$ the selected indices are consecutive, so $G_N=1$. At $N=22$ the final selected index is 333. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
 
 With the project built through [Kitaev.Cut.Extremes](../../Kitaev/Cut/Extremes.lean), run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
 
@@ -76,7 +76,7 @@ d=extensions/pathgap
 nice -n 10 python3 -B "$d/selected.py" "$d/records/counts.txt" > /tmp/b28-selected.log
 diff -u "$d/records/selected.log" /tmp/b28-selected.log
 nice -n 10 c++ -O3 -std=c++17 extensions/survival/tally.cpp -lgmpxx -lgmp -o /tmp/b28-tally
-nice -n 10 /tmp/b28-tally --counts {3..21} > /tmp/b28-table.txt
+nice -n 10 /tmp/b28-tally --counts {3..22} > /tmp/b28-table.txt
 cmp "$d/records/counts.txt" /tmp/b28-table.txt
 nice -n 10 lake env python3 -B "$d/check.py"
 ~~~
@@ -96,10 +96,26 @@ For $k=u+v$ symmetry gives $P_k=\sum_x (K^u\mathbf1)_x (K^v\mathbf1)_x$. The pro
 ~~~sh
 d=extensions/pathgap
 nice -n 10 c++ -O3 -std=c++17 "$d/packed.cpp" -lgmpxx -lgmp -o /tmp/b28-packed
-nice -n 10 /tmp/b28-packed --counts {3..21} > /tmp/b28-packed.txt
+nice -n 10 /tmp/b28-packed --counts {3..22} > /tmp/b28-packed.txt
 cmp "$d/records/counts.txt" /tmp/b28-packed.txt
 ~~~
 
 The entire output agrees with the earlier coefficient-by-coefficient implementation through 18 sites.
+
+### Computing all four records together
+
+The option `--stream` in [packed.cpp](packed.cpp) computes the table, the [walk comparisons](../survival/records/counts.log), the [endpoint fractions at every length](../fraction/records/ratios.log) and the [final two endpoint rows](../endpoint/records/fractions.log) in one pass. For example, to reproduce the last size on a 64-bit system with GMP and sufficient memory, use
+
+~~~sh
+nice -n 10 /tmp/b28-packed --stream 22 >/tmp/b28-row 2>/tmp/b28-tests
+tail -n 1 extensions/pathgap/records/counts.txt | cmp - /tmp/b28-row
+{
+  tail -n 1 extensions/survival/records/counts.log
+  tail -n 1 extensions/fraction/records/ratios.log
+  tail -n 1 extensions/endpoint/records/fractions.log
+} | cmp - /tmp/b28-tests
+~~~
+
+At step $k$ this version allocates enough whole limbs per digit to represent $2^{N-1}(4N)^k$, including the leading bit. The bound covers every partial sum because the terms are nonnegative. The algorithm processes 16 consecutive degrees at a time. The highest marked coefficient in one block supplies the first coefficient of the next. This allows a block to be overwritten as soon as its update is complete. The program checks that no marked contribution remains after the last block. The column labelled `bits` always gives the width for the fixed-width calculation so the records can be compared directly. At 22 sites the full row and the last two endpoint tests agree with a separate run using the midpoint product.
 
 The [replay](records/replay.log) verified 503 declarations across 34 modules, including thirteen new modules and dependencies from [single](../single/README.md), [survival](../survival/README.md) and [surface](../surface/README.md). The [axiom audit](PathGapAudit.lean) covers all 93 new theorems. The proof is independent of the count table.
