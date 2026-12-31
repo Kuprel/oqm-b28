@@ -67,7 +67,7 @@ For $1\Rightarrow3$, fix $\varepsilon=1/d$. All selected centers eventually exce
 
 ## Reproducibility
 
-For $3\le N\le 20$ the selected indices are consecutive, so $G_N=1$. At $N=20$ the final selected index is 282. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
+For $3\le N\le 21$ the selected indices are consecutive, so $G_N=1$. At $N=21$ the final selected index is 307. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
 
 With the project built through [Kitaev.Cut.Extremes](../../Kitaev/Cut/Extremes.lean), run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
 
@@ -76,7 +76,7 @@ d=extensions/pathgap
 nice -n 10 python3 -B "$d/selected.py" "$d/records/counts.txt" > /tmp/b28-selected.log
 diff -u "$d/records/selected.log" /tmp/b28-selected.log
 nice -n 10 c++ -O3 -std=c++17 extensions/survival/tally.cpp -lgmpxx -lgmp -o /tmp/b28-tally
-nice -n 10 /tmp/b28-tally --counts {3..20} > /tmp/b28-table.txt
+nice -n 10 /tmp/b28-tally --counts {3..21} > /tmp/b28-table.txt
 cmp "$d/records/counts.txt" /tmp/b28-table.txt
 nice -n 10 lake env python3 -B "$d/check.py"
 ~~~
@@ -96,7 +96,7 @@ For $k=u+v$ symmetry gives $P_k=\sum_x (K^u\mathbf1)_x (K^v\mathbf1)_x$. The pro
 ~~~sh
 d=extensions/pathgap
 nice -n 10 c++ -O3 -std=c++17 "$d/packed.cpp" -lgmpxx -lgmp -o /tmp/b28-packed
-nice -n 10 /tmp/b28-packed --counts {3..20} > /tmp/b28-packed.txt
+nice -n 10 /tmp/b28-packed --counts {3..21} > /tmp/b28-packed.txt
 cmp "$d/records/counts.txt" /tmp/b28-packed.txt
 ~~~
 

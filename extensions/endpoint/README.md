@@ -12,7 +12,7 @@ $$
 \frac{d_{L,L}}{c_{L,L}}.
 $$
 
-[Lean proves this implication](EndpointTest.lean) in `single_of_one_test`. Proving the hypothesis at arbitrarily large sizes remains open. The [finite data](records/fractions.log) give strict inequalities through 20 sites.
+[Lean proves this implication](EndpointTest.lean) in `single_of_one_test`. Proving the hypothesis at arbitrarily large sizes remains open. The [finite data](records/fractions.log) give strict inequalities through 21 sites.
 
 ## Why one length works
 
@@ -67,7 +67,7 @@ If the two tests hold at arbitrarily large sizes, the energy density itself is n
 
 The Lean namespace is `Theory.KitaevPauli.Ring.Endpoint`. Its size argument is $n=N-3$. The [audit](EndpointAudit.lean) checks 50 statements. The independent [kernel replay](records/replay.log) covers 532 declaration types in 33 modules, including 25 prerequisites. No finite computation enters these proofs.
 
-The [integer calculation](../pathgap/packed.cpp) uses $L=N^2+(N\bmod 2)$ at each size from 3 through 20. It computes $P_L,P_{L+1},P_{L+2}$ by splitting paths in the middle and recovers $D_L,D_{L+1}$ by the recurrence. All 5,766 adjacent cross-products at the two lengths have strict sign. The last column records the leading coefficient of $P_{L+2}$ modulo $10^9+7$. All comparisons use the full integers.
+The [integer calculation](../pathgap/packed.cpp) uses $L=N^2+(N\bmod 2)$ at each size from 3 through 21. It computes $P_L,P_{L+1},P_{L+2}$ by splitting paths in the middle and recovers $D_L,D_{L+1}$ by the recurrence. All 6,651 adjacent cross-products at the two lengths have strict sign. The last column records the leading coefficient of $P_{L+2}$ modulo $10^9+7$. All comparisons use the full integers.
 
 As an independent check, [verify.py](verify.py) counts both types of paths by following each move on the full configuration set through nine sites. It reproduces the first seven [records](records/direct.log), including all 575 strict tests, without using the recurrence to compute the singleton counts.
 
@@ -79,6 +79,6 @@ nice -n 10 lake env python3 -B "$d/check.py"
 nice -n 10 python3 -B "$d/verify.py" "$d/records/fractions.log" > /tmp/b28-direct.log
 diff -u "$d/records/direct.log" /tmp/b28-direct.log
 nice -n 10 c++ -O3 -std=c++17 extensions/pathgap/packed.cpp -lgmpxx -lgmp -o /tmp/b28-packed
-nice -n 10 /tmp/b28-packed --endpoints {3..20} > /tmp/b28-fractions.log
+nice -n 10 /tmp/b28-packed --endpoints {3..21} > /tmp/b28-fractions.log
 diff -u "$d/records/fractions.log" /tmp/b28-fractions.log
 ~~~
