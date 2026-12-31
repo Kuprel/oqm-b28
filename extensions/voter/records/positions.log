@@ -1,0 +1,14 @@
+N=3 k=9 orbits=2 down=33 ties=0 up=31 above_first=6 checksum=495009765
+N=4 k=16 orbits=2 down=225 ties=0 up=0 above_first=0 checksum=196236202
+N=5 k=25 orbits=4 down=576 ties=0 up=0 above_first=0 checksum=383722038
+N=6 k=36 orbits=6 down=1225 ties=0 up=0 above_first=0 checksum=766176181
+N=7 k=49 orbits=10 down=2304 ties=0 up=0 above_first=0 checksum=134169526
+N=8 k=64 orbits=16 down=3969 ties=0 up=0 above_first=0 checksum=753500196
+N=9 k=81 orbits=30 down=6400 ties=0 up=0 above_first=0 checksum=861077520
+N=10 k=100 orbits=52 down=9801 ties=0 up=0 above_first=0 checksum=949750792
+N=11 k=121 orbits=94 down=14400 ties=0 up=0 above_first=0 checksum=825290868
+N=12 k=144 orbits=172 down=20449 ties=0 up=0 above_first=0 checksum=183807321
+N=13 k=169 orbits=316 down=28224 ties=0 up=0 above_first=0 checksum=741306742
+N=14 k=196 orbits=586 down=38025 ties=0 up=0 above_first=0 checksum=725878751
+N=15 k=225 orbits=1096 down=50176 ties=0 up=0 above_first=0 checksum=547674378
+N=16 k=256 orbits=2048 down=65025 ties=0 up=0 above_first=0 checksum=685683324
