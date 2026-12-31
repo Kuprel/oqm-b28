@@ -53,7 +53,7 @@ For $1\Rightarrow3$, fix $\varepsilon=1/d$. All selected centers eventually exce
 
 ## Reproducibility
 
-For $3\le N\le 17$ the selected indices are consecutive, so $G_N=1$. At $N=17$ the final selected index is 212. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
+For $3\le N\le 18$ the selected indices are consecutive, so $G_N=1$. At $N=18$ the final selected index is 235. These finite checks do not prove the asymptotic condition. The [table](records/counts.txt) lists $N$ followed by $c_0$ through $c_k$ on each line. The [script](selected.py) also reports whether the stronger adjacent comparisons are strict for $1\le j<k$ and the last positive index at the sign change in the [earlier test](../survival/README.md). Neither comparison is required to evaluate gaps.
 
 With the base Lean modules built, run from the project root in Bash. The Python check of the supplied table takes only the standard library. Regenerating it uses C++17 and GMP.
 
@@ -62,7 +62,7 @@ d=extensions/pathgap
 nice -n 10 python3 -B "$d/selected.py" "$d/records/counts.txt" > /tmp/b28-selected.log
 diff -u "$d/records/selected.log" /tmp/b28-selected.log
 nice -n 10 c++ -O3 -std=c++17 extensions/survival/tally.cpp -lgmpxx -lgmp -o /tmp/b28-tally
-nice -n 10 /tmp/b28-tally --counts {3..17} > /tmp/b28-table.txt
+nice -n 10 /tmp/b28-tally --counts {3..18} > /tmp/b28-table.txt
 cmp "$d/records/counts.txt" /tmp/b28-table.txt
 nice -n 10 lake env python3 -B "$d/check.py"
 ~~~

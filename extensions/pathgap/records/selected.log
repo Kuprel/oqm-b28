@@ -13,3 +13,4 @@ N=14 length=196 strict=1 split=155 selected=152 last=151 max_gap=1 last_mod_1000
 N=15 length=225 strict=1 split=174 selected=171 last=170 max_gap=1 last_mod_1000000007=209395777
 N=16 length=256 strict=1 split=195 selected=192 last=191 max_gap=1 last_mod_1000000007=959277172
 N=17 length=289 strict=1 split=217 selected=213 last=212 max_gap=1 last_mod_1000000007=400940585
+N=18 length=324 strict=1 split=239 selected=236 last=235 max_gap=1 last_mod_1000000007=58247486
