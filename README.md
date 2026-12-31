@@ -2,7 +2,7 @@
 
 **Brett Kuprel** · Stanford University · Research branch · 31 December 2026
 
-[Strict bounds in Lean](extensions/neighborhood/OpenBracket43.lean) · [Proof at the rational endpoint](extensions/certified/README.md) · [Verification](#verify-the-proofs) · [Research note](output/pdf/B28-strict-bracket.pdf) · [Typst source](paper/B28-strict-bracket.typ) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
+[Combined theorem](extensions/synthesis/B28Verified.lean) · [Strict bounds in Lean](extensions/neighborhood/OpenBracket43.lean) · [Proof at the rational endpoint](extensions/certified/README.md) · [Verification](#verify-the-proofs) · [Research note](output/pdf/B28-strict-bracket.pdf) · [Typst source](paper/B28-strict-bracket.typ) · [Open Quantum Problems B28](https://openquantumproblems.com/p/B28)
 
 Let $E_N(\alpha)$ denote the ground energy of the periodic interacting Kitaev chain of [Miura, Shimomura and Totsuka](https://doi.org/10.1103/PhysRevB.109.085141). Let $e(\alpha)=\lim_{N\to\infty}E_N(\alpha)/N$ and let $p$ be its first zero on $[0,1/2]$. The [strict bracket theorem](extensions/neighborhood/OpenBracket43.lean) gives
 
@@ -32,6 +32,7 @@ The [nine-page note on path counts](output/pdf/B28-paths.pdf) gives integer sequ
 
 The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero density from one spin and how to certify positive density from a finite sum of boundary responses. It includes the sign argument and links each theorem to its Lean proof. The [Typst source](paper/B28-spin.typ) is included.
 
+* [Square rings and missing samples](extensions/synthesis/README.md) give a finite test for a return. If $E_{d^2}(x)\ge3/4$ at even one $x\ge p$ in the window, then $dH_m\ge m$ on every row $m\ge d$. The [combined Lean theorem](extensions/synthesis/B28Verified.lean) states the bounds and the remaining equivalence together.
 * [Passing cells form nested covers](extensions/mesh/README.md) at successive refinements by a factor of six. If $H_m$ tests fail before the last pass, [Lean bounds every return](extensions/mesh/MeshReturn.lean) by $968m^2e(\alpha)<(H_m+21)^2$ from the first zero to $1/2$.
 * [Every physical ring](extensions/tilt/README.md) satisfies $|E_N(\alpha)-Ne(\alpha)|\le1/4$ for all $N\ge3$ and $0\le\alpha\le1/2$, with a smaller allowance depending on the energies. [Lean proves both directions](extensions/tilt/TiltError.lean) by shifting the coupling of an open chain and averaging over cuts of a ring.
 * [A sparse grid of $m+1$ counts](extensions/probe/README.md) tests every coupling in $[11/24,1/2]$ on $36m^2$ sites. A pass bounds the density by $1/(2m^2)$ throughout a cell. A failure proves positivity there. [Lean proves](extensions/probe/ProbeOmitted.lean) that the number of failures before the last pass, divided by $24m$, converges to the total length of all returns to positive density above the first zero.
