@@ -1,0 +1,120 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+'Theory.KitaevCut.Turn.Falling.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Falling.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.below_falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Falling.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Falling.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.falling_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.positive_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.negative_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.closed_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Falling.mem_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Falling.nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.top_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.gap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.added_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.rising_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.t_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.weight_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.unit_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.direction_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.t_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.j_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.t_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.added_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.other_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.boundary_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.boundary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.exists_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.unit_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.boundary_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.summable_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.not_summable_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.small_implies_severe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.summable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.harmonic_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.upper_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_iff_no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.Chain.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.large_of_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.return_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.frequent_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_of_large_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_of_root_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.test_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_of_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Turn.single_of_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 58 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Replayed 109 declarations across 12 modules.
