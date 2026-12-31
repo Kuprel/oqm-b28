@@ -1,0 +1,316 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking PinRowWalk
+Checking PinRowCharge
+Checking PinRowContract
+Checking PinRowLimit
+Checking PinRowIdle
+Checking PinRowEigen
+Checking PinRowTail
+Checking PinRowTable
+Checking PinRowSeries
+Checking PinRowOrder
+Checking PinRowCompare
+Checking PinRowDensity
+Checking PinRowEscape
+Checking PinRowTest
+Checking HingeSignal
+Checking HingePairs
+Checking HingeDegree
+Checking HingeChange
+Checking HingeInversion
+Checking HingeLimit
+Checking HingeReturn
+Checking ShadeCone
+Checking ShadeFlips
+Checking ShadeBlocks
+Checking ShadeStable
+Checking ShadeReserve
+Checking ShadeReplace
+Checking ShadeFields
+Checking ShadePairing
+Checking ShadeRatio
+Checking ShadeSearch
+Checking ArrowRaise
+Checking ArrowCopy
+Checking ArrowShift
+Checking ArrowPencil
+Checking ArrowFlux
+Checking ArrowLimit
+Checking ArrowCompare
+Checking ArrowEndpoint
+Checking ArrowReturn
+'Theory.KitaevCut.Arrow.remove_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.remove_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.remove_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.split_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.paint_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.remove_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.slide_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.scale_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.square_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.on_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.skew_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.flow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.to_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.some_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.gain_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.change_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.gain_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.gain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.gain_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.long_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.sum_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forward_singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.gain_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.at_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.at_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.Fourier_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.Fourier_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.first_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.forced_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Arrow.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 54 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TurnRoots complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnSign complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnPair complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnSize complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBoundary complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of TurnChain complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnVariation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnRare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnEnd complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TurnTest complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TurnBounds complete.
+Read 30 declarations from 1 project modules.
+Distinct constants 30. Unsafe or partial entries 0.
+Verified 30 declaration types in the replayed kernel environment.
+Kernel replay of PinRowWalk complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCharge complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowContract complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of PinRowLimit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowIdle complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEigen complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTail complete.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTable complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowSeries complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PinRowOrder complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of PinRowCompare complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PinRowDensity complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PinRowEscape complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of PinRowTest complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HingeSignal complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of HingePairs complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HingeDegree complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of HingeChange complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of HingeInversion complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeLimit complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HingeReturn complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeCone complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFlips complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ShadeBlocks complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ShadeStable complete.
+Read 19 declarations from 1 project modules.
+Distinct constants 19. Unsafe or partial entries 0.
+Verified 19 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReserve complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ShadeReplace complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ShadeFields complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ShadePairing complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ShadeRatio complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of ShadeSearch complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArrowRaise complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of ArrowCopy complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArrowShift complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ArrowPencil complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ArrowFlux complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of ArrowLimit complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArrowCompare complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArrowEndpoint complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArrowReturn complete.
+Replayed 563 declarations across 52 modules.
