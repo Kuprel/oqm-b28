@@ -25,6 +25,8 @@ The [axiom checks](extensions/below/records/axioms.txt) and [replay of the three
 
 This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8.0). The existence of a single transition remains open.
 
+The [nine-page note on path counts](output/pdf/B28-paths.pdf) gives integer sequences converging to the first zero and to the width of the widest interval of positive density between zeros. It includes the finite walk, the proof of both limits, a table through 18 sites and links to Lean. The [Typst source](paper/B28-paths.typ) is included.
+
 The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero density from one spin and how to certify positive density from a finite sum of boundary responses. It includes the sign argument and links each theorem to its Lean proof. The [Typst source](paper/B28-spin.typ) is included.
 
 * The [last selected index and largest gap](extensions/pathgap/README.md) in a table of path counts give two limits. They recover $p$ and the width of the widest possible return to positive density between zeros. The latter limit exists unconditionally. Lean proves that a single transition is equivalent to a largest gap of $o(N^2)$. The [largest gap](extensions/pathgap/records/selected.log) equals one through 18 sites.
