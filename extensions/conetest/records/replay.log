@@ -1,0 +1,166 @@
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking CutDirection
+Checking ConeTestCompare
+Checking ConeTestProduct
+Checking ConeTestColumns
+Checking ConeTestRun
+Checking ConeTestCase1
+Checking ConeTestCase2
+Checking ConeTestCase3
+Checking ConeTestCase4
+Checking ConeTestCase5
+Checking ConeTestCase6
+Checking ConeTestCase7
+Checking ConeTestGlobal
+Checking ConeTestSizes
+'Theory.KitaevCut.ConeTest.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.dot_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.flipHead_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.cast_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.cast_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.basis_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.eval_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.raw_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.valid_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.rows_iff' depends on axioms: [propext]
+'Theory.KitaevCut.ConeTest.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.monotone_of_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run1' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run2' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run3' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run4' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run5' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run6' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.run7' does not depend on any axioms
+'Theory.KitaevCut.ConeTest.size7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.single_of_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.from_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ConeTest.range_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 36 statements.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutPin complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of SpliceArm complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceEigen complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of SpliceTwin complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of SpliceProduct complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCross complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SpliceBound complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCriterion complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceRate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of SpliceSignal complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceInterval complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCompare complete.
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.applyInt._unsafe_rec
+Read 33 declarations from 1 project modules.
+Distinct constants 33. Unsafe or partial entries 1.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestProduct complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestColumns complete.
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.index._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.allRows._unsafe_rec
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 2.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestRun complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase1 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase2 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase3 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase4 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase5 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase6 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCase7 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestGlobal complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestSizes complete.
+Replayed 252 declarations across 25 modules.
