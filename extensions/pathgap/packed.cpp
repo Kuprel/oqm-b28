@@ -101,7 +101,7 @@ Layer product(const std::vector<Row>& rows, const Layer& a, const Layer& b,
     return p;
 }
 
-unsigned compare(const Layer& p, const Layer& next, unsigned n) {
+unsigned compare(const Layer& p, const Layer& next, unsigned n, bool chart = false) {
     const unsigned k = p.size()-1;
     check(next.size() == k+2, "lengths");
     const unsigned long m = 1UL << (n-1);
@@ -114,6 +114,7 @@ unsigned compare(const Layer& p, const Layer& next, unsigned n) {
         if (j+2 <= k+1) d -= next[j+2];
         check(d >= 0 && mpz_divisible_ui_p(d.get_mpz_t(),m), "singleton coefficient");
         d /= m;
+        if (chart) std::cout << n << ' ' << k << ' ' << j << ' ' << p[j] << ' ' << d << '\n';
         if (j && d*p[j-1] <= prev*p[j]) {
             std::cerr << "N=" << n << " k=" << k << " j=" << j << '\n';
             throw std::runtime_error("strict comparison");
@@ -132,10 +133,11 @@ void print_table(unsigned n, const Layer& p) {
 
 // Check every length in order without matrix products at half length.
 // One packed vector per orbit suffices for each of the two working layers.
-void all_lengths(unsigned n, const std::vector<Row>& rows, unsigned bits) {
+void all_lengths(unsigned n, const std::vector<Row>& rows, unsigned bits, bool ratios) {
     const unsigned depth = n*n;
     Layer a(rows.size(),1), b(rows.size()), p(depth+1);
-    unsigned strict = 0;
+    unsigned strict = 0, endpoints = 0;
+    Layer previous(1, 1UL << (n-1));
     Integer base = 1UL << (n-1);
     for (unsigned k = 1; k <= depth; ++k) {
         advance(rows,a,b,bits);
@@ -150,10 +152,32 @@ void all_lengths(unsigned n, const std::vector<Row>& rows, unsigned bits) {
         }
         base *= n;
         check(total == 0 && p[0] == base && p[1] == 2*k*base, "base coefficients");
+        if (ratios) {
+            Layer row(p.begin(),p.begin()+k+1);
+            endpoints += compare(previous,row,n);
+            previous.swap(row);
+        }
         for (unsigned j = 1; j < k; ++j) {
             check((j+1)*p[j+1] < (2*k-j)*p[j], "adjacent comparison");
             ++strict;
         }
+    }
+    // One further free row is needed for the endpoint fractions at depth.
+    if (ratios) {
+        advance(rows,a,b,bits);
+        Integer total = 0;
+        for (std::size_t i = 0; i < rows.size(); ++i)
+            mpz_addmul_ui(total.get_mpz_t(), b[i].get_mpz_t(), rows[i].weight);
+        Layer last(depth+2);
+        for (auto& x : last) {
+            mpz_fdiv_r_2exp(x.get_mpz_t(), total.get_mpz_t(), bits);
+            total >>= bits;
+        }
+        check(total == 0 && last[0] == n*base && last[1] == 2*(depth+1)*last[0], "extra row");
+        endpoints += compare(previous,last,n);
+        check(endpoints*2 == depth*(depth+1), "fraction count");
+        std::cerr << "N=" << n << " lengths=" << depth << " ratios=" << endpoints
+                  << " last_mod_1000000007=" << last.back() % 1000000007UL << std::endl;
     }
     Integer right;
     mpz_ui_pow_ui(right.get_mpz_t(), n, depth);
@@ -188,7 +212,8 @@ void run(unsigned n, const std::string& mode) {
     mpz_ui_pow_ui(bound.get_mpz_t(), 4*n, length+2);
     bound <<= n-1;
     const unsigned bits = mpz_sizeinbase(bound.get_mpz_t(), 2);
-    if (mode == "--all") return all_lengths(n,rows,bits);
+    if (mode == "--all" || mode == "--joint")
+        return all_lengths(n,rows,bits,mode == "--joint");
     Layer a(rows.size(),1), b(rows.size());
     for (unsigned k = 0; k < length/2; ++k) {
         advance(rows,a,b,bits);
@@ -202,9 +227,9 @@ void run(unsigned n, const std::string& mode) {
     advance(rows,a,b,bits);
     auto p1 = product(rows,a,b,length+1,bits,n);
     auto p2 = product(rows,b,b,length+2,bits,n);
-    const unsigned first = compare(p,p1,n);
+    const unsigned first = compare(p,p1,n,mode == "--chart");
     const unsigned second = compare(p1,p2,n);
-    auto& log = table ? std::cerr : std::cout;
+    auto& log = (table || mode == "--chart") ? std::cerr : std::cout;
     log << "N=" << n << " orbits=" << rows.size() << " even=" << length
         << " strict=" << first+second << " bits=" << bits
         << " last_mod_1000000007=" << p2.back() % 1000000007UL
@@ -215,8 +240,9 @@ void run(unsigned n, const std::string& mode) {
 int main(int argc, char** argv) try {
     check(argc > 2, "usage: packed MODE SIZE [SIZE ...]");
     const std::string mode = argv[1];
-    check(mode == "--counts" || mode == "--endpoints" || mode == "--all" || mode == "--both",
-          "choose --counts, --endpoints, --all, or --both");
+    check(mode == "--counts" || mode == "--endpoints" || mode == "--all" || mode == "--both" ||
+          mode == "--joint" || mode == "--chart",
+          "choose --counts, --endpoints, --all, --both, --joint, or --chart");
     for (int i = 2; i < argc; ++i) {
         std::size_t pos = 0;
         const auto n = std::stoul(argv[i], &pos);
