@@ -1,0 +1,11 @@
+N=3 cyclic=1 dimension=2 mixed=0 pairs_examined=0 squares=0 excluded=0 scaled=0 max_step=0 failed=0
+N=4 cyclic=1 dimension=2 mixed=0 pairs_examined=0 squares=0 excluded=0 scaled=0 max_step=0 failed=0
+N=5 cyclic=1 dimension=4 mixed=0 pairs_examined=0 squares=0 excluded=0 scaled=0 max_step=0 failed=0
+N=6 cyclic=1 dimension=6 mixed=0 pairs_examined=0 squares=0 excluded=0 scaled=0 max_step=0 failed=0
+N=7 cyclic=1 dimension=10 mixed=4 pairs_examined=6 squares=0 excluded=0 scaled=0 max_step=1 failed=0
+N=8 cyclic=1 dimension=16 mixed=5 pairs_examined=12 squares=0 excluded=0 scaled=0 max_step=1 failed=0
+N=9 cyclic=1 dimension=30 mixed=24 pairs_examined=584 squares=0 excluded=0 scaled=0 max_step=1 failed=0
+N=10 cyclic=1 dimension=52 mixed=49 pairs_examined=3996 squares=0 excluded=0 scaled=0 max_step=1 failed=0
+N=11 cyclic=1 dimension=94 mixed=91 pairs_examined=41748 squares=1 excluded=0 scaled=0 max_step=1 failed=0
+N=12 cyclic=1 dimension=172 mixed=169 pairs_examined=316837 squares=1 excluded=0 scaled=0 max_step=1 failed=0
+N=13 cyclic=1 dimension=316 mixed=313 pairs_examined=2479283 squares=1 excluded=0 scaled=3 max_step=8 failed=0
