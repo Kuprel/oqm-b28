@@ -1,0 +1,132 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking KinkSquarePin
+Checking KinkSquareSplit
+Checking KinkSquareBound
+Checking KinkSquareLoss
+Checking KinkSquareTest
+Checking TurnFlowPair
+Checking TurnFlowSquare
+Checking TurnFlowSurge
+Checking TurnFlowWitness
+Checking TurnFlowTest
+Checking TurnFlowSeries
+'Theory.KitaevCut.TurnFlow.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.apply_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.zero_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.pin_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.pair_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.excluded_by_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.point_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.selected_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TurnFlow.single_sparse_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 32 statements.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowPair complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowSquare complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowSurge complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowWitness complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowTest complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TurnFlowSeries complete.
+Replayed 51 declarations across 6 modules.
