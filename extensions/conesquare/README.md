@@ -22,6 +22,12 @@ There is also an obstruction to the previous row test for a fixed coefficient. L
 
 The [polynomial argument](ConeSquareForm.lean) and [ring comparison](ConeSquareBound.lean) give $\alpha^2 E_N(\beta)\le\beta^2 E_N(\alpha)$ for $0<\alpha<\beta<1/2$ when all coefficients pass. The same file states the conditional implication at unbounded sizes. The test controls every nonnegative vector of class amplitudes. The energy comparison itself only uses a ground vector. [Lean rules out the test](../conelimit/README.md) on all rings with at least $10^{65}$ sites. The one-transition question remains open.
 
+## A separation on a physical ring
+
+The [15-site integer check](large.log) uses 1,096 rotation classes. In this calculation the original row test has a genuine obstruction at degree one. The checker exhibits a negative quadratic form on a nonnegative vector after discarding positive off-diagonal entries. By [the rejection theorem](ConeSquareReject.lean), changing the positive weights alone cannot fix that coefficient.
+
+Retaining one square at pivot 49 works at each of degrees one through four. All the other coefficients pass without a square. The run took about five hours on one CPU. The computation uses GMP outside Lean.
+
 ## Reproduction
 
 From the B28 directory with the pinned Lean toolchain,
@@ -39,6 +45,8 @@ From this directory with GMP development headers,
 nice -n 10 c++ -O3 -std=c++17 square.cpp -lgmp -o square
 nice -n 10 ./square 3 4 5 6 7 8 9 10 11 12 13 > result.log
 cmp result.log small.log
+nice -n 10 ./square 15 > result15.log
+cmp result15.log large.log
 ```
 
 The [exact program](square.cpp) checks the [row and coefficient recurrence](../coneweights/README.md) and the weighted comparisons. In this [regression run](small.log) it exercises pivot 49, indexed from zero, on the degree-one coefficients for 11, 12 and 13 sites. The count `pairs_examined` includes negative off-diagonal pairs in every attempted comparison, including the initial tests before the pivot. These are external integer calculations. The Lean replay verifies the mathematical rules separately.
