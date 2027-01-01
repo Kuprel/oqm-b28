@@ -1,0 +1,145 @@
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking PackedCutTest
+Checking PackedCutSound
+Checking PackedCutResult
+Checking PackedCutData
+Checking PackedCutCase0
+Checking PackedCutCase1
+Checking PackedCutCase2
+Checking PackedCutCase3
+Checking PackedCutCase4
+Checking PackedCutCase5
+Checking PackedCutCase6
+Checking PackedCutCase7
+Checking PackedCutCase8
+Checking PackedCutCase9
+Checking PackedCutCase10
+Checking PackedCutCases
+'Theory.KitaevCut.PackedCut.pk_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.dig_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.dig_pk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.broadcast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.dig_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.small_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.digit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.flipHead_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.cast_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.cast_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.act_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.inc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.residual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.residual_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.err_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.cast_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.err_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.every_true' depends on axioms: [propext]
+'Theory.KitaevCut.PackedCut.isVac_true' depends on axioms: [propext]
+'Theory.KitaevCut.PackedCut.sigma_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.sigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.steps_true' depends on axioms: [propext, Quot.sound]
+'Theory.KitaevCut.PackedCut.rows_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.rows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.rows_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.checked_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.checked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.checked_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.StrictTable.oneColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.StrictTable.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.StrictTable.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.check10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.single_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 48 statements.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutDigit complete.
+Read 23 declarations from 1 project modules.
+Distinct constants 23. Unsafe or partial entries 0.
+Verified 23 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutAction complete.
+Read 25 declarations from 1 project modules.
+Distinct constants 25. Unsafe or partial entries 0.
+Verified 25 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutZero complete.
+Read 51 declarations from 1 project modules.
+Distinct constants 51. Unsafe or partial entries 0.
+Verified 51 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutTest complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutSound complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutResult complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutData complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase0 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase1 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase2 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase3 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase4 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase5 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase6 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase7 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase8 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase9 complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCase10 complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of PackedCutCases complete.
+Replayed 206 declarations across 19 modules.
