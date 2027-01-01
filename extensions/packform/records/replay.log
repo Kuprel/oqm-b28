@@ -1,0 +1,89 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking KinkWindowProject
+Checking KinkWindowCone
+Checking KinkWindowBudget
+Checking KinkWindowTest
+Checking KinkMatrixBasic
+Checking KinkMatrixAlgebra
+Checking KinkMatrixDiag
+Checking KinkMatrixRead
+Checking KinkMatrixData
+Checking KinkMatrixInterpolate
+Checking KinkMatrixRows
+Checking KinkMatrixCharge
+Checking KinkMatrixReflect
+Checking KinkMatrixLayout
+Checking KinkMatrixVisible
+Checking PackFormRadix
+Checking PackFormAction
+Checking PackFormCheck
+Checking PackFormPoint
+Checking PackFormSegment
+'Theory.KitaevCut.PackForm.stride_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.single' depends on axioms: [propext]
+'Theory.KitaevCut.PackForm.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.strict_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackForm.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 13 statements.
+Read 34 declarations from 1 project modules.
+Distinct constants 34. Unsafe or partial entries 0.
+Verified 34 declaration types in the replayed kernel environment.
+Kernel replay of PackFormRadix complete.
+Read 51 declarations from 1 project modules.
+Distinct constants 51. Unsafe or partial entries 0.
+Verified 51 declaration types in the replayed kernel environment.
+Kernel replay of PackFormAction complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of PackFormCheck complete.
+Read 28 declarations from 1 project modules.
+Distinct constants 28. Unsafe or partial entries 0.
+Verified 28 declaration types in the replayed kernel environment.
+Kernel replay of PackFormPoint complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PackFormSegment complete.
+Replayed 130 declarations across 5 modules.
