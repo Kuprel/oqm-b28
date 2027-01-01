@@ -1,0 +1,29 @@
+import LowMirrorTest
+
+#print axioms Theory.KitaevCut.LowMirror.symmetric
+#print axioms Theory.KitaevCut.LowMirror.left_min
+#print axioms Theory.KitaevCut.LowMirror.size_bound
+#print axioms Theory.KitaevCut.LowMirror.pos
+#print axioms Theory.KitaevCut.LowMirror.lt
+#print axioms Theory.KitaevCut.LowMirror.negative
+#print axioms Theory.KitaevCut.LowMirror.select
+#print axioms Theory.KitaevCut.LowMirror.interval
+#print axioms Theory.KitaevCut.LowMirror.necessary
+#print axioms Theory.KitaevCut.LowMirror.length_split
+#print axioms Theory.KitaevCut.LowMirror.transpose_ne
+#print axioms Theory.KitaevCut.LowMirror.shorter
+#print axioms Theory.KitaevCut.LowMirror.short
+#print axioms Theory.KitaevCut.LowMirror.angle
+#print axioms Theory.KitaevCut.LowMirror.zero_gap
+#print axioms Theory.KitaevCut.LowMirror.projection
+#print axioms Theory.KitaevCut.LowMirror.lower
+#print axioms Theory.KitaevCut.LowMirror.pair_zero
+#print axioms Theory.KitaevCut.LowMirror.reject
+#print axioms Theory.KitaevCut.LowMirror.no_certificate
+#print axioms Theory.KitaevCut.LowMirror.value
+#print axioms Theory.KitaevCut.LowMirror.witness
+#print axioms Theory.KitaevCut.LowMirror.fail
+#print axioms Theory.KitaevCut.LowMirror.no_checks
+#print axioms Theory.KitaevCut.LowMirror.excluded
+#print axioms Theory.KitaevCut.LowMirror.single
+#print axioms Theory.KitaevCut.LowMirror.single_simple

@@ -1,0 +1,122 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking HalfChargeSpace
+Checking HalfChargeLift
+Checking HalfChargeKernel
+Checking HalfChargeBound
+Checking HalfChargeInterval
+Checking HalfChargeWitness
+Checking HalfChargeForm
+Checking HalfChargeTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking LowMirrorMinimum
+Checking LowMirrorSelect
+Checking LowMirrorAngle
+Checking LowMirrorGap
+Checking LowMirrorLinear
+Checking LowMirrorQuadratic
+Checking LowMirrorTest
+'Theory.KitaevCut.LowMirror.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.left_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.length_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.transpose_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.zero_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.no_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.no_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LowMirror.single_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 27 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorMinimum complete.
+Read 23 declarations from 1 project modules.
+Distinct constants 23. Unsafe or partial entries 0.
+Verified 23 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorSelect complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorAngle complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorGap complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorLinear complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorQuadratic complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of LowMirrorTest complete.
+Replayed 68 declarations across 7 modules.
