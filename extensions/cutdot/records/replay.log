@@ -1,0 +1,86 @@
+Checking CutDirection
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+Checking CutShiftMask
+Checking CutShiftCharge
+Checking CutBlocksAxes
+Checking CutBlocksAction
+Checking CutBlocksBias
+Checking CutBlocksInput
+Checking CutBlocksBox
+Checking CutBlocksEquality
+Checking CutBlocksRoot
+Checking CutDotDigit
+Checking CutDotProduct
+Checking CutDotReverse
+Checking CutDotExact
+Checking CutDotBlocks
+'Theory.KitaevCut.CutDot.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.cross_left' does not depend on any axioms
+'Theory.KitaevCut.CutDot.cross_right' does not depend on any axioms
+'Theory.KitaevCut.CutDot.cross_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.cross_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.same' depends on axioms: [propext, Quot.sound]
+'Theory.KitaevCut.CutDot.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.dot_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutDot.total_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 19 statements.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of CutDotDigit complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutDotProduct complete.
+Read 38 declarations from 1 project modules.
+Distinct constants 38. Unsafe or partial entries 0.
+Verified 38 declaration types in the replayed kernel environment.
+Kernel replay of CutDotReverse complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of CutDotExact complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of CutDotBlocks complete.
+Replayed 100 declarations across 5 modules.
