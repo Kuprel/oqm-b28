@@ -1,0 +1,88 @@
+Checking CutDirection
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking ArmDropTrial
+Checking ArmDropMinimum
+Checking ArmDropSlope
+Checking ArmDropForce
+Checking ArmDropLimit
+Checking ArmDropRange
+Checking ArmDropTest
+Checking ArmDropMatrix
+'Theory.KitaevCut.ArmDrop.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.at_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.slope_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.trial_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.compact_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.cost_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.minimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.left_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.left_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.steep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.level_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.level_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.cost_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.choose_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.single_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.quadratic_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.delta_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.target_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.cert_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmDrop.single_of_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 34 statements.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropTrial complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropMinimum complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropSlope complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropForce complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropLimit complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropRange complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropTest complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of ArmDropMatrix complete.
+Replayed 54 declarations across 8 modules.

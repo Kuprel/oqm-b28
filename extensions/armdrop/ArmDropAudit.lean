@@ -1,0 +1,36 @@
+import ArmDropMatrix
+
+#print axioms Theory.KitaevCut.ArmDrop.weight_pos
+#print axioms Theory.KitaevCut.ArmDrop.trial
+#print axioms Theory.KitaevCut.ArmDrop.at_point
+#print axioms Theory.KitaevCut.ArmDrop.slope_sq
+#print axioms Theory.KitaevCut.ArmDrop.trial_continuous
+#print axioms Theory.KitaevCut.ArmDrop.cost_mono
+#print axioms Theory.KitaevCut.ArmDrop.compact_min
+#print axioms Theory.KitaevCut.ArmDrop.cost_continuous
+#print axioms Theory.KitaevCut.ArmDrop.minimize
+#print axioms Theory.KitaevCut.ArmDrop.drop
+#print axioms Theory.KitaevCut.ArmDrop.left_step
+#print axioms Theory.KitaevCut.ArmDrop.left_limit
+#print axioms Theory.KitaevCut.ArmDrop.steep
+#print axioms Theory.KitaevCut.ArmDrop.force
+#print axioms Theory.KitaevCut.ArmDrop.finite
+#print axioms Theory.KitaevCut.ArmDrop.level_pos
+#print axioms Theory.KitaevCut.ArmDrop.level_zero
+#print axioms Theory.KitaevCut.ArmDrop.cost_limit
+#print axioms Theory.KitaevCut.ArmDrop.cost_eq
+#print axioms Theory.KitaevCut.ArmDrop.choose_shift
+#print axioms Theory.KitaevCut.ArmDrop.pair
+#print axioms Theory.KitaevCut.ArmDrop.window
+#print axioms Theory.KitaevCut.ArmDrop.interval
+#print axioms Theory.KitaevCut.ArmDrop.large
+#print axioms Theory.KitaevCut.ArmDrop.necessary
+#print axioms Theory.KitaevCut.ArmDrop.strong
+#print axioms Theory.KitaevCut.ArmDrop.single
+#print axioms Theory.KitaevCut.ArmDrop.single_scaled
+#print axioms Theory.KitaevCut.ArmDrop.quadratic_nonneg
+#print axioms Theory.KitaevCut.ArmDrop.paired
+#print axioms Theory.KitaevCut.ArmDrop.delta_form
+#print axioms Theory.KitaevCut.ArmDrop.target_form
+#print axioms Theory.KitaevCut.ArmDrop.cert_bound
+#print axioms Theory.KitaevCut.ArmDrop.single_of_matrices
