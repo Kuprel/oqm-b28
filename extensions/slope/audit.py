@@ -1,4 +1,4 @@
-"""Check the coverage, orbit counts and integer gaps recorded by slope.cpp.
+"""Check the coverage, orbit counts and integer gaps recorded by slope.cpp and boost.cpp.
 
 This file checks a transcript. Run the C++ calculation to certify the
 underlying rows of the matrix as well.
@@ -48,6 +48,6 @@ if __name__ == "__main__":
         raise RuntimeError("Assertions are required")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("log", type=Path, nargs="?", default=Path(__file__).with_name("verification.log"))
-    parser.add_argument("--last", type=int, default=32)
+    parser.add_argument("--last", type=int, default=33)
     args = parser.parse_args()
     check(args.log, args.last)

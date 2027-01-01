@@ -2,7 +2,7 @@
 
 [Concavity](SlopeForm.lean) · [Secant proof](SlopeInterval.lean) · [Positive vectors](SlopeRows.lean) · [Integer reduction](SlopeInteger.lean) · [Mean occupation](SlopeMean.lean) · [Limit argument](SlopeLimit.lean)
 
-Put $t=1/\alpha-2$ and $\lambda_N(t)=2E_N(\alpha)/\alpha^2$. For each $3\le N\le 32$ we find that $\lambda_N(t)$ is **strictly increasing on the whole interval** $[0.129,0.174]$. This is the range $1000/2174\le\alpha\le1000/2129$. The numerical certificate consists of 334 interval tests in total. The [transcript](verification.log) lists the integer inequalities.
+Put $t=1/\alpha-2$ and $\lambda_N(t)=2E_N(\alpha)/\alpha^2$. For each $3\le N\le 33$ we find that $\lambda_N(t)$ is **strictly increasing on the whole interval** $[0.129,0.174]$. This is the range $1000/2174\le\alpha\le1000/2129$. The numerical certificate consists of 352 interval tests in total. The [transcript](verification.log) lists the integer inequalities.
 
 If the tests succeeded for an unbounded sequence of sizes, then for $0.4601\le p<\beta\le 1000/2129$ we could divide the comparison by $N$ and pass to the limit. This would give $e(\beta)/\beta^2\le e(p)/p^2=0$. The [limit proof](SlopeLimit.lean) allows a bounded additive error in a comparison between two fixed parameters. To conclude a single transition by this route one also needs zero density on $[1000/2129,1/2]$. The finite calculations establish neither infinite-size hypothesis.
 
@@ -39,17 +39,22 @@ D(l-h)+2aN(c-b)C.
 $$
 Thus the real interval $[a/D,b/D]$ is covered. The next cell begins at $b$. The first starts at $516$ and the last reaches at least $696$.
 
-Vectors are bounded by $2^{52}$ and there are at most 32 summands in each raw sum. Those sums are at most $2^{57}$. With $p\le850$, the integer products including the factor $C$ have magnitude below $2^{94}$ and are formed with signed 128-bit arithmetic. The program also bounds each quotient in magnitude by $2^{59}$ before converting to a signed 64-bit integer. It forms the gap in 128-bit arithmetic.
+Vectors are bounded by $2^{52}$ and there are at most 33 summands in each raw sum. Those sums are below $2^{58}$. With $p\le850$, the integer products including the factor $C$ have magnitude below $2^{94}$ and are formed with signed 128-bit arithmetic. The program also bounds each quotient in magnitude by $2^{59}$ before converting to a signed 64-bit integer. It forms the gap in 128-bit arithmetic.
+
+The [33-site calculation](boost.cpp) uses 64-bit words and 32-bit class labels for 130,150,588 rotation classes. It extrapolates from up to four previous proposals. The same integer checks apply to every row. Its [18 cells](verification.log) extend the calculation through 33 sites.
 
 ## Reproduction
 
 Run at the repository root after the [Lean setup](../../README.md#verify-the-proofs). The Lean checker audits 34 results and replays 244 declarations across 12 modules, including the dependencies. Its [log](../../verification/lean438/Slope.log) covers the mathematical reduction. The C++ computations supply its integer-vector hypotheses.
 
 ```sh
-lake env python3 extensions/slope/check.py
+nice -n 10 lake env python3 -B extensions/slope/check.py
 python3 extensions/slope/audit.py
 c++ -std=c++17 -Wall -Wextra -O3 -fno-fast-math -march=native extensions/slope/slope.cpp -o /tmp/b28-slope
 nice -n 10 /tmp/b28-slope 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 > /tmp/b28-slope.log
+c++ -std=c++17 -Wall -Wextra -O3 -fno-fast-math -march=native extensions/slope/boost.cpp -o /tmp/b28-boost
+nice -n 10 /tmp/b28-boost 33 > /tmp/b28-boost.log
+tail -n +2 /tmp/b28-boost.log >> /tmp/b28-slope.log
 python3 extensions/slope/audit.py /tmp/b28-slope.log
 ```
 
