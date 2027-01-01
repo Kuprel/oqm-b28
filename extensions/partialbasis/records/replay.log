@@ -1,0 +1,141 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+'Theory.KitaevCut.PartialBasis.inverse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.had_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.pivot_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.both_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.pivot_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.find_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.split_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PartialBasis.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 26 statements.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisLeft complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisMatrix complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisAngle complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisSector complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisBond complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of PartialBasisTest complete.
+Replayed 65 declarations across 6 modules.
