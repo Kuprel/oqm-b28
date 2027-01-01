@@ -1,0 +1,34 @@
+import FractionGrid
+
+#print axioms Theory.KitaevCut.Fraction.pin_bounds
+#print axioms Theory.KitaevCut.Fraction.volume
+#print axioms Theory.KitaevCut.Fraction.cost_limit
+#print axioms Theory.KitaevCut.Fraction.rate_limit
+#print axioms Theory.KitaevCut.Fraction.lower
+#print axioms Theory.KitaevCut.Fraction.upper
+#print axioms Theory.KitaevCut.Fraction.positive
+#print axioms Theory.KitaevCut.Fraction.bends
+#print axioms Theory.KitaevCut.Fraction.secant
+#print axioms Theory.KitaevCut.Fraction.pressure_lt
+#print axioms Theory.KitaevCut.Fraction.pressure_ratio
+#print axioms Theory.KitaevCut.Fraction.slope_limit
+#print axioms Theory.KitaevCut.Fraction.separate
+#print axioms Theory.KitaevCut.Fraction.bridges
+#print axioms Theory.KitaevCut.Fraction.spread
+#print axioms Theory.KitaevCut.Fraction.strong
+#print axioms Theory.KitaevCut.Fraction.force
+#print axioms Theory.KitaevCut.Fraction.at_fraction
+#print axioms Theory.KitaevCut.Fraction.shared
+#print axioms Theory.KitaevCut.Fraction.on_multiples
+#print axioms Theory.KitaevCut.Fraction.rational
+#print axioms Theory.KitaevCut.Fraction.fixed_interval
+#print axioms Theory.KitaevCut.Fraction.uniform_block
+#print axioms Theory.KitaevCut.Fraction.incompatible
+#print axioms Theory.KitaevCut.Fraction.missing
+#print axioms Theory.KitaevCut.Fraction.location
+#print axioms Theory.KitaevCut.Fraction.dense
+#print axioms Theory.KitaevCut.Fraction.obstruction
+#print axioms Theory.KitaevCut.Fraction.single
+#print axioms Theory.KitaevCut.Fraction.grid
+#print axioms Theory.KitaevCut.Fraction.diagonal
+#print axioms Theory.KitaevCut.Fraction.local_test
