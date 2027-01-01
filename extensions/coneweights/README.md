@@ -82,11 +82,12 @@ The [checker](check.py) builds three [inverse charge](../inversecone/README.md) 
 
 ## Finite results
 
-The [GMP program](cone.cpp) passed the test on the full odd sector for $3\le N\le10$ and on rotation classes for $3\le N\le14$. It recomputes the row at every odd word, including all nonrepresentatives. See the [complete log](verification.log). These are external exact calculations. The Lean checker proves the general implication separately.
+The [GMP program](cone.cpp) passed the test on the full odd sector for $3\le N\le11$ and on rotation classes for $3\le N\le14$. It recomputes the row at every odd word, including all nonrepresentatives. See the [complete log](verification.log). These are external exact calculations. The Lean checker proves the general implication separately.
 
 | Sites | Grouping | Dimension | Coefficients with a negative pair | Coefficients needing a nonconstant weight |
 | ---: | --- | ---: | ---: | ---: |
 | 10 | None | 512 | 509 | 0 |
+| 11 | None | 1024 | 1021 | 164 |
 | 12 | Rotation | 172 | 169 | 0 |
 | 13 | Rotation | 316 | 313 | 3 |
 | 14 | Rotation | 586 | 583 | 24 |
@@ -99,7 +100,7 @@ From this directory, with GMP development headers installed,
 
 ```sh
 c++ -O3 -std=c++17 cone.cpp -lgmp -o cone
-nice -n 10 ./cone -3 -4 -5 -6 -7 -8 -9 -10 3 4 5 6 7 8 9 10 11 12 13 14 > result.log
+nice -n 10 ./cone -3 -4 -5 -6 -7 -8 -9 -10 -11 3 4 5 6 7 8 9 10 11 12 13 14 > result.log
 cmp result.log verification.log
 ```
 
