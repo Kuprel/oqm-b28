@@ -1,0 +1,59 @@
+Checking CutSeqStart
+Checking CutSeqSmall
+Checking CutSeqLarge
+Checking CutSeqResult
+'Theory.KitaevCut.CutBits.Enclosed.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.initial_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.initial_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.test16' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.simple16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.unique16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.derivative16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 37 statements.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CutSeqStart complete.
+Read 77 declarations from 1 project modules.
+Distinct constants 77. Unsafe or partial entries 0.
+Verified 77 declaration types in the replayed kernel environment.
+Kernel replay of CutSeqSmall complete.
+Read 28 declarations from 1 project modules.
+Distinct constants 28. Unsafe or partial entries 0.
+Verified 28 declaration types in the replayed kernel environment.
+Kernel replay of CutSeqLarge complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of CutSeqResult complete.
+Replayed 114 declarations across 4 modules.
