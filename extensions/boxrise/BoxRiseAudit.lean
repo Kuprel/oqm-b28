@@ -1,0 +1,34 @@
+import BoxRiseSparse
+
+#print axioms Theory.KitaevPauli.Ring.BoxRise.swap
+#print axioms Theory.KitaevPauli.Ring.BoxRise.choices_le
+#print axioms Theory.KitaevPauli.Ring.BoxRise.one_reverse
+#print axioms Theory.KitaevPauli.Ring.BoxRise.extend
+#print axioms Theory.KitaevPauli.Ring.BoxRise.scaled
+#print axioms Theory.KitaevPauli.Ring.BoxRise.extra_bound
+#print axioms Theory.KitaevPauli.Ring.BoxRise.base_lower
+#print axioms Theory.KitaevPauli.Ring.BoxRise.plus
+#print axioms Theory.KitaevPauli.Ring.BoxRise.base_eq
+#print axioms Theory.KitaevPauli.Ring.BoxRise.remove
+#print axioms Theory.KitaevPauli.Ring.BoxRise.both
+#print axioms Theory.KitaevPauli.Ring.BoxRise.half
+#print axioms Theory.KitaevPauli.Ring.BoxRise.count_mono
+#print axioms Theory.KitaevPauli.Ring.BoxRise.count_next
+#print axioms Theory.KitaevPauli.Ring.BoxRise.length_pos
+#print axioms Theory.KitaevPauli.Ring.BoxRise.cost_mono
+#print axioms Theory.KitaevPauli.Ring.BoxRise.cost_pos
+#print axioms Theory.KitaevPauli.Ring.BoxRise.one_step
+#print axioms Theory.KitaevPauli.Ring.BoxRise.crossing
+#print axioms Theory.KitaevPauli.Ring.BoxRise.diagonal
+#print axioms Theory.KitaevPauli.Ring.BoxRise.down
+#print axioms Theory.KitaevPauli.Ring.BoxRise.Relaxed.prob
+#print axioms Theory.KitaevPauli.Ring.BoxRise.Relaxed.mass_lower
+#print axioms Theory.KitaevPauli.Ring.BoxRise.Relaxed.bound
+#print axioms Theory.KitaevPauli.Ring.BoxRise.energy
+#print axioms Theory.KitaevPauli.Ring.BoxRise.many
+#print axioms Theory.KitaevPauli.Ring.BoxRise.stable
+#print axioms Theory.KitaevPauli.Ring.BoxRise.locate
+#print axioms Theory.KitaevPauli.Ring.BoxRise.distinct
+#print axioms Theory.KitaevPauli.Ring.BoxRise.failures
+#print axioms Theory.KitaevPauli.Ring.BoxRise.zero_of_sparse
+#print axioms Theory.KitaevPauli.Ring.BoxRise.single_of_sparse
