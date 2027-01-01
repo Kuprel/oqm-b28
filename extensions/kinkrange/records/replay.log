@@ -1,0 +1,79 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking KinkWindowProject
+Checking KinkWindowCone
+Checking KinkWindowBudget
+Checking KinkWindowTest
+Checking KinkMatrixBasic
+Checking KinkMatrixAlgebra
+Checking KinkMatrixDiag
+Checking KinkMatrixRead
+Checking KinkMatrixData
+Checking KinkMatrixInterpolate
+Checking KinkMatrixRows
+Checking KinkMatrixCharge
+Checking KinkMatrixReflect
+Checking KinkMatrixLayout
+Checking KinkMatrixVisible
+Checking KinkMatrixTables
+Checking KinkMatrixLayout4
+Checking KinkMatrixSignals
+Checking KinkMatrixLocal
+Checking KinkMatrixMaps
+Checking KinkMatrixWeight
+Checking KinkMatrixLeft98
+Checking KinkMatrixLeft130
+Checking KinkMatrixRight98
+Checking KinkMatrixRight130
+Checking KinkMatrixCore98
+Checking KinkMatrixCore130
+Checking KinkMatrixResult
+Checking KinkRangeUniform
+Checking KinkRangeTest
+'Theory.KitaevCut.KinkRange.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkRange.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkRange.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkRange.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkRange.single_of_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 5 statements.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkRangeUniform complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of KinkRangeTest complete.
+Replayed 11 declarations across 2 modules.
