@@ -1,0 +1,128 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking KinkSquarePin
+Checking KinkSquareSplit
+Checking KinkSquareBound
+Checking KinkSquareLoss
+Checking KinkSquareTest
+'Theory.KitaevCut.KinkSquare.pinned_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.pinned_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.pinned_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.free_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.free_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.free_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.pin_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.pin_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.pin_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.combo_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.combo_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.core_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.core_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.adjacent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.adjacent_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.free_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.reserve_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.distant_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.longer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.necessary_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.scale_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.average_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.local_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.single_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkSquare.single_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 38 statements.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkSquarePin complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkSquareSplit complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkSquareBound complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkSquareLoss complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of KinkSquareTest complete.
+Replayed 50 declarations across 5 modules.
