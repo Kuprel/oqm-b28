@@ -1,0 +1,110 @@
+Checking CutDirection
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking ArmDropTrial
+Checking ArmDropMinimum
+Checking ArmDropSlope
+Checking ArmDropForce
+Checking ArmDropLimit
+Checking ArmDropRange
+Checking ArmDropTest
+Checking ArmDropMatrix
+Checking ArmBarrierFirst
+Checking ArmBarrierLine
+Checking ArmBarrierEnding
+Checking ArmBarrierStrip
+Checking ArmBarrierTest
+Checking ArmBarrierWitness
+Checking ArmPairSlice
+Checking ArmPairAction
+Checking ArmPairParity
+Checking ArmPairCouple
+Checking ArmPairCone
+Checking ArmPairMass
+Checking ArmPairTest
+Checking ArmPairWitness
+'Theory.KitaevCut.ArmPair.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.at_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.sum_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.arm_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.part_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.slope_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.pick_onto' does not depend on any axioms
+'Theory.KitaevCut.ArmPair.part_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.square_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.strictly_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.at_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.vac_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.heavier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.forced_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.eventually_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.edge_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.single_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.gap_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.input_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.probe_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmPair.single_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 42 statements.
+Read 41 declarations from 1 project modules.
+Distinct constants 41. Unsafe or partial entries 0.
+Verified 41 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairSlice complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairAction complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairParity complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairCouple complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairCone complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairMass complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairTest complete.
+Read 31 declarations from 1 project modules.
+Distinct constants 31. Unsafe or partial entries 0.
+Verified 31 declaration types in the replayed kernel environment.
+Kernel replay of ArmPairWitness complete.
+Replayed 119 declarations across 8 modules.
