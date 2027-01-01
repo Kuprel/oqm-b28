@@ -1,0 +1,33 @@
+import ModalTest
+
+#print axioms Theory.KitaevPauli.Ring.Modal.inside
+#print axioms Theory.KitaevPauli.Ring.Modal.touch
+#print axioms Theory.KitaevPauli.Ring.Modal.approx
+#print axioms Theory.KitaevPauli.Ring.Modal.Contact.base
+#print axioms Theory.KitaevPauli.Ring.Modal.Contact.envelope
+#print axioms Theory.KitaevPauli.Ring.Modal.exists_peak
+#print axioms Theory.KitaevPauli.Ring.Modal.valid
+#print axioms Theory.KitaevPauli.Ring.Modal.scaled_pos
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.bound
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.compare
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.log_upper
+#print axioms Theory.KitaevPauli.Ring.Modal.log_scaled
+#print axioms Theory.KitaevPauli.Ring.Modal.log_diff
+#print axioms Theory.KitaevPauli.Ring.Modal.log_lower
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.control
+#print axioms Theory.KitaevPauli.Ring.Modal.diff
+#print axioms Theory.KitaevPauli.Ring.Modal.large
+#print axioms Theory.KitaevPauli.Ring.Modal.Contact.near
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.previous
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.mean
+#print axioms Theory.KitaevPauli.Ring.Modal.margin
+#print axioms Theory.KitaevPauli.Ring.Modal.Peak.excess
+#print axioms Theory.KitaevPauli.Ring.Modal.steep_of_mean
+#print axioms Theory.KitaevPauli.Ring.Modal.after
+#print axioms Theory.KitaevPauli.Ring.Modal.Contact.persistent
+#print axioms Theory.KitaevPauli.Ring.Modal.persistent_of_return
+#print axioms Theory.KitaevPauli.Ring.Modal.sample_grid
+#print axioms Theory.KitaevPauli.Ring.Modal.sample_mem
+#print axioms Theory.KitaevPauli.Ring.Modal.fail
+#print axioms Theory.KitaevPauli.Ring.Modal.obstruction
+#print axioms Theory.KitaevPauli.Ring.Modal.single_of_samples
