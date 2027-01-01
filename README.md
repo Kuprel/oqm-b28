@@ -123,6 +123,7 @@ The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero
 * [An explicit reflection](extensions/reflectcut/README.md) fixes the positive cut ground vector and proves [strict inequalities](extensions/reflectcut/ReflectCutPrefix.lean) for the amplitudes after any initial string of empty sites.
 * [Equal slopes at reflected sites](extensions/mirrorsite/MirrorSitePair.lean) reduce the [local transition test](extensions/mirrorsite/README.md) to the first half of each cut.
 * [Reflection of partial charges](extensions/frontmirror/README.md) gives a sum formula at all lengths. A [second transition](extensions/frontmirror/FrontMirrorTest.lean) would require the negative interior contribution to cancel both positive endpoints on every sufficiently long cut.
+* [Bounding the adjacent weight](extensions/kinkwindow/README.md) reduces the estimate $3A<K$ at all lengths to four free bits in Lean. [Exact integer checks](extensions/kinkwindow/verify.py) establish the local inequalities for $0.098\le t\le0.18$ outside Lean.
 * [A weighted sum over bonds](extensions/bondmoment/README.md) determines the total slope at a cut root. A second transition would force this sum to be negative on every sufficiently large cut.
 * [Packed signed dot products](extensions/cutdot/README.md) give an exact Lean computation of local cut overlaps by multiplying large integers.
 * [Local slopes rise toward the center](extensions/risebits/README.md) on all cuts from 4 through 17 sites. The weighted sum over bonds is strictly positive there.

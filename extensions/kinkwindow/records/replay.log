@@ -1,0 +1,80 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking KinkWindowProject
+Checking KinkWindowCone
+Checking KinkWindowBudget
+Checking KinkWindowTest
+'Theory.KitaevCut.KinkWindow.avg_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.avg_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.avg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.lo_walsh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.positive_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.positive_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.root_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.left_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.dual_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.last_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Window.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.avg_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Window.fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.near_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.fee_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.avg_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Local.beginning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Local.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Local.ending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.Local.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkWindow.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 24 statements.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkWindowProject complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of KinkWindowCone complete.
+Read 44 declarations from 1 project modules.
+Distinct constants 44. Unsafe or partial entries 0.
+Verified 44 declaration types in the replayed kernel environment.
+Kernel replay of KinkWindowBudget complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of KinkWindowTest complete.
+Replayed 78 declarations across 4 modules.
