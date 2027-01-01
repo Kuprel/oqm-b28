@@ -1,0 +1,110 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking HalfChargeSpace
+Checking HalfChargeLift
+Checking HalfChargeKernel
+Checking HalfChargeBound
+Checking HalfChargeInterval
+Checking HalfChargeWitness
+Checking HalfChargeForm
+Checking HalfChargeTest
+'Theory.KitaevCut.HalfCharge.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.half_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.reverse_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.start_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.step_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.strict_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.inherited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.eigen_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.eigen_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.lift_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.lift_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.identity_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.excluded_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfCharge.single_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 36 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeSpace complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeLift complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeKernel complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeBound complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeInterval complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeWitness complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeForm complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HalfChargeTest complete.
+Replayed 54 declarations across 8 modules.
