@@ -1,0 +1,222 @@
+Checking CutDirection
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+Checking CutShiftMask
+Checking CutShiftCharge
+Checking CutBlocksAxes
+Checking CutBlocksAction
+Checking CutBlocksBias
+Checking CutBlocksInput
+Checking CutBlocksBox
+Checking CutBlocksEquality
+Checking CutBlocksRoot
+Checking CutDotDigit
+Checking CutDotProduct
+Checking CutDotReverse
+Checking CutDotExact
+Checking CutDotBlocks
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking CutSeqStart
+Checking CutSeqSmall
+Checking CutSeqLarge
+Checking CutSeqResult
+Checking RiseBitsRadius
+Checking RiseBitsSign
+Checking RiseBitsError
+Checking RiseBitsApprox
+Checking CutFastLoad
+Checking CutBlocksData
+n=22 p=20192694088917494655355494914 h=131072 m=100000000000000000000000000000 sha256=8e8a13239c3e5f87cdc2777b31cadcfcd892010678b0a507bfb99096f8e8debf PASS
+n=22 slices=2097152 flips=625206927 occupied=67220942 sha256=8e8a13239c3e5f87cdc2777b31cadcfcd892010678b0a507bfb99096f8e8debf PASS
+Checking CutPlusN22
+Checking PrefixBlock
+Checking PrefixChain
+Checking PrefixSeparate
+Checking PrefixVectors
+Checking TailNegativeInterval
+Checking TailNegativeBeam
+Checking TailNegativeSum
+Checking TailNegativeCert
+Checking TailNegativeCase
+Checking TailNegativeMean
+Checking TailNegativeTree
+Checking TailNegativeBoth
+Checking TailNegativeSamples
+Checking TailNegativeResult
+'Theory.KitaevCut.TailNegative.Holds.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.Holds.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.Holds.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.Holds.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.Holds.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.beam_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.collect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.checked' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.reversal_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.example_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.first_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.good_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.positive_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.both_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.fits22' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first0_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first1_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first1_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first2_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first2_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first2_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first2_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.first3_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.TailNegative.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TailNegative.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 53 statements.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeInterval complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeBeam complete.
+Read 25 declarations from 1 project modules.
+Distinct constants 25. Unsafe or partial entries 0.
+Verified 25 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeSum complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeCert complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeCase complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeMean complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeTree complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeBoth complete.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeSamples complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of TailNegativeResult complete.
+Replayed 163 declarations across 10 modules.
