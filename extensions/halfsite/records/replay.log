@@ -1,0 +1,116 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking HalfSiteSelect
+Checking HalfSiteProject
+Checking HalfSiteAlgebra
+Checking HalfSiteLift
+Checking HalfSitePair
+Checking HalfSiteRay
+Checking HalfSiteLeft
+Checking HalfSiteTest
+Checking HalfSiteLinear
+'Theory.KitaevCut.HalfSite.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.select_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.field_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.slope_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.inverse_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.transfer_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.source_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.creates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.recover_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.correspond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.perron_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.one_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.dual_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.dual_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.dual_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.dual_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.HalfSite.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 37 statements.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteSelect complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteProject complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteAlgebra complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteLift complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HalfSitePair complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteRay complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteLeft complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteTest complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of HalfSiteLinear complete.
+Replayed 73 declarations across 9 modules.
