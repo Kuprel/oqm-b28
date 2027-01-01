@@ -1,0 +1,137 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+'Theory.KitaevCut.MarkedOverlap.split_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.on_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.total_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.mark_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.mark_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.mark_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.sum_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.mark_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.cross_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.polarize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.pair_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.edge_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_start_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_start_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_back_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.skip_back_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.reflect_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.expand_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.front_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.off_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.centered_at_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MarkedOverlap.single_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 44 statements.
+Read 28 declarations from 1 project modules.
+Distinct constants 28. Unsafe or partial entries 0.
+Verified 28 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapBasis complete.
+Read 31 declarations from 1 project modules.
+Distinct constants 31. Unsafe or partial entries 0.
+Verified 31 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapTail complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapTest complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapPair complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapJump complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapCenter complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of MarkedOverlapMean complete.
+Replayed 136 declarations across 7 modules.
