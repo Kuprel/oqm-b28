@@ -1,0 +1,137 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+'Theory.KitaevCut.ReflectCut.by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Dlo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Dhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Tlo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Thi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Llo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Lhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dsub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dlo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Tdup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Ldot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Lalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.alo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.ahi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.aadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.ascale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.aneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.asub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Talt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.lo_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.hi_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.lo_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.hi_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.lo_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.hi_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dlo0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dhi0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.alo0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.ahi0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Ddup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Dalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.alt_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.alt_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.f_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.f_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wsub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.wD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Lvac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.dvac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.vacuum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avg_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avg_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avg_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avg_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.avg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Pair.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Pair.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.Pair.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.inherit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ReflectCut.after_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 68 statements.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutBlock complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutCopy complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutInsert complete.
+Read 23 declarations from 1 project modules.
+Distinct constants 23. Unsafe or partial entries 0.
+Verified 23 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutWalsh complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutCharge complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutGround complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutHalf complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of ReflectCutPrefix complete.
+Replayed 99 declarations across 8 modules.
