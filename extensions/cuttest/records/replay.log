@@ -1,0 +1,51 @@
+Checking CutTestInteger
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+'Theory.KitaevCut.CutBits.cast_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Cert.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Sizes.p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Sizes.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Sizes.limit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.mix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.raw_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.bias_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Sizes.applied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Sizes.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.input_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Valid.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Valid.slope_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Valid.residual_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Valid.first_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.ev_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Valid.gap_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.cert_of_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 19 statements.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of CutTestInteger complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of CutTestBounds complete.
+Read 23 declarations from 1 project modules.
+Distinct constants 23. Unsafe or partial entries 0.
+Verified 23 declaration types in the replayed kernel environment.
+Kernel replay of CutTestBox complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of CutTestSlope complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of CutTestGap complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of CutTestLoad complete.
+Replayed 100 declarations across 6 modules.
