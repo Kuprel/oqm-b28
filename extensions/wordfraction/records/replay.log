@@ -1,0 +1,214 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+Checking AnchorAngleDual
+Checking AnchorAngleSwap
+Checking AnchorAnglePair
+Checking AnchorAngleSign
+Checking AnchorAngleRotate
+Checking AnchorAnglePositive
+Checking AnchorAngleRows
+Checking AnchorAngleRaw
+Checking AnchorAngleLine
+Checking AnchorAngleTest
+Checking AnchorPowerDiagonal
+Checking AnchorPowerShift
+Checking AnchorPowerEnergy
+Checking AnchorPowerOrbit
+Checking AnchorPowerLimit
+Checking AnchorPowerMoment
+Checking AnchorPowerTest
+Checking PowerWordsBlocks
+Checking PowerWordsChoose
+Checking PowerWordsSeeds
+Checking PowerWordsWitness
+Checking PowerWordsTest
+Checking PowerWordsRange
+Checking WordLengthBits
+Checking WordLengthFourier
+Checking WordLengthSteps
+Checking WordLengthSums
+Checking WordLengthImage
+Checking WordLengthCone
+Checking WordLengthDot
+Checking WordLengthMark
+Checking WordLengthSign
+Checking WordLengthFlip
+Checking WordLengthBudget
+Checking WordLengthLetter
+Checking WordLengthWord
+Checking WordLengthPair
+Checking WordLengthMix
+Checking WordFractionCone
+Checking WordFractionSplit
+Checking WordFractionLetter
+Checking WordFractionWord
+Checking WordFractionCross
+Checking WordFractionPair
+Checking WordFractionTotal
+Checking WordFractionLong
+Checking WordFractionSample
+'Theory.KitaevCut.WordFraction.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.dot_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.dot_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.rate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.rate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.gate_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.bonus_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.take_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.take_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.start_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.Part.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.full_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.no_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.insert_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.mark_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.mark_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.floor_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.compare_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.base_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.blend_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.compared_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.no_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.one_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.either_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.unbalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.balanced_502' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.asymmetric_502' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordFraction.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 40 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionCone complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionSplit complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionLetter complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionWord complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionCross complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionPair complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionTotal complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionLong complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WordFractionSample complete.
+Replayed 60 declarations across 9 modules.
