@@ -1,0 +1,11 @@
+N=3 classes=2 degree=12 pos=12 neg=- PASS
+N=4 classes=2 degree=16 pos=15 neg=16 PASS
+N=5 classes=4 degree=40 pos=35 neg=36 PASS
+N=6 classes=6 degree=72 pos=62 neg=63 PASS
+N=7 classes=10 degree=140 pos=116 neg=117 PASS
+N=8 classes=16 degree=256 pos=207 neg=208 PASS
+N=9 classes=30 degree=540 pos=420 neg=421 PASS
+N=10 classes=52 degree=1040 pos=787 neg=788 PASS
+N=11 classes=94 degree=2068 pos=1517 neg=1518 PASS
+N=12 classes=172 degree=4128 pos=2947 neg=2948 PASS
+N=13 classes=316 degree=8216 pos=5712 neg=5713 PASS
