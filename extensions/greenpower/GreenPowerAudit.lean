@@ -1,0 +1,34 @@
+import GreenPowerSingle
+
+#print axioms Theory.KitaevPauli.Ring.GreenPower.minimum
+#print axioms Theory.KitaevPauli.Ring.GreenPower.unit
+#print axioms Theory.KitaevPauli.Ring.GreenPower.right
+#print axioms Theory.KitaevPauli.Ring.GreenPower.nonnegative
+#print axioms Theory.KitaevPauli.Ring.GreenPower.response
+#print axioms Theory.KitaevPauli.Ring.GreenPower.bounds
+#print axioms Theory.KitaevPauli.Ring.GreenPower.score_bounds
+#print axioms Theory.KitaevPauli.Ring.GreenPower.finite_upper
+#print axioms Theory.KitaevPauli.Ring.GreenPower.pass_bound
+#print axioms Theory.KitaevPauli.Ring.GreenPower.large_score
+#print axioms Theory.KitaevPauli.Ring.GreenPower.pass_of_zero
+#print axioms Theory.KitaevPauli.Ring.GreenPower.zero_of_often
+#print axioms Theory.KitaevPauli.Ring.GreenPower.zero_iff_all
+#print axioms Theory.KitaevPauli.Ring.GreenPower.finite_compare
+#print axioms Theory.KitaevPauli.Ring.GreenPower.Along.zero
+#print axioms Theory.KitaevPauli.Ring.GreenPower.single
+#print axioms Theory.KitaevPauli.Ring.GreenPower.short_energy
+#print axioms Theory.KitaevPauli.Ring.GreenPower.short_bound
+#print axioms Theory.KitaevPauli.Ring.GreenPower.zero_of_short
+#print axioms Theory.KitaevPauli.Ring.GreenPower.schedule
+#print axioms Theory.KitaevPauli.Ring.GreenPower.short_iff
+#print axioms Theory.KitaevPauli.Ring.GreenPower.column_lift
+#print axioms Theory.KitaevPauli.Ring.GreenPower.column_total
+#print axioms Theory.KitaevPauli.Ring.GreenPower.column_pass
+#print axioms Theory.KitaevPauli.Ring.GreenPower.scale
+#print axioms Theory.KitaevPauli.Ring.GreenPower.Change.transfer
+#print axioms Theory.KitaevPauli.Ring.GreenPower.test_iff
+#print axioms Theory.KitaevPauli.Ring.GreenPower.Valid.transfer
+#print axioms Theory.KitaevPauli.Ring.GreenPower.crossing_iff
+#print axioms Theory.KitaevPauli.Ring.GreenPower.criterion
+#print axioms Theory.KitaevPauli.Ring.GreenPower.single_of_changes
+#print axioms Theory.KitaevPauli.Ring.GreenPower.single_of_short
