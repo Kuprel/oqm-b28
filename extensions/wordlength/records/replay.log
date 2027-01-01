@@ -1,0 +1,303 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+Checking AnchorAngleDual
+Checking AnchorAngleSwap
+Checking AnchorAnglePair
+Checking AnchorAngleSign
+Checking AnchorAngleRotate
+Checking AnchorAnglePositive
+Checking AnchorAngleRows
+Checking AnchorAngleRaw
+Checking AnchorAngleLine
+Checking AnchorAngleTest
+Checking AnchorPowerDiagonal
+Checking AnchorPowerShift
+Checking AnchorPowerEnergy
+Checking AnchorPowerOrbit
+Checking AnchorPowerLimit
+Checking AnchorPowerMoment
+Checking AnchorPowerTest
+Checking PowerWordsBlocks
+Checking PowerWordsChoose
+Checking PowerWordsSeeds
+Checking PowerWordsWitness
+Checking PowerWordsTest
+Checking PowerWordsRange
+Checking WordLengthBits
+Checking WordLengthFourier
+Checking WordLengthSteps
+Checking WordLengthSums
+Checking WordLengthImage
+Checking WordLengthCone
+Checking WordLengthDot
+Checking WordLengthMark
+Checking WordLengthSign
+Checking WordLengthFlip
+Checking WordLengthBudget
+Checking WordLengthLetter
+Checking WordLengthWord
+Checking WordLengthPair
+Checking WordLengthMix
+'Theory.KitaevCut.WordLength.twice' does not depend on any axioms
+'Theory.KitaevCut.WordLength.exchange' does not depend on any axioms
+'Theory.KitaevCut.WordLength.spin_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.parity_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.same_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.parity_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.parity_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.X_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.X_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.X_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.X_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.ZZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.XX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.XX'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.XZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.FX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.had_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.FZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.pair_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.gate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.bonus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.T_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.J_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.gate_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.gate_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.bonus_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.bonus_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.code_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.F_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.total_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.max_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.spin_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.gate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.bonus_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.mark_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.push_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.mark_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.flip_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.left_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.right_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.pair_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.pair_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.sign_gate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.sign_bonus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.sign_gate_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.sign_bonus_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.change_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.push_gate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.push_bonus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.push_gate_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.push_bonus_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.pushed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Loss.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.pair_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.idle_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.move_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.letter_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.letter_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Cover.letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.P0.letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.Both.letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.bound_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.output_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.built' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.total_last' depends on axioms: [propext]
+'Theory.KitaevCut.WordLength.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.against' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.output_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WordLength.no_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 114 statements.
+Read 36 declarations from 1 project modules.
+Distinct constants 36. Unsafe or partial entries 0.
+Verified 36 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthBits complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthFourier complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthSteps complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthSums complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthImage complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthCone complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthDot complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthMark complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthSign complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthFlip complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthBudget complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthLetter complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthWord complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthPair complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of WordLengthMix complete.
+Replayed 195 declarations across 15 modules.
