@@ -1,0 +1,53 @@
+Checking LocalFlipIdentity
+Checking LocalFlipSlices
+Checking LocalFlipTransition
+Checking LocalFlipEstimate
+Checking LocalFlipTransfer
+'Theory.KitaevCut.LocalFlip.firstFlip_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.firstFlip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.total_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.pairing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.pairing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.increase_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.increase_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.sum_localRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.term_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.total_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.negative_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.single_of_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.single_of_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.localError_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.allowance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.scaled_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.scaled_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.scaled_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.scaled_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.slice_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.LocalFlip.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 26 statements.
+Read 27 declarations from 1 project modules.
+Distinct constants 27. Unsafe or partial entries 0.
+Verified 27 declaration types in the replayed kernel environment.
+Kernel replay of LocalFlipIdentity complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of LocalFlipSlices complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of LocalFlipTransition complete.
+Read 45 declarations from 1 project modules.
+Distinct constants 45. Unsafe or partial entries 0.
+Verified 45 declaration types in the replayed kernel environment.
+Kernel replay of LocalFlipEstimate complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of LocalFlipTransfer complete.
+Replayed 99 declarations across 5 modules.
