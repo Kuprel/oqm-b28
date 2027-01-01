@@ -1,0 +1,333 @@
+Checking CutDirection
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+Checking CutShiftMask
+Checking CutShiftCharge
+Checking CutBlocksAxes
+Checking CutBlocksAction
+Checking CutBlocksBias
+Checking CutBlocksInput
+Checking CutBlocksBox
+Checking CutBlocksEquality
+Checking CutBlocksRoot
+Checking CutDotDigit
+Checking CutDotProduct
+Checking CutDotReverse
+Checking CutDotExact
+Checking CutDotBlocks
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking CutSeqStart
+Checking CutSeqSmall
+Checking CutSeqLarge
+Checking CutSeqResult
+Checking RiseBitsRadius
+Checking RiseBitsSign
+Checking RiseBitsError
+Checking RiseBitsApprox
+Checking RiseBitsShape
+Checking RiseBitsTransfer
+Checking RiseBitsN3
+Checking RiseBitsN4
+Checking RiseBitsN5
+Checking RiseBitsN6
+Checking RiseBitsN7
+Checking RiseBitsN8
+Checking RiseBitsN9
+Checking RiseBitsN10
+Checking RiseBitsN11
+Checking RiseBitsN12
+Checking RiseBitsN13
+Checking RiseBitsN14
+Checking RiseBitsN15
+Checking RiseBitsN16
+Checking RiseBitsProfile
+'Theory.KitaevCut.RiseBits.fit_at' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.at_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.unit_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.unscale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.positive_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.from_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.from_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.from_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.radius3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap3_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap3_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap4_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap4_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap4_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap5_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap5_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap5_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap6_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap6_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap6_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap6_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap7_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap7_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap7_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap7_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap8_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap8_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap8_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap8_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap8_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap9_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap9_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap9_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap9_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap9_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap10_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap11_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap12_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap13_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap14_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap15_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius16' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap16_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.shape3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.through16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 122 statements.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsRadius complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsSign complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsError complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsApprox complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsShape complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsTransfer complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN3 complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN4 complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN5 complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN6 complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN7 complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN8 complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN9 complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN10 complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN11 complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN12 complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN13 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN14 complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN15 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN16 complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsProfile complete.
+Replayed 255 declarations across 21 modules.
