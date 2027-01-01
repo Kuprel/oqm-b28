@@ -31,7 +31,11 @@ unsigned number() {
     return x;
 }
 
-int main() try {
+#include "proposal.hpp"
+
+int main(int argc, char** argv) try {
+    bool propose=argc==2 && std::string(argv[1])=="--propose";
+    check(argc==1 || propose, "usage: columns [--propose]");
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
     unsigned n=number(), k=number(), m=number(), d=number();
@@ -56,6 +60,14 @@ int main() try {
         check(total==n && active==row.occupied, "wrong flip count");
     }
     check(sum==(1u<<(n-1)), "wrong sector size");
+
+    if (propose) {
+        std::string extra;
+        check(!(std::cin >> extra), "extra input");
+        proposal::run(n,data);
+        check(bool(std::cout.flush()), "output error");
+        return 0;
+    }
 
     // For stage j record the coefficient at degree d-2*j-ell.
     // Keep only the preceding two orders. Each update solves a

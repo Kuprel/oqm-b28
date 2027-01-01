@@ -2,7 +2,7 @@
 
 [Recurrence](GreenStreamSeries.lean) · [Scalar identity](GreenStreamColumn.lean) · [Size bound](GreenStreamRate.lean) · [Sign check](GreenStreamFinite.lean) · [Interval theorem](GreenStreamTest.lean) · [Kernel replay](records/replay.log)
 
-The [earlier calculation](../greenhalf/README.md) stored a polynomial at every label. The [new one](columns.cpp) retains just the two preceding orders of coefficients per inverse step. At 13 sites the full-depth check used less than 300 MiB. Lean proves that the coefficient equations and a finite sign check suffice to transfer a pass to higher coupling. The [full](full.log) and [shorter](short.log) integer runs cover 3 through 13 sites. These runs are external to Lean. Control of an unbounded set of sizes remains open.
+The [earlier calculation](../greenhalf/README.md) stored a polynomial at every label. The [new one](columns.cpp) retains just the two preceding orders of coefficients per inverse step. At 14 sites the full calculation used less than 850 MiB. It tested 16,409 coefficients of the threshold polynomial. Lean proves that the coefficient equations and a finite sign check suffice to transfer a pass to higher coupling. The [full](full.log) and [shorter](short.log) integer runs cover 3 through 14 sites. These runs are external to Lean. Control of an unbounded set of sizes remains open.
 
 ## How the coefficient calculation works
 
@@ -39,6 +39,18 @@ $$
 
 The [single-transition theorem](GreenStreamTest.lean) allows any schedule with unbounded $r$. The shorter program takes the largest integer $b$ with $b2^b\le N$ and sets $k=\lceil N/b\rceil$. At $N=13$ this uses $k=7$.
 
+## Generating the proposal
+
+For $m$ rotation classes, the [generator](proposal.hpp) applies
+
+$$
+ C=\begin{pmatrix}-V&-Z\\ I&0\end{pmatrix}
+$$
+
+to the initial column with upper half all ones and lower half all zeros. It takes the first $4m$ scalar projections against a reproducible test row. Berlekamp–Massey gives a recurrence modulo each prime. The generator skips recurrences shorter than $2m$ and lifts the coefficients by the Chinese remainder theorem. The intended $P$ is the characteristic polynomial of $C$. The formula $(2N+1)(N+1)$ bounds the absolute row sums of $B(y)$ on the unit circle, giving a conservative estimate for the number of primes.
+
+The check uses only the output coefficients. It requires the correct signs and degree, and the independent recurrence must end in exact zeros in every class and every column. An identification of $P$ as a determinant is unnecessary. On 3 through 14 sites every proposed coefficient also matched the [determinant interpolation](../greenpower/moments.py). The two methods took about 3 seconds and 22 minutes respectively for the 14-site proposal on one core. The subsequent full column check took about 24 minutes.
+
 ## Reproduction
 
 With the pinned toolchain, run the [checker](check.py) from the B28 directory. It audits 19 statements and replays 71 declarations in six modules.
@@ -48,11 +60,13 @@ nice -n 10 lake build Kitaev.SpinEstimate Kitaev.PeriodicDoublet
 nice -n 10 lake env python3 -B extensions/greenstream/check.py
 ```
 
-The separate polynomial checks use C++17, GMP and Python with python-flint 0.9. Both logs report the last positive and first negative coefficient indices. A dash indicates that no coefficient is negative. The script also verifies the adjacent coefficient ratios of $R$ and $q$.
+The separate polynomial checks use C++17 with 64-bit `unsigned long` and `unsigned __int128`, GMP and Python with python-flint 0.9. Both logs report the last positive and first negative coefficient indices. A dash indicates that no coefficient is negative. The script also verifies the adjacent coefficient ratios of $R$ and $q$.
 
 ```sh
 cd extensions/greenstream
 nice -n 10 c++ -O3 -std=c++17 columns.cpp -lgmp -o columns
-nice -n 10 python3 -B stream.py --program ./columns 3 4 5 6 7 8 9 10 11 12 13
-nice -n 10 python3 -B stream.py --program ./columns --short 3 4 5 6 7 8 9 10 11 12 13
+nice -n 10 python3 -B stream.py --program ./columns 3 4 5 6 7 8 9 10 11 12 13 14
+nice -n 10 python3 -B stream.py --program ./columns --short 3 4 5 6 7 8 9 10 11 12 13 14
 ```
+
+Add `--compare` to either Python command to repeat the slower coefficient comparison.

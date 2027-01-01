@@ -9,3 +9,4 @@ N=10 k=5 classes=52 degree=520 pos=472 neg=473 PASS
 N=11 k=6 classes=94 degree=1128 pos=968 neg=969 PASS
 N=12 k=6 classes=172 degree=2064 pos=1787 neg=1788 PASS
 N=13 k=7 classes=316 degree=4424 pos=3644 neg=3645 PASS
+N=14 k=7 classes=586 degree=8204 pos=6805 neg=6806 PASS
