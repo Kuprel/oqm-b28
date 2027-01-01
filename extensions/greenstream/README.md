@@ -2,7 +2,7 @@
 
 [Recurrence](GreenStreamSeries.lean) · [Scalar identity](GreenStreamColumn.lean) · [Size bound](GreenStreamRate.lean) · [Sign check](GreenStreamFinite.lean) · [Interval theorem](GreenStreamTest.lean) · [Kernel replay](records/replay.log)
 
-The [earlier calculation](../greenhalf/README.md) stored a polynomial at every label. The [new one](columns.cpp) retains just the two preceding orders of coefficients per inverse step. At 14 sites the full calculation used less than 850 MiB. It tested 16,409 coefficients of the threshold polynomial. Lean proves that the coefficient equations and a finite sign check suffice to transfer a pass to higher coupling. The [full](full.log) and [shorter](short.log) integer runs cover 3 through 14 sites. These runs are external to Lean. Control of an unbounded set of sizes remains open.
+The [earlier calculation](../greenhalf/README.md) stored a polynomial at every label. The [new one](columns.cpp) retains just the two preceding orders of coefficients per inverse step. At 14 sites the full calculation used less than 850 MiB. It tested 16,409 coefficients of the threshold polynomial. Lean proves that the coefficient equations and a finite sign check suffice to transfer a pass to higher coupling. The [full](full.log) and [shorter](short.log) integer runs cover 3 through 15 sites. These runs are external to Lean. Control of an unbounded set of sizes remains open.
 
 ## How the coefficient calculation works
 
@@ -51,6 +51,8 @@ to the initial column with upper half all ones and lower half all zeros. It take
 
 The check uses only the output coefficients. It requires the correct signs and degree, and the independent recurrence must end in exact zeros in every class and every column. An identification of $P$ as a determinant is unnecessary. On 3 through 14 sites every proposed coefficient also matched the [determinant interpolation](../greenpower/moments.py). The two methods took about 3 seconds and 22 minutes respectively for the 14-site proposal on one core. The subsequent full column check took about 24 minutes.
 
+At 15 sites the shorter test used eight inverse steps and found the first negative coefficient at index 13,896 in degree 17,536. The full test took about 4 hours 42 minutes with less than 4 GiB of peak memory and found the first negative coefficient at index 21,772 in degree 32,880. Both checked exact termination in all 1,096 classes.
+
 ## Reproduction
 
 With the pinned toolchain, run the [checker](check.py) from the B28 directory. It audits 19 statements and replays 71 declarations in six modules.
@@ -65,8 +67,8 @@ The separate polynomial checks use C++17 with 64-bit `unsigned long` and `unsign
 ```sh
 cd extensions/greenstream
 nice -n 10 c++ -O3 -std=c++17 columns.cpp -lgmp -o columns
-nice -n 10 python3 -B stream.py --program ./columns 3 4 5 6 7 8 9 10 11 12 13 14
-nice -n 10 python3 -B stream.py --program ./columns --short 3 4 5 6 7 8 9 10 11 12 13 14
+nice -n 10 python3 -B stream.py --program ./columns 3 4 5 6 7 8 9 10 11 12 13 14 15
+nice -n 10 python3 -B stream.py --program ./columns --short 3 4 5 6 7 8 9 10 11 12 13 14 15
 ```
 
 Add `--compare` to either Python command to repeat the slower coefficient comparison.
