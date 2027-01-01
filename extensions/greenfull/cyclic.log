@@ -1,0 +1,12 @@
+N=3 cyclic=1 dimension=2 positive=9 comparisons=0 strict=0
+N=4 cyclic=1 dimension=2 positive=9 comparisons=0 strict=0
+N=5 cyclic=1 dimension=4 positive=96 comparisons=64 strict=60
+N=6 cyclic=1 dimension=6 positive=358 comparisons=288 strict=280
+N=7 cyclic=1 dimension=10 positive=1756 comparisons=1600 strict=1546
+N=8 cyclic=1 dimension=16 positive=7552 comparisons=7168 strict=7024
+N=9 cyclic=1 dimension=30 positive=51370 comparisons=50400 strict=49540
+N=10 cyclic=1 dimension=52 positive=272844 comparisons=270400 strict=267384
+N=11 cyclic=1 dimension=94 positive=1631022 comparisons=1625824 strict=1613256
+N=12 cyclic=1 dimension=172 positive=10068636 comparisons=10058560 strict=10009296
+N=13 cyclic=1 dimension=316 positive=62710992 comparisons=62709568 strict=62510964
+N=14 cyclic=1 dimension=586 positive=400993822 comparisons=401086528 strict=400306444
