@@ -1,0 +1,159 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+Checking AnchorAngleDual
+Checking AnchorAngleSwap
+Checking AnchorAnglePair
+Checking AnchorAngleSign
+Checking AnchorAngleRotate
+Checking AnchorAnglePositive
+Checking AnchorAngleRows
+Checking AnchorAngleRaw
+Checking AnchorAngleLine
+Checking AnchorAngleTest
+Checking AnchorPowerDiagonal
+Checking AnchorPowerShift
+Checking AnchorPowerEnergy
+Checking AnchorPowerOrbit
+Checking AnchorPowerLimit
+Checking AnchorPowerMoment
+Checking AnchorPowerTest
+Checking PowerWordsBlocks
+Checking PowerWordsChoose
+Checking PowerWordsSeeds
+Checking PowerWordsWitness
+Checking PowerWordsTest
+Checking PowerWordsRange
+'Theory.KitaevCut.PowerWords.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.dual_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.dual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.run_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.equal_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PowerWords.single_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 21 statements.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsBlocks complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsChoose complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsSeeds complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsWitness complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsTest complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of PowerWordsRange complete.
+Replayed 71 declarations across 6 modules.
