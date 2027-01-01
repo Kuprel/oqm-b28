@@ -1,0 +1,122 @@
+n 2 terms 10 zero 0
+degree 0 pos 0 neg 1
+degree 1 pos 2 neg 1
+degree 2 pos 6 neg 0
+n 2 total negative 2 positive 8
+axis 0 rows 6 descents 0
+axis 1 rows 6 descents 0
+axis 2 rows 6 descents 0
+n 2 order 0 last_negative 1 last_positive 2
+pairs 1 negative_products 0 tested 0 strict 0 failures 0
+n 2 order 1 last_negative 1 last_positive 4
+pairs 1 negative_products 0 tested 0 strict 0 failures 0
+n 3 terms 70 zero 0
+degree 0 pos 0 neg 1
+degree 1 pos 2 neg 2
+degree 2 pos 9 neg 1
+degree 3 pos 20 neg 0
+degree 4 pos 35 neg 0
+n 3 total negative 4 positive 66
+axis 0 rows 35 descents 0
+axis 1 rows 35 descents 0
+axis 2 rows 35 descents 0
+axis 3 rows 35 descents 0
+n 3 order 0 last_negative 2 last_positive 4
+pairs 3 negative_products 2 tested 2 strict 2 failures 0
+n 3 order 1 last_negative 2 last_positive 8
+pairs 3 negative_products 0 tested 0 strict 0 failures 0
+n 4 terms 1287 zero 0
+degree 0 pos 0 neg 1
+degree 1 pos 0 neg 5
+degree 2 pos 2 neg 13
+degree 3 pos 21 neg 14
+degree 4 pos 67 neg 3
+degree 5 pos 126 neg 0
+degree 6 pos 210 neg 0
+degree 7 pos 330 neg 0
+degree 8 pos 495 neg 0
+n 4 total negative 36 positive 1251
+axis 0 rows 495 descents 0
+axis 1 rows 495 descents 0
+axis 2 rows 495 descents 0
+axis 3 rows 495 descents 0
+axis 4 rows 495 descents 0
+n 4 order 0 last_negative 4 last_positive 8
+pairs 10 negative_products 97 tested 84 strict 84 failures 0
+n 4 order 1 last_negative 4 last_positive 16
+pairs 10 negative_products 0 tested 0 strict 0 failures 0
+n 5 terms 74613 zero 0
+degree 0 pos 0 neg 1
+degree 1 pos 0 neg 6
+degree 2 pos 0 neg 21
+degree 3 pos 2 neg 54
+degree 4 pos 41 neg 85
+degree 5 pos 120 neg 132
+degree 6 pos 342 neg 120
+degree 7 pos 758 neg 34
+degree 8 pos 1287 neg 0
+degree 9 pos 2002 neg 0
+degree 10 pos 3003 neg 0
+degree 11 pos 4368 neg 0
+degree 12 pos 6188 neg 0
+degree 13 pos 8568 neg 0
+degree 14 pos 11628 neg 0
+degree 15 pos 15504 neg 0
+degree 16 pos 20349 neg 0
+n 5 total negative 453 positive 74160
+axis 0 rows 20349 descents 0
+axis 1 rows 20349 descents 0
+axis 2 rows 20349 descents 0
+axis 3 rows 20349 descents 0
+axis 4 rows 20349 descents 0
+axis 5 rows 20349 descents 0
+n 5 order 0 last_negative 7 last_positive 16
+pairs 28 negative_products 42576 tested 11365 strict 11365 failures 0
+n 5 order 1 last_negative 7 last_positive 32
+pairs 28 negative_products 4604 tested 2036 strict 2036 failures 0
+n 6 terms 15380937 zero 0
+degree 0 pos 0 neg 1
+degree 1 pos 0 neg 7
+degree 2 pos 0 neg 28
+degree 3 pos 0 neg 84
+degree 4 pos 2 neg 208
+degree 5 pos 14 neg 448
+degree 6 pos 67 neg 857
+degree 7 pos 259 neg 1457
+degree 8 pos 886 neg 2117
+degree 9 pos 2160 neg 2845
+degree 10 pos 4909 neg 3099
+degree 11 pos 9763 neg 2613
+degree 12 pos 17085 neg 1479
+degree 13 pos 26719 neg 413
+degree 14 pos 38749 neg 11
+degree 15 pos 54264 neg 0
+degree 16 pos 74613 neg 0
+degree 17 pos 100947 neg 0
+degree 18 pos 134596 neg 0
+degree 19 pos 177100 neg 0
+degree 20 pos 230230 neg 0
+degree 21 pos 296010 neg 0
+degree 22 pos 376740 neg 0
+degree 23 pos 475020 neg 0
+degree 24 pos 593775 neg 0
+degree 25 pos 736281 neg 0
+degree 26 pos 906192 neg 0
+degree 27 pos 1107568 neg 0
+degree 28 pos 1344904 neg 0
+degree 29 pos 1623160 neg 0
+degree 30 pos 1947792 neg 0
+degree 31 pos 2324784 neg 0
+degree 32 pos 2760681 neg 0
+n 6 total negative 15667 positive 15365270
+axis 0 rows 2760681 descents 0
+axis 1 rows 2760681 descents 0
+axis 2 rows 2760681 descents 0
+axis 3 rows 2760681 descents 0
+axis 4 rows 2760681 descents 0
+axis 5 rows 2760681 descents 0
+axis 6 rows 2760681 descents 0
+n 6 order 0 last_negative 14 last_positive 32
+pairs 105 negative_products 78438815 tested 3106192 strict 3106192 failures 0
+n 6 order 1 last_negative 14 last_positive 64
+pairs 105 negative_products 10055959 tested 763339 strict 763339 failures 0
