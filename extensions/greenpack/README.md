@@ -9,7 +9,7 @@ $$
  \quad\text{whenever}\quad 0<\alpha<\beta<1/2.
 $$
 
-Together with the [three- through ten-site theorem](../greentable/GreenTableRings.lean), this covers all periodic rings with $3\le N\le11$. The [unbounded-size hypothesis](../greenrows/GreenRowsLimit.lean) needed to settle the thermodynamic question remains open.
+Together with the [three- through ten-site theorem](../greentable/GreenTableRings.lean), this covers all periodic rings with $3\le N\le11$. The [twelve-site proof](../greendozen/README.md) extends this result. The [limit on the coefficient method](../rowslimit/README.md) shows that a proof for all sizes would need a different argument.
 
 ## Why this check is smaller
 

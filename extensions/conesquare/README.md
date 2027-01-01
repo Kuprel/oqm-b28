@@ -20,7 +20,7 @@ There is also an obstruction to the previous row test for a fixed coefficient. L
 
 ## Consequences and limitations
 
-The [polynomial argument](ConeSquareForm.lean) and [ring comparison](ConeSquareBound.lean) give $\alpha^2 E_N(\beta)\le\beta^2 E_N(\alpha)$ for $0<\alpha<\beta<1/2$ when all coefficients pass. The same file states the conditional implication at unbounded sizes. The test controls every nonnegative vector of class amplitudes. The energy comparison itself only uses a ground vector. The finite checks here leave the one-transition question open.
+The [polynomial argument](ConeSquareForm.lean) and [ring comparison](ConeSquareBound.lean) give $\alpha^2 E_N(\beta)\le\beta^2 E_N(\alpha)$ for $0<\alpha<\beta<1/2$ when all coefficients pass. The same file states the conditional implication at unbounded sizes. The test controls every nonnegative vector of class amplitudes. The energy comparison itself only uses a ground vector. [Lean rules out the test](../conelimit/README.md) on all rings with at least $10^{65}$ sites. The one-transition question remains open.
 
 ## Reproduction
 

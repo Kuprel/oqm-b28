@@ -8,7 +8,7 @@ $$
  \alpha^2 E_N(\beta)\le\beta^2 E_N(\alpha).
 $$
 
-Here $E_N$ is the lowest eigenvalue of the physical ring Hamiltonian. The comparison controls the scaled energy $E_N(\alpha)/\alpha^2$. The proof checks the arithmetic for these rings inside Lean. The [single transition in the limit](../greenrows/GreenRowsLimit.lean) still requires a comparison at unbounded sizes.
+Here $E_N$ is the lowest eigenvalue of the physical ring Hamiltonian. The comparison controls the scaled energy $E_N(\alpha)/\alpha^2$. The proof checks the arithmetic for these rings inside Lean. The [combined result](../greendozen/README.md) reaches twelve sites. The [coefficient method fails at large sizes](../rowslimit/README.md).
 
 ## What is verified
 

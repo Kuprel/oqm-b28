@@ -9,7 +9,7 @@ $$
  \qquad(0<\alpha<\beta<1/2).
 $$
 
-[Lean proves](ConeWeightsBound.lean) both this implication and its consequence for the density if the test succeeds for arbitrarily large $N$. The unbounded-size hypothesis is open.
+[Lean proves](ConeWeightsBound.lean) both this implication and its consequence for the density if the test succeeds for arbitrarily large $N$. A [later Lean proof](../conelimit/README.md) rules out this hypothesis for the row test. The underlying energy comparison remains open.
 
 ## Classes and signs
 

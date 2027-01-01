@@ -9,7 +9,7 @@ $$
 \qquad (3\le N\le12,\quad 0<\alpha<\beta<1/2).
 $$
 
-The theorem `energy12` uses the Lean index $n=N-3$. It combines the [three- through ten-site result](../greentable/README.md), the [eleven-site result](../greenpack/README.md) and the twelve-site proof here. **The parameters range over real numbers.** The remaining [single-transition criterion](../greenrows/GreenRowsLimit.lean) requires certificates at arbitrarily large sizes.
+The theorem `energy12` uses the Lean index $n=N-3$. It combines the [three- through ten-site result](../greentable/README.md), the [eleven-site result](../greenpack/README.md) and the twelve-site proof here. **The parameters range over real numbers.** [Lean now proves](../rowslimit/README.md) that the coefficient certificates cannot hold at arbitrarily large sizes. The energy inequality remains open in that regime.
 
 ## Twelve sites
 

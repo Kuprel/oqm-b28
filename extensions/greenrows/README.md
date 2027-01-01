@@ -36,7 +36,7 @@ $$
  \alpha^2 E_N(\beta)\le \beta^2 E_N(\alpha).
 $$
 
-[Unbounded.single](GreenRowsLimit.lean) shows that certificates at arbitrarily large sizes suffice for the single transition. This hypothesis remains open. The [checks through 16 sites](../green/verification.log) are external integer calculations. The theorems here prove the implication from the listed conditions.
+[Unbounded.single](GreenRowsLimit.lean) shows that certificates at arbitrarily large sizes suffice for the single transition. [Lean now rules out the hypothesis](../rowslimit/README.md) for these certificates, even allowing arbitrary consistent partitions. The [checks through 16 sites](../green/verification.log) are external integer calculations. The theorems here prove the implication from the listed conditions.
 
 ## Reproduce
 

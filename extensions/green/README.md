@@ -8,7 +8,7 @@ $$
 \lambda_N(\beta)\le\lambda_N(\alpha).
 $$
 
-The [exact checks](verification.log) cover $3\le N\le 16$. These sizes suffice for finite examples only. If the inequality holds for an unbounded set of sizes then $e(\alpha)/\alpha^2$ is nonincreasing, by the existence of the density. This would imply a single transition. We have no proof of the unbounded-size hypothesis.
+The [exact checks](verification.log) cover $3\le N\le 16$. These sizes suffice for finite examples only. If the inequality holds for an unbounded set of sizes then $e(\alpha)/\alpha^2$ is nonincreasing, by the existence of the density. This would imply a single transition. The energy inequality at unbounded sizes remains open. The [Green comparison](../greenlimit/README.md) and the [compressed coefficient test](../rowslimit/README.md) both fail for every $N\ge10^{130}$.
 
 ## Reduction
 
