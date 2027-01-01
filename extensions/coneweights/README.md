@@ -79,3 +79,28 @@ lake env python3 -B extensions/coneweights/check.py
 ```
 
 The [checker](check.py) builds three [inverse charge](../inversecone/README.md) dependencies and all eight new modules. It audits 30 theorems and replays 81 declarations in the eight modules. The theorem `valid_of_tables` lists the finite inputs. The Lean replay does not supply the tables at unbounded sizes.
+
+## Finite results
+
+The [GMP program](cone.cpp) passed the test on the full odd sector for $3\le N\le10$ and on rotation classes for $3\le N\le14$. It recomputes the row at every odd word, including all nonrepresentatives. See the [complete log](verification.log). These are external exact calculations. The Lean checker proves the general implication separately.
+
+| Sites | Grouping | Dimension | Coefficients with a negative pair | Coefficients needing a nonconstant weight |
+| ---: | --- | ---: | ---: | ---: |
+| 10 | None | 512 | 509 | 0 |
+| 12 | Rotation | 172 | 169 | 0 |
+| 13 | Rotation | 316 | 313 | 3 |
+| 14 | Rotation | 586 | 583 | 24 |
+
+In the program $m$ is the dimension. Starting with $C_m=0$, choose the top coefficient $d_{m-1}=1$. At the remaining positive degrees $j<m$, use $d_{j-1}=\operatorname{tr}(A C_j)/(m-j)$ and check the division. In all cases set $C_{j-1}=d_{j-1}I-A C_j$. Finally verify $A C_0=0$. This prescription does not need a proof of a determinant formula.
+
+Each negative pair in the log is an unordered off-diagonal pair of $S$, counted once per coefficient. The program starts $w$ with every component equal to $10^6$. If a weighted row sum of $Z$ is negative, it increases the corresponding component above the value needed to balance that row, then recomputes all row sums. Acceptance requires a simultaneous check with exact integers. This sufficient test can fail even when the quadratic form is nonnegative on all required vectors.
+
+From this directory, with GMP development headers installed,
+
+```sh
+c++ -O3 -std=c++17 cone.cpp -lgmp -o cone
+nice -n 10 ./cone -3 -4 -5 -6 -7 -8 -9 -10 3 4 5 6 7 8 9 10 11 12 13 14 > result.log
+cmp result.log verification.log
+```
+
+Negative arguments select the ungrouped sector. Positive arguments select rotation classes.
