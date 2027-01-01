@@ -1,0 +1,170 @@
+Checking RingCharacter
+Checking RingTransform
+Checking RingCommutation
+Checking RingWeight
+Checking RingComparison
+Checking SurvivalMass
+Checking SurvivalWalk
+Checking SurvivalState
+Checking SurvivalBounds
+Checking SurvivalCount
+Checking SurvivalOrder
+Checking SurvivalLimit
+Checking SurvivalWindow
+Checking SurvivalThreshold
+Checking SurvivalCrossing
+Checking ReturnVacuum
+Checking ReturnKernel
+Checking ReturnExchange
+Checking ReturnBalance
+Checking ReturnCounts
+Checking ReturnInitial
+Checking ReturnGrowth
+Checking ReturnSlope
+Checking ReturnPositive
+Checking ReturnStrict
+Checking EndpointPair
+Checking SurfaceMove
+Checking SurfacePad
+Checking SurfaceEnd
+Checking SurfaceCertificate
+Checking SurfaceWitness
+Checking SurfaceRing
+Checking TiltIncrement
+Checking TiltMove
+Checking TiltSum
+Checking TiltBulk
+Checking TiltMatch
+Checking TiltEnergy
+Checking TiltQuarter
+Checking TiltLinks
+Checking TiltAverage
+Checking TiltSquare
+Checking TiltError
+Checking DuoSkew
+Checking DuoReflect
+Checking DuoFlux
+Checking DuoCharge
+Checking DuoVacuum
+Checking DuoLift
+Checking DuoExchange
+Checking DuoBalance
+Checking DuoColors
+Checking DuoIdentity
+Checking DuoDeficit
+Checking DuoStrict
+Checking DuoReverse
+Checking DuoSum
+Checking DuoDeriv
+Checking DuoRectangle
+Checking DuoLog
+Checking DuoEnergy
+Checking DuoTest
+Checking PathGapPeak
+Checking PathGapTerms
+Checking PathGapSize
+Checking PathGapScore
+Checking PathGapEnergy
+Checking CentralExtra
+Checking CentralCopies
+Checking CentralBinomial
+Checking CentralReverse
+Checking CentralMass
+Checking CentralCut
+Checking CentralPeak
+Checking CentralLocation
+Checking CentralCost
+Checking CentralPrescribe
+Checking CentralSmall
+Checking CentralIndex
+Checking CentralHigh
+Checking CentralEnergy
+Checking CentralTest
+Checking BoxesSupport
+Checking BoxesTriangle
+Checking BoxesCorners
+Checking BoxesPair
+Checking BoxesFlip
+Checking BoxesMerge
+Checking BoxesSquares
+Checking BoxesPass
+Checking BoxesAxis
+Checking BoxesMass
+Checking BoxesEnergy
+Checking BoxesWindow
+Checking BoxesOrder
+Checking MarkRunMoments
+Checking MarkRunOrder
+Checking MarkRunBarrier
+Checking MarkRunGain
+Checking MarkRunBlock
+Checking MarkRunMass
+Checking MarkRunEnergy
+Checking MarkRunForce
+Checking MarkRunMany
+'Theory.KitaevPauli.Ring.MarkRun.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.copies_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.extra_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.share_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.share_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.barrier_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.share_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.jump_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.nearly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.choose_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.log_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.ratio_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.MarkRun.single_of_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 28 statements.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunMoments complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunOrder complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunBarrier complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunGain complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunBlock complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunMass complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunEnergy complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunForce complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of MarkRunMany complete.
+Replayed 75 declarations across 9 modules.

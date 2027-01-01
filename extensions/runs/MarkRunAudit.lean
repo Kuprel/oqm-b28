@@ -1,0 +1,30 @@
+import MarkRunMany
+
+#print axioms Theory.KitaevPauli.Ring.MarkRun.total
+#print axioms Theory.KitaevPauli.Ring.MarkRun.tag
+#print axioms Theory.KitaevPauli.Ring.MarkRun.mean
+#print axioms Theory.KitaevPauli.Ring.MarkRun.second
+#print axioms Theory.KitaevPauli.Ring.MarkRun.variance
+#print axioms Theory.KitaevPauli.Ring.MarkRun.positive
+#print axioms Theory.KitaevPauli.Ring.MarkRun.copies_next
+#print axioms Theory.KitaevPauli.Ring.MarkRun.extra_mono
+#print axioms Theory.KitaevPauli.Ring.MarkRun.denom
+#print axioms Theory.KitaevPauli.Ring.MarkRun.share_formula
+#print axioms Theory.KitaevPauli.Ring.MarkRun.share_lower
+#print axioms Theory.KitaevPauli.Ring.MarkRun.barrier_inc
+#print axioms Theory.KitaevPauli.Ring.MarkRun.share_iff
+#print axioms Theory.KitaevPauli.Ring.MarkRun.jump_iff
+#print axioms Theory.KitaevPauli.Ring.MarkRun.ratio_le
+#print axioms Theory.KitaevPauli.Ring.MarkRun.nearly
+#print axioms Theory.KitaevPauli.Ring.MarkRun.slow
+#print axioms Theory.KitaevPauli.Ring.MarkRun.block
+#print axioms Theory.KitaevPauli.Ring.MarkRun.choose_pos
+#print axioms Theory.KitaevPauli.Ring.MarkRun.start
+#print axioms Theory.KitaevPauli.Ring.MarkRun.transfer
+#print axioms Theory.KitaevPauli.Ring.MarkRun.log_single
+#print axioms Theory.KitaevPauli.Ring.MarkRun.comparison
+#print axioms Theory.KitaevPauli.Ring.MarkRun.ratio_nonneg
+#print axioms Theory.KitaevPauli.Ring.MarkRun.grow
+#print axioms Theory.KitaevPauli.Ring.MarkRun.force
+#print axioms Theory.KitaevPauli.Ring.MarkRun.necessary
+#print axioms Theory.KitaevPauli.Ring.MarkRun.single_of_gaps
