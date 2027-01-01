@@ -1,0 +1,181 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+Checking AnchorAngleDual
+Checking AnchorAngleSwap
+Checking AnchorAnglePair
+Checking AnchorAngleSign
+Checking AnchorAngleRotate
+Checking AnchorAnglePositive
+Checking AnchorAngleRows
+Checking AnchorAngleRaw
+Checking AnchorAngleLine
+Checking AnchorAngleTest
+'Theory.KitaevCut.AnchorAngle.apply_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.W_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.W_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.transposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.vacuum_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.at_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.facing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.exchange_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.gate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.change_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.entry_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.row_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.had_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.base_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.kernel_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.negative_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.either_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorAngle.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 40 statements.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleDual complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleSwap complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAnglePair complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleSign complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleRotate complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAnglePositive complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleRows complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleRaw complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleLine complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of AnchorAngleTest complete.
+Replayed 71 declarations across 10 modules.
