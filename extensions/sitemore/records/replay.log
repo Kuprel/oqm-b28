@@ -1,0 +1,152 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking SiteProofSign
+Checking SiteProofLower
+Checking SiteProofEndpoint
+Checking SiteProofRoot
+Checking HalfSiteSelect
+Checking HalfSiteProject
+Checking HalfSiteAlgebra
+Checking HalfSiteLift
+Checking HalfSitePair
+Checking HalfSiteRay
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+Checking CutSeqStart
+Checking CutSeqSmall
+Checking CutSeqLarge
+Checking CutSeqResult
+Checking CutFastLoad
+Checking CutFastN17
+Checking CutFastN18
+Generated 2
+Generated 3
+Generated 4
+Generated 5
+Generated 6
+Generated 7
+Generated 8
+Generated 9
+Generated 10
+Generated 11
+Generated 12
+Generated 13
+Generated 14
+Generated 15
+Generated 16
+Checking SiteBitsEntry
+Checking SiteBitsTwins
+Checking SiteBitsGap
+Checking SiteBitsResult
+Checking SiteBitsLoad
+Checking SiteBitsSmall
+Checking SiteBitsLarge
+Generated 17
+Generated 18
+Checking SiteBitsN17
+Checking SiteBitsN18
+'Theory.KitaevCut.SiteBits.row17_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row17_16' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.sites17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteBits.through17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteBits.row18_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_16' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.row18_17' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.SiteBits.sites18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteBits.through18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 37 statements.
+Read 50 declarations from 1 project modules.
+Distinct constants 50. Unsafe or partial entries 0.
+Verified 50 declaration types in the replayed kernel environment.
+Kernel replay of SiteBitsN17 complete.
+Read 53 declarations from 1 project modules.
+Distinct constants 53. Unsafe or partial entries 0.
+Verified 53 declaration types in the replayed kernel environment.
+Kernel replay of SiteBitsN18 complete.
+Replayed 103 declarations across 2 modules.
