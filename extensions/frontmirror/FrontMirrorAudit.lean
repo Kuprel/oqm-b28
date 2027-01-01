@@ -1,0 +1,31 @@
+import FrontMirrorTest
+
+#print axioms Theory.KitaevCut.FrontMirror.fields
+#print axioms Theory.KitaevCut.FrontMirror.shift
+#print axioms Theory.KitaevCut.FrontMirror.head_lo
+#print axioms Theory.KitaevCut.FrontMirror.head_hi
+#print axioms Theory.KitaevCut.FrontMirror.step_lo
+#print axioms Theory.KitaevCut.FrontMirror.step_hi
+#print axioms Theory.KitaevCut.FrontMirror.next_dup
+#print axioms Theory.KitaevCut.FrontMirror.next_alt
+#print axioms Theory.KitaevCut.FrontMirror.last_dup
+#print axioms Theory.KitaevCut.FrontMirror.last_alt
+#print axioms Theory.KitaevCut.FrontMirror.turn_axis
+#print axioms Theory.KitaevCut.FrontMirror.turn_link
+#print axioms Theory.KitaevCut.FrontMirror.all_part
+#print axioms Theory.KitaevCut.FrontMirror.turn_part
+#print axioms Theory.KitaevCut.FrontMirror.pair
+#print axioms Theory.KitaevCut.FrontMirror.reflected
+#print axioms Theory.KitaevCut.FrontMirror.signed
+#print axioms Theory.KitaevCut.FrontMirror.root
+#print axioms Theory.KitaevCut.FrontMirror.dual
+#print axioms Theory.KitaevCut.FrontMirror.bonds
+#print axioms Theory.KitaevCut.FrontMirror.levels
+#print axioms Theory.KitaevCut.FrontMirror.pair_value
+#print axioms Theory.KitaevCut.FrontMirror.edges
+#print axioms Theory.KitaevCut.FrontMirror.price
+#print axioms Theory.KitaevCut.FrontMirror.equivalence
+#print axioms Theory.KitaevCut.FrontMirror.negative
+#print axioms Theory.KitaevCut.FrontMirror.necessary
+#print axioms Theory.KitaevCut.FrontMirror.single
+#print axioms Theory.KitaevCut.FrontMirror.single_nonnegative

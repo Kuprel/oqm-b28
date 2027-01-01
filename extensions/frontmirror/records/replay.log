@@ -1,0 +1,121 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking PrefixBlock
+Checking PrefixChain
+Checking PrefixSeparate
+Checking PrefixVectors
+Checking PrefixLink
+Checking PrefixMoment
+Checking PrefixCommute
+Checking PrefixTriangle
+Checking PrefixLocal
+Checking PrefixPythagoras
+Checking FrontMirrorLink
+Checking FrontMirrorCopy
+Checking FrontMirrorPair
+Checking FrontMirrorSum
+Checking FrontMirrorRoot
+Checking FrontMirrorTest
+'Theory.KitaevCut.FrontMirror.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.head_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.head_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.step_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.step_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.next_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.next_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.last_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.last_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.turn_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.turn_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.all_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.turn_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.bonds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.pair_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.FrontMirror.single_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 29 statements.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorLink complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorCopy complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorPair complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorSum complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorRoot complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of FrontMirrorTest complete.
+Replayed 53 declarations across 6 modules.
