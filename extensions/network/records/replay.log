@@ -1,0 +1,202 @@
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking CutDirection
+Checking ConeTestCompare
+Checking ConeTestProduct
+Checking ConeTestColumns
+Checking ConeTestRun
+Checking LaneDigits
+Checking LanePack
+Checking LaneLinearity
+Checking LaneBounds
+Checking LaneDiagonal
+Checking LaneProduct
+Checking LaneCheck
+Checking LaneStripes
+Checking LaneTurn
+Checking LaneFlags
+Checking LaneCompare
+Checking LaneNetwork
+Checking LaneRead
+Checking LaneBinary10
+Checking LaneNetwork10B
+Checking LaneBinary11
+Checking LaneNetwork11B
+Checking LaneLarger
+'Theory.KitaevCut.Lane.stripes_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.interleave_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.interleave_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.place_inl' depends on axioms: [propext]
+'Theory.KitaevCut.Lane.place_inr' depends on axioms: [propext]
+'Theory.KitaevCut.Lane.double_step' depends on axioms: [propext]
+'Theory.KitaevCut.Lane.odd_step' depends on axioms: [propext]
+'Theory.KitaevCut.Lane.turn_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.turn_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.fill_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.digit_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.small_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.lit_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.pack_full' depends on axioms: [propext, Quot.sound]
+'Theory.KitaevCut.Lane.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.compare_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.product_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.pulse_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.end_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.pair_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.network_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.network_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.run10B' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.Lane.growth10B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.run11B' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.Lane.growth11B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Lane.strict_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 27 statements.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutPin complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of SpliceArm complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceEigen complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of SpliceTwin complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of SpliceProduct complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCross complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SpliceBound complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceCriterion complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceRate complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of SpliceSignal complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of SpliceInterval complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of CutDirection complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestCompare complete.
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.applyInt._unsafe_rec
+Read 33 declarations from 1 project modules.
+Distinct constants 33. Unsafe or partial entries 1.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestProduct complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestColumns complete.
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.index._unsafe_rec
+Outside kernel replay (unsafe or partial): Theory.KitaevCut.ConeTest.allRows._unsafe_rec
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 2.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of ConeTestRun complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of LaneDigits complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of LanePack complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of LaneLinearity complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of LaneBounds complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of LaneDiagonal complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of LaneProduct complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of LaneCheck complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of LaneStripes complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LaneTurn complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of LaneFlags complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of LaneCompare complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of LaneNetwork complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of LaneRead complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of LaneBinary10 complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of LaneNetwork10B complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of LaneBinary11 complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of LaneNetwork11B complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of LaneLarger complete.
+Replayed 351 declarations across 34 modules.

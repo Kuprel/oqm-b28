@@ -1,0 +1,29 @@
+import LaneLarger
+
+#print axioms Theory.KitaevCut.Lane.stripes_bit
+#print axioms Theory.KitaevCut.Lane.interleave_left
+#print axioms Theory.KitaevCut.Lane.interleave_right
+#print axioms Theory.KitaevCut.Lane.place_inl
+#print axioms Theory.KitaevCut.Lane.place_inr
+#print axioms Theory.KitaevCut.Lane.double_step
+#print axioms Theory.KitaevCut.Lane.odd_step
+#print axioms Theory.KitaevCut.Lane.turn_bit
+#print axioms Theory.KitaevCut.Lane.turn_digit
+#print axioms Theory.KitaevCut.Lane.fill_digit
+#print axioms Theory.KitaevCut.Lane.digit_and
+#print axioms Theory.KitaevCut.Lane.small_entry
+#print axioms Theory.KitaevCut.Lane.lit_entry
+#print axioms Theory.KitaevCut.Lane.pack_full
+#print axioms Theory.KitaevCut.Lane.gap_bounds
+#print axioms Theory.KitaevCut.Lane.compare_sound
+#print axioms Theory.KitaevCut.Lane.product_narrow
+#print axioms Theory.KitaevCut.Lane.pulse_narrow
+#print axioms Theory.KitaevCut.Lane.end_narrow
+#print axioms Theory.KitaevCut.Lane.pair_sound
+#print axioms Theory.KitaevCut.Lane.network_cert
+#print axioms Theory.KitaevCut.Lane.network_strict
+#print axioms Theory.KitaevCut.Lane.run10B
+#print axioms Theory.KitaevCut.Lane.growth10B
+#print axioms Theory.KitaevCut.Lane.run11B
+#print axioms Theory.KitaevCut.Lane.growth11B
+#print axioms Theory.KitaevCut.Lane.strict_larger
