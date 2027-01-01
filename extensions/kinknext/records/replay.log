@@ -1,0 +1,199 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking KinkWindowProject
+Checking KinkWindowCone
+Checking KinkWindowBudget
+Checking KinkWindowTest
+Checking KinkMatrixBasic
+Checking KinkMatrixAlgebra
+Checking KinkMatrixDiag
+Checking KinkMatrixRead
+Checking KinkMatrixData
+Checking KinkMatrixInterpolate
+Checking KinkMatrixRows
+Checking KinkMatrixCharge
+Checking KinkMatrixReflect
+Checking KinkMatrixLayout
+Checking KinkMatrixVisible
+Checking PackFormRadix
+Checking PackFormAction
+Checking PackFormCheck
+Checking PackFormPoint
+Checking PackFormSegment
+Checking KinkRangeUniform
+Checking KinkNextSplit
+Checking KinkNextWindow
+Checking KinkNextCost
+Checking KinkNextLayout
+Checking KinkNextSignals
+Checking KinkNextLocal
+Checking KinkNextTables
+Checking KinkNextWeight
+Checking KinkNextMaps
+Checking KinkNextLeft98
+Checking KinkNextRight98
+Checking KinkNextCore98
+Checking KinkNextResult
+Checking KinkNextTest
+'Theory.KitaevCut.KinkNext.short_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.cost_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.split_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.short_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.base_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.Window6.beginning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.Window6.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.Window6.ending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.Window6.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.pinRows_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.cost_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.rows_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.zero_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.stop_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.minus_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.shut_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.initial_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.fold_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.drop_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.fixed_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.begin_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.end_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.inside_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.begin_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.end_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.inside_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.form_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.form_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.main_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.main_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutL98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutL180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutR98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutR180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutM98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.layoutM180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.left98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.left98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.left98Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.right98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.right98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.right98Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.core98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.core98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkNext.core98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.core98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.core98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.core98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.core98Good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.through_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.long_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.single_of_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkNext.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 72 statements.
+Read 44 declarations from 1 project modules.
+Distinct constants 44. Unsafe or partial entries 0.
+Verified 44 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextSplit complete.
+Read 42 declarations from 1 project modules.
+Distinct constants 42. Unsafe or partial entries 0.
+Verified 42 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextWindow complete.
+Read 29 declarations from 1 project modules.
+Distinct constants 29. Unsafe or partial entries 0.
+Verified 29 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextCost complete.
+Read 52 declarations from 1 project modules.
+Distinct constants 52. Unsafe or partial entries 0.
+Verified 52 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextLayout complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextSignals complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextLocal complete.
+Read 59 declarations from 1 project modules.
+Distinct constants 59. Unsafe or partial entries 0.
+Verified 59 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextTables complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextWeight complete.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextMaps complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextLeft98 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextRight98 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextCore98 complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextResult complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of KinkNextTest complete.
+Replayed 324 declarations across 14 modules.
