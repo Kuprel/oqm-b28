@@ -83,6 +83,24 @@ $$
 
 At a zero it gives the stronger $A_i/B_i<1+3/\sqrt{n+1}$. The [inverse fraction estimate](OddsShift.lean) controls how far the radius moves, and [the crossing argument](OddsCross.lean) handles the sign near a zero.
 
+## Finite evidence
+
+The [independent program](experiment.py) checks a stronger inequality using exact integers. It tests $A_{i+1}B_i>A_i B_{i+1}$ for every $0\le i<k-1$, over the entire row. The empty state has both ordinary and marked loops, so the denominators are positive. This would force all high indices to follow all low indices, with at most one tie. The [log](records/counts.log) covers 147,837 comparisons through 22 bits. The maximum length varies with the size and equals 16 at 22 bits. These checks establish no claim about unbounded sizes or lengths.
+
+Reproduce the log from the repository root. The last cases need several gigabytes of memory.
+
+~~~sh
+nice -n 10 python3 -B extensions/odds/experiment.py \
+  1:200 2:200 3:200 4:180 5:165 6:150 7:135 8:120 9:110 10:100 11:92 \
+  12:84 13:78 14:72 15:64 16:56 17:48 18:42 19:36 20:30 21:22 22:16
+~~~
+
+A [second computation](compare.py) propagates counts forward, storing the coefficients separately. The [comparison log](records/compare.log) checks both methods against each other using the number of comparisons, the least determinant and a SHA-256 digest of every row of counts. This covers the full schedule up to six bits and lengths through 28 for seven to ten bits.
+
+~~~sh
+nice -n 10 python3 -B extensions/odds/compare.py
+~~~
+
 ## Verification
 
 The [audit](OddsAudit.lean) covers 95 statements. Independent kernel replay checked 1979 declarations across 236 modules. Follow the [synthesis guide](../synthesis/README.md) through the zero interval at $t=0.098$ with the pinned Lean version. Then run from the repository root
