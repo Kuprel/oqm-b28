@@ -1,0 +1,43 @@
+Checking CutFastLoad
+Checking CutFastN17
+Checking CutFastN18
+Checking CutFastResult
+'Theory.KitaevCut.CutBits.verified17_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified17_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.test17' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.verified18_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.verified18_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.test18' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.root18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.simple18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.unique18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.derivative18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 21 statements.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CutFastLoad complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of CutFastN17 complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of CutFastN18 complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of CutFastResult complete.
+Replayed 47 declarations across 4 modules.
