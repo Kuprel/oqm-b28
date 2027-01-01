@@ -1,0 +1,37 @@
+import WeakBondTest
+
+#print axioms Theory.KitaevCut.WeakBond.full
+#print axioms Theory.KitaevCut.WeakBond.skip_symm
+#print axioms Theory.KitaevCut.WeakBond.skip_square
+#print axioms Theory.KitaevCut.WeakBond.skip_vac
+#print axioms Theory.KitaevCut.WeakBond.front
+#print axioms Theory.KitaevCut.WeakBond.behind
+#print axioms Theory.KitaevCut.WeakBond.front_square
+#print axioms Theory.KitaevCut.WeakBond.front_neg
+#print axioms Theory.KitaevCut.WeakBond.front_conn
+#print axioms Theory.KitaevCut.WeakBond.front_anti
+#print axioms Theory.KitaevCut.WeakBond.front_site
+#print axioms Theory.KitaevCut.WeakBond.lift
+#print axioms Theory.KitaevCut.WeakBond.field_step
+#print axioms Theory.KitaevCut.WeakBond.left_front
+#print axioms Theory.KitaevCut.WeakBond.right_front
+#print axioms Theory.KitaevCut.WeakBond.both
+#print axioms Theory.KitaevCut.WeakBond.adjacent
+#print axioms Theory.KitaevCut.WeakBond.field_orth
+#print axioms Theory.KitaevCut.WeakBond.norm_bound
+#print axioms Theory.KitaevCut.WeakBond.split
+#print axioms Theory.KitaevCut.WeakBond.needed
+#print axioms Theory.KitaevCut.WeakBond.vacuum
+#print axioms Theory.KitaevCut.WeakBond.positive
+#print axioms Theory.KitaevCut.WeakBond.inner
+#print axioms Theory.KitaevCut.WeakBond.balance
+#print axioms Theory.KitaevCut.WeakBond.another
+#print axioms Theory.KitaevCut.WeakBond.euler
+#print axioms Theory.KitaevCut.WeakBond.reflect
+#print axioms Theory.KitaevCut.WeakBond.first_pos
+#print axioms Theory.KitaevCut.WeakBond.minimum
+#print axioms Theory.KitaevCut.WeakBond.eigenvalue
+#print axioms Theory.KitaevCut.WeakBond.double
+#print axioms Theory.KitaevCut.WeakBond.excluded
+#print axioms Theory.KitaevCut.WeakBond.necessary
+#print axioms Theory.KitaevCut.WeakBond.single

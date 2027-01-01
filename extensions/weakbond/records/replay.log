@@ -1,0 +1,145 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+'Theory.KitaevCut.WeakBond.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.skip_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.skip_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.skip_vac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.behind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.front_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.field_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.left_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.right_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.field_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.first_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakBond.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 35 statements.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondMatrix complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondSite complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondLift complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondPair complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondBound complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondSign complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondReturn complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondMinimum complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of WeakBondTest complete.
+Replayed 66 declarations across 9 modules.
