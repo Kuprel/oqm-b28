@@ -1,0 +1,111 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+'Theory.KitaevCut.TiltField.nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.square_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.flip_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.Ready.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.Ready.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.Ready.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.compact_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.of_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.parts_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.parts_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.new_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.inverse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.TiltField.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 37 statements.
+Read 25 declarations from 1 project modules.
+Distinct constants 25. Unsafe or partial entries 0.
+Verified 25 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldDirection complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldBlock complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldWeight complete.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldPositive complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldCompact complete.
+Read 1 declarations from 1 project modules.
+Distinct constants 1. Unsafe or partial entries 0.
+Verified 1 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldMiddle complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldFar complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldZero complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldInverse complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of TiltFieldTest complete.
+Replayed 80 declarations across 10 modules.
