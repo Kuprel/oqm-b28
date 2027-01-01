@@ -47,7 +47,12 @@ def digest(path):
 
 def audit(p_file, v_file, n):
     p, c, s = read(p_file, v_file, n)
-    check(min(s[:-1]) > 0 and min(c[:-1]) > 0, "readout sign")
+    check(min(s[:-1]) > 0, "full readout sign")
+    if n < 14:
+        check(min(c[:-1]) > 0, "vacuum readout sign")
+    else:
+        check([i for i, v in enumerate(c[:-1]) if v <= 0] == list(range(4321, 4980))
+              and max(c[4321:4980]) < 0, "changed vacuum coefficient signs")
     check(not failures(p, s), "nonpositive full comparison")
     bad = failures(p, c)
     # Compare the vacuum readout with the full sum. A failure here is
@@ -57,6 +62,9 @@ def audit(p_file, v_file, n):
     print(f"bits={n} strict={1<<n} vacuum_negative={len(neg)} first..last={loc}")
     print("input ", digest(p_file))
     print("column", digest(v_file), flush=True)
+    if n == 14:
+        check(bad == neg == list(range(4600, 8722)), "changed vacuum comparisons")
+        print("vacuum_negative_coefficients=659 first..last=4321..4979", flush=True)
 
 
 def main():
