@@ -1,0 +1,29 @@
+import RiseBitsPair
+
+#print axioms Theory.KitaevCut.RiseBits.radius21
+#print axioms Theory.KitaevCut.RiseBits.overlap21_0
+#print axioms Theory.KitaevCut.RiseBits.overlap21_1
+#print axioms Theory.KitaevCut.RiseBits.overlap21_2
+#print axioms Theory.KitaevCut.RiseBits.overlap21_3
+#print axioms Theory.KitaevCut.RiseBits.overlap21_4
+#print axioms Theory.KitaevCut.RiseBits.overlap21_5
+#print axioms Theory.KitaevCut.RiseBits.overlap21_6
+#print axioms Theory.KitaevCut.RiseBits.overlap21_7
+#print axioms Theory.KitaevCut.RiseBits.overlap21_8
+#print axioms Theory.KitaevCut.RiseBits.overlap21_9
+#print axioms Theory.KitaevCut.RiseBits.overlap21_10
+#print axioms Theory.KitaevCut.RiseBits.radius22
+#print axioms Theory.KitaevCut.RiseBits.overlap22_0
+#print axioms Theory.KitaevCut.RiseBits.overlap22_1
+#print axioms Theory.KitaevCut.RiseBits.overlap22_2
+#print axioms Theory.KitaevCut.RiseBits.overlap22_3
+#print axioms Theory.KitaevCut.RiseBits.overlap22_4
+#print axioms Theory.KitaevCut.RiseBits.overlap22_5
+#print axioms Theory.KitaevCut.RiseBits.overlap22_6
+#print axioms Theory.KitaevCut.RiseBits.overlap22_7
+#print axioms Theory.KitaevCut.RiseBits.overlap22_8
+#print axioms Theory.KitaevCut.RiseBits.overlap22_9
+#print axioms Theory.KitaevCut.RiseBits.overlap22_10
+#print axioms Theory.KitaevCut.RiseBits.overlap22_11
+#print axioms Theory.KitaevCut.RiseBits.shape21
+#print axioms Theory.KitaevCut.RiseBits.shape22
