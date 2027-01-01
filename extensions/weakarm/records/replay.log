@@ -1,0 +1,132 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+'Theory.KitaevCut.WeakArm.skip_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.link_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.zero_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.strengthen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.WeakArm.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 23 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmSplit complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmEnergy complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmMix complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmGap complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmLimit complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of WeakArmTest complete.
+Replayed 40 declarations across 6 modules.
