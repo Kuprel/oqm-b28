@@ -1,0 +1,32 @@
+import ConeWeightsStencil
+
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.pair_comparison
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.sum_pairs
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Dominates.nonneg
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.shift_entry
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.shift_norm
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.ground_shift
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.lift_add
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.lift_scale
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.lifted_ground
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.lift_pair
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.telescoping
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Recurs.identity
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Recurs.den_pos
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.num_nonneg
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.endpoint
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.apply_pencil
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.numerator_response
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.form_nonneg
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Valid.ring
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Unbounded.density
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.Unbounded.single
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.pref_gauge
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.flip_gauge
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.bsum_gauge
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.endpoint_gauge
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.stencil_eq
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.raw_eq
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.row_eq
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.represents_of_rows
+#print axioms Theory.KitaevPauli.Ring.ConeWeights.valid_of_tables
