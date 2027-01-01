@@ -1,0 +1,202 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking KinkWindowProject
+Checking KinkWindowCone
+Checking KinkWindowBudget
+Checking KinkWindowTest
+Checking KinkMatrixBasic
+Checking KinkMatrixAlgebra
+Checking KinkMatrixDiag
+Checking KinkMatrixRead
+Checking KinkMatrixData
+Checking KinkMatrixInterpolate
+Checking KinkMatrixRows
+Checking KinkMatrixCharge
+Checking KinkMatrixReflect
+Checking KinkMatrixLayout
+Checking KinkMatrixVisible
+Checking KinkMatrixTables
+Checking KinkMatrixLayout4
+Checking KinkMatrixSignals
+Checking KinkMatrixLocal
+Checking KinkMatrixMaps
+Checking KinkMatrixWeight
+Checking KinkMatrixLeft98
+Checking KinkMatrixLeft130
+Checking KinkMatrixRight98
+Checking KinkMatrixRight130
+Checking KinkMatrixCore98
+Checking KinkMatrixCore130
+Checking KinkMatrixResult
+'Theory.KitaevCut.KinkMatrix.minus_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.shut_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.initial_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.fold_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.drop_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.fixed_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.begin_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.end_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.inside_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.begin_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.end_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.inside_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.form_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.form_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.main_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutL98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutL130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutL180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutR98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutR130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutR180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutM98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutM130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.layoutM180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.gram0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.fee1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.fee_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.cost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.cost_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.cost_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.cost_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.stop_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.main_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.left98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.left98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left98Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left130Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.left130End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.left130Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left130Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left130Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left130Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.left130Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.right98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.right98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right98Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right130Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.right130End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.right130Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right130Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right130Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right130Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.right130Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core98Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.core98End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.core98Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core98Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core98Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core98Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core98Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core130Start' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.core130End' depends on axioms: [propext]
+'Theory.KitaevCut.KinkMatrix.core130Check0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core130Check1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core130Check2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core130Check3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.core130Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.local98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.local130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.local_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.adjacent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.KinkMatrix.long_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 86 statements.
+Read 75 declarations from 1 project modules.
+Distinct constants 75. Unsafe or partial entries 0.
+Verified 75 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixTables complete.
+Read 52 declarations from 1 project modules.
+Distinct constants 52. Unsafe or partial entries 0.
+Verified 52 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixLayout4 complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixSignals complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixLocal complete.
+Read 36 declarations from 1 project modules.
+Distinct constants 36. Unsafe or partial entries 0.
+Verified 36 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixMaps complete.
+Read 25 declarations from 1 project modules.
+Distinct constants 25. Unsafe or partial entries 0.
+Verified 25 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixWeight complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixLeft98 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixLeft130 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixRight98 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixRight130 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixCore98 complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixCore130 complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of KinkMatrixResult complete.
+Replayed 287 declarations across 13 modules.

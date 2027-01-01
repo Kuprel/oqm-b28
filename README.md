@@ -127,6 +127,7 @@ The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero
 * [Occupied branches](extensions/markedoverlap/README.md). Lean centers the derivative formula at any site and proves that two distinct positive roots force a negative sum of mixed overlaps.
 * [Bounding the adjacent weight](extensions/kinkwindow/README.md) reduces the estimate $3A<K$ at all lengths to four free bits in Lean. [Exact integer checks](extensions/kinkwindow/verify.py) establish the local inequalities for $0.098\le t\le0.18$ outside Lean.
 * [The quadratic certificate library](extensions/kinkmatrix/README.md) proves strict positivity by integer square remainders and handles cubic interpolation between consecutive parameter values in Lean.
+* [The full four-bit proof in Lean](extensions/kinklocal/README.md) discharges all 24 positivity checks and proves $3A<K$ for every cut root with $n\ge3$ and $0.098\le t\le0.18$.
 * [A weighted sum over bonds](extensions/bondmoment/README.md) determines the total slope at a cut root. A second transition would force this sum to be negative on every sufficiently large cut.
 * [Packed signed dot products](extensions/cutdot/README.md) give an exact Lean computation of local cut overlaps by multiplying large integers.
 * [Local slopes rise toward the center](extensions/risebits/README.md) on all cuts from 4 through 17 sites. The weighted sum over bonds is strictly positive there.
