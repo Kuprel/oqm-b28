@@ -1,0 +1,63 @@
+Checking CutElevenParts
+Checking CutElevenData
+Checking CutElevenRows
+Checking CutElevenRoot
+'Theory.KitaevCut.PackedCut.branches' does not depend on any axioms
+'Theory.KitaevCut.PackedCut.all_true' does not depend on any axioms
+'Theory.KitaevCut.PackedCut.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.block11_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.full11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.scalar11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.sum11' depends on axioms: [propext]
+'Theory.KitaevCut.PackedCut.check11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.columns11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.PackedCut.unique11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 41 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of CutElevenParts complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CutElevenData complete.
+Read 71 declarations from 1 project modules.
+Distinct constants 71. Unsafe or partial entries 0.
+Verified 71 declaration types in the replayed kernel environment.
+Kernel replay of CutElevenRows complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CutElevenRoot complete.
+Replayed 85 declarations across 4 modules.
