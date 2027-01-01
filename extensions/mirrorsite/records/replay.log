@@ -1,0 +1,84 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+'Theory.KitaevCut.MirrorSite.spin_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.spin_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.spin_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.spin_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.last_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.field_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.directed_of_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.MirrorSite.single_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 16 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of MirrorSiteSpin complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of MirrorSitePair complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of MirrorSiteHalf complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of MirrorSiteTest complete.
+Replayed 30 declarations across 4 modules.
