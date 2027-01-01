@@ -1,0 +1,36 @@
+import LaneRange
+
+#print axioms Theory.KitaevCut.Lane.size_zero
+#print axioms Theory.KitaevCut.Lane.width_next
+#print axioms Theory.KitaevCut.Lane.size_next
+#print axioms Theory.KitaevCut.Lane.size_pos
+#print axioms Theory.KitaevCut.Lane.place_bound
+#print axioms Theory.KitaevCut.Lane.digit_eq
+#print axioms Theory.KitaevCut.Lane.digit_left
+#print axioms Theory.KitaevCut.Lane.digit_right
+#print axioms Theory.KitaevCut.Lane.pack_succ
+#print axioms Theory.KitaevCut.Lane.restore
+#print axioms Theory.KitaevCut.Lane.encode
+#print axioms Theory.KitaevCut.Lane.recover
+#print axioms Theory.KitaevCut.Lane.pack_add
+#print axioms Theory.KitaevCut.Lane.pack_sub
+#print axioms Theory.KitaevCut.Lane.pack_mul
+#print axioms Theory.KitaevCut.Lane.packed_product
+#print axioms Theory.KitaevCut.Lane.row_bound
+#print axioms Theory.KitaevCut.Lane.shifted
+#print axioms Theory.KitaevCut.Lane.pack_zero
+#print axioms Theory.KitaevCut.Lane.pulse_eq
+#print axioms Theory.KitaevCut.Lane.delta_mul
+#print axioms Theory.KitaevCut.Lane.delta_col
+#print axioms Theory.KitaevCut.Lane.product_entry
+#print axioms Theory.KitaevCut.Lane.direction_entry
+#print axioms Theory.KitaevCut.Lane.endpoint_entry
+#print axioms Theory.KitaevCut.Lane.high_eq
+#print axioms Theory.KitaevCut.Lane.good_entry
+#print axioms Theory.KitaevCut.Lane.correct
+#print axioms Theory.KitaevCut.Lane.strict
+#print axioms Theory.KitaevCut.Lane.check8
+#print axioms Theory.KitaevCut.Lane.size8
+#print axioms Theory.KitaevCut.Lane.check9
+#print axioms Theory.KitaevCut.Lane.size9
+#print axioms Theory.KitaevCut.Lane.strict_range
