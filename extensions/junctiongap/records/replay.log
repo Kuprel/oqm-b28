@@ -1,0 +1,151 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking JunctionGapRotation
+Checking JunctionGapCompanion
+Checking JunctionGapPlane
+Checking JunctionGapExcited
+Checking JunctionGapLift
+Checking JunctionGapProduct
+Checking JunctionGapTest
+'Theory.KitaevCut.JunctionGap.rotation_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.exists_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.skew_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.first_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.second_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.project_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.project_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.project_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.residual_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.lift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.lift_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.axis_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.axis_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.separated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.at_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.strengthen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.JunctionGap.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 31 statements.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapRotation complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapCompanion complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapPlane complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapExcited complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapLift complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapProduct complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of JunctionGapTest complete.
+Replayed 63 declarations across 7 modules.

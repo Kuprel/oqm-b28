@@ -128,6 +128,7 @@ The [15-page research note](output/pdf/B28-spin.pdf) explains how to detect zero
 * [Occupied branches](extensions/markedoverlap/README.md). Lean centers the derivative formula at any site and proves that two distinct positive roots force a negative sum of mixed overlaps.
 * [Weakening a bond](extensions/weakbond/README.md). Lean proves that a second transition forces two zeros on a single bond at every sufficiently large cut. The weaker strength must be at least $\sqrt{2}\,t$.
 * [Both shorter chains](extensions/weakarm/README.md). Lean proves a strict lower bound from the two separated ground energies and a constraint on both spectral gaps that eliminates the unknown bond strength.
+* [Gaps of the separated chains](extensions/junctiongap/README.md). Lean bounds the product of the lowest energy and the first excitation energy of the separated system by the square of the weaker bond strength.
 * [Squared mass obstruction](extensions/kinksquare/README.md). A nonpositive slope at a positive root requires $K\le d/(1+d)$ for $d=(n+1)t^2$. A sharper test controls the longer contributions by their squared norm.
 * [Neighboring-cut identity](extensions/turnflow/README.md). Lean ties the spacing of two roots to a single branch of the larger cut and gives a linear test allowing size-dependent bounds on a divergent reciprocal series.
 * [A half-dimensional test](extensions/halfcharge/README.md). Lean turns a directed second zero into an eigenvalue on half the coordinates, proves a strict interval for its size and gives two quadratic tests at the original root.

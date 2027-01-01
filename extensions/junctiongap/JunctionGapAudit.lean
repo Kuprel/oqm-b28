@@ -1,0 +1,33 @@
+import JunctionGapTest
+
+#print axioms Theory.KitaevCut.JunctionGap.rotation_at
+#print axioms Theory.KitaevCut.JunctionGap.exists_rotation
+#print axioms Theory.KitaevCut.JunctionGap.skew_dot
+#print axioms Theory.KitaevCut.JunctionGap.perp
+#print axioms Theory.KitaevCut.JunctionGap.isometry
+#print axioms Theory.KitaevCut.JunctionGap.rotated
+#print axioms Theory.KitaevCut.JunctionGap.first_norm
+#print axioms Theory.KitaevCut.JunctionGap.second_norm
+#print axioms Theory.KitaevCut.JunctionGap.reciprocal
+#print axioms Theory.KitaevCut.JunctionGap.value
+#print axioms Theory.KitaevCut.JunctionGap.plane
+#print axioms Theory.KitaevCut.JunctionGap.alive
+#print axioms Theory.KitaevCut.JunctionGap.orthogonal
+#print axioms Theory.KitaevCut.JunctionGap.subspace
+#print axioms Theory.KitaevCut.JunctionGap.project_symm
+#print axioms Theory.KitaevCut.JunctionGap.project_mul
+#print axioms Theory.KitaevCut.JunctionGap.project_bound
+#print axioms Theory.KitaevCut.JunctionGap.residual_psd
+#print axioms Theory.KitaevCut.JunctionGap.boxes
+#print axioms Theory.KitaevCut.JunctionGap.lift_eq
+#print axioms Theory.KitaevCut.JunctionGap.lift_gap
+#print axioms Theory.KitaevCut.JunctionGap.axis_positive
+#print axioms Theory.KitaevCut.JunctionGap.axis_pair
+#print axioms Theory.KitaevCut.JunctionGap.separated_lower
+#print axioms Theory.KitaevCut.JunctionGap.product_bound
+#print axioms Theory.KitaevCut.JunctionGap.at_bond
+#print axioms Theory.KitaevCut.JunctionGap.strengthen
+#print axioms Theory.KitaevCut.JunctionGap.excluded
+#print axioms Theory.KitaevCut.JunctionGap.outside
+#print axioms Theory.KitaevCut.JunctionGap.necessary
+#print axioms Theory.KitaevCut.JunctionGap.single
