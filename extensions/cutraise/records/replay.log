@@ -1,0 +1,65 @@
+n=22 p=20192694088917494655355494914 h=131072 m=100000000000000000000000000000 sha256=8e8a13239c3e5f87cdc2777b31cadcfcd892010678b0a507bfb99096f8e8debf PASS
+n=22 slices=2097152 flips=625206927 occupied=67220942 sha256=8e8a13239c3e5f87cdc2777b31cadcfcd892010678b0a507bfb99096f8e8debf PASS
+Checking CutRaiseAction
+Checking CutRaiseBox
+Checking CutRaiseComparison
+Checking CutRaiseEnergy
+Checking CutRaiseLimit
+Checking CutRaiseGrid
+Checking CutRaiseExample
+'Theory.KitaevCut.Raising.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.root_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.floor_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.floor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.one_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.bulk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.Along.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.block_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Raising.point_index' does not depend on any axioms
+'Theory.KitaevCut.Raising.check22' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.Raising.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 26 statements.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseAction complete.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseBox complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseComparison complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseEnergy complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseLimit complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseGrid complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of CutRaiseExample complete.
+Replayed 65 declarations across 7 modules.
