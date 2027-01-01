@@ -1,0 +1,71 @@
+Checking CutDirection
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking ArmDropTrial
+Checking ArmDropMinimum
+Checking ArmDropSlope
+Checking ArmDropForce
+Checking ArmDropLimit
+Checking ArmDropRange
+Checking ArmDropTest
+Checking ArmDropMatrix
+Checking ArmBarrierFirst
+Checking ArmBarrierLine
+Checking ArmBarrierEnding
+Checking ArmBarrierStrip
+Checking ArmBarrierTest
+Checking ArmBarrierWitness
+'Theory.KitaevCut.ArmBarrier.first_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.adhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.ending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.steep_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.affine_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.fixed_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.single_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.single_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.single_of_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmBarrier.unit_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 19 statements.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierFirst complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierLine complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierEnding complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierStrip complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierTest complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmBarrierWitness complete.
+Replayed 20 declarations across 6 modules.
