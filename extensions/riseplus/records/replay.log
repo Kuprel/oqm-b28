@@ -1,0 +1,330 @@
+Checking CutDirection
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking CutTestBounds
+Checking CutTestBox
+Checking CutTestSlope
+Checking CutTestGap
+Checking CutTestLoad
+Checking CutShiftMask
+Checking CutShiftCharge
+Checking CutBlocksAxes
+Checking CutBlocksAction
+Checking CutBlocksBias
+Checking CutBlocksInput
+Checking CutBlocksBox
+Checking CutBlocksEquality
+Checking CutBlocksRoot
+Checking CutDotDigit
+Checking CutDotProduct
+Checking CutDotReverse
+Checking CutDotExact
+Checking CutDotBlocks
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking CutSeqStart
+Checking CutSeqSmall
+Checking CutSeqLarge
+Checking CutSeqResult
+Checking RiseBitsRadius
+Checking RiseBitsSign
+Checking RiseBitsError
+Checking RiseBitsApprox
+Checking RiseBitsShape
+Checking RiseBitsTransfer
+Checking CutFastLoad
+Checking CutBlocksData
+Reusing CutStepN23
+Using the root module from the independent cutstep rebuild.
+Checking RiseBitsSlice
+Checking RiseBitsN23
+Checking RiseBitsStep
+'Theory.KitaevCut.RiseBits.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.near_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.near_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.near_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.partial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.partial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.partial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.near_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.part_size' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_R_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.radius23' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_0_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_1_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_1_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_2_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_2_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_3_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_3_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_4_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_4_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_5_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_5_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_6_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_6_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_7_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_7_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_8_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_8_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_9_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_9_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_10_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_10_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.slice23_11_0' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_8' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_4' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_12' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_2' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_10' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_6' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_14' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_1' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_9' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_5' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_13' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_3' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_11' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_7' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.slice23_11_15' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.RiseBits.overlap23_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.RiseBits.shape23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 199 statements.
+Read 14 declarations from 1 project modules.
+Distinct constants 14. Unsafe or partial entries 0.
+Verified 14 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsSlice complete.
+Read 365 declarations from 1 project modules.
+Distinct constants 365. Unsafe or partial entries 0.
+Verified 365 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsN23 complete.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of RiseBitsStep complete.
+Replayed 381 declarations across 3 modules.
