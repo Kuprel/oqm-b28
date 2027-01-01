@@ -1,0 +1,23 @@
+import LaneSquare
+import LaneBinary12
+
+/-!
+# Upper triangular block 00 by 10 for 12 bits
+-/
+
+set_option autoImplicit false
+set_option maxHeartbeats 3100000
+namespace Theory.KitaevCut.Lane
+open Matrix Finset Set Filter KitaevLimit Join Theory.KitaevCut.Localization Splice ConeTest
+open scoped Topology Matrix.Norms.Operator
+noncomputable section
+
+variable {m n i j k N : ℕ} {a b r s t c p q K h z : ℝ}
+
+set_option maxHeartbeats 3000000000
+
+theorem block12_0010 : square table12 (Part.full 12).left.left (Part.full 12).right.left = true := by
+  decide +kernel
+
+end
+end Theory.KitaevCut.Lane
