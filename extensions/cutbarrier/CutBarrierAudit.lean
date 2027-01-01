@@ -1,0 +1,32 @@
+import CutBarrierScale
+
+#print axioms Theory.KitaevCut.Barrier.pin
+#print axioms Theory.KitaevCut.Barrier.squeeze
+#print axioms Theory.KitaevCut.Barrier.curve
+#print axioms Theory.KitaevCut.Barrier.interpolate
+#print axioms Theory.KitaevCut.Barrier.below
+#print axioms Theory.KitaevCut.Barrier.above
+#print axioms Theory.KitaevCut.Barrier.slope_eq
+#print axioms Theory.KitaevCut.Barrier.slope_dot
+#print axioms Theory.KitaevCut.Barrier.slope_lt
+#print axioms Theory.KitaevCut.Barrier.Window.contains
+#print axioms Theory.KitaevCut.Barrier.Window.width
+#print axioms Theory.KitaevCut.Barrier.single_of_windows
+#print axioms Theory.KitaevCut.Barrier.Test.band
+#print axioms Theory.KitaevCut.Barrier.Test.cross
+#print axioms Theory.KitaevCut.Barrier.Test.unique
+#print axioms Theory.KitaevCut.Barrier.single_of_tests
+#print axioms Theory.KitaevCut.Barrier.dir_le
+#print axioms Theory.KitaevCut.Barrier.swap_le
+#print axioms Theory.KitaevCut.Barrier.zero_le_bound
+#print axioms Theory.KitaevCut.Barrier.cut_le
+#print axioms Theory.KitaevCut.Barrier.change_eq
+#print axioms Theory.KitaevCut.Barrier.change_le
+#print axioms Theory.KitaevCut.Barrier.value_le
+#print axioms Theory.KitaevCut.Barrier.Uniform.window
+#print axioms Theory.KitaevCut.Barrier.Uniform.signs
+#print axioms Theory.KitaevCut.Barrier.Uniform.test
+#print axioms Theory.KitaevCut.Barrier.scaled_eq
+#print axioms Theory.KitaevCut.Barrier.scaled_sq
+#print axioms Theory.KitaevCut.Barrier.Check.uniform
+#print axioms Theory.KitaevCut.Barrier.Check.result

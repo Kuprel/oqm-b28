@@ -1,0 +1,72 @@
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+'Theory.KitaevCut.Barrier.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.slope_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.slope_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Window.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Window.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.single_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Test.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Test.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Test.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.single_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.dir_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.swap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.zero_le_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.change_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.change_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Uniform.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Uniform.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Uniform.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.scaled_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Check.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.Barrier.Check.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 30 statements.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierOrder complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierBand complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierWindow complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierRoot complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierNorm complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierChange complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierUniform complete.
+Read 33 declarations from 1 project modules.
+Distinct constants 33. Unsafe or partial entries 0.
+Verified 33 declaration types in the replayed kernel environment.
+Kernel replay of CutBarrierScale complete.
+Replayed 106 declarations across 8 modules.
