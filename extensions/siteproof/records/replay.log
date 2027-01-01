@@ -1,0 +1,93 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+Checking PackedCutDigit
+Checking PackedCutAction
+Checking PackedCutZero
+Checking CutBarrierOrder
+Checking CutBarrierBand
+Checking CutBarrierWindow
+Checking CutBarrierRoot
+Checking CutBarrierNorm
+Checking CutBarrierChange
+Checking CutBarrierUniform
+Checking CutBarrierScale
+Checking CutBitsIndex
+Checking CutBitsMask
+Checking CutBitsParity
+Checking CutBitsFlip
+Checking CutBitsSum
+Checking CutBitsEval
+Checking CutBitsAction
+Checking CutBitsOrder
+Checking CutTestInteger
+Checking SiteProofSign
+Checking SiteProofLower
+Checking SiteProofEndpoint
+Checking SiteProofRoot
+'Theory.KitaevCut.SiteProof.Witness.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Witness.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Witness.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Witness.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.at_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Rows.local_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.Rows.no_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SiteProof.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 14 statements.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of SiteProofSign complete.
+Read 19 declarations from 1 project modules.
+Distinct constants 19. Unsafe or partial entries 0.
+Verified 19 declaration types in the replayed kernel environment.
+Kernel replay of SiteProofLower complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of SiteProofEndpoint complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of SiteProofRoot complete.
+Replayed 49 declarations across 4 modules.
