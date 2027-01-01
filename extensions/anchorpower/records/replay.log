@@ -1,0 +1,159 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking PartialBasisLeft
+Checking PartialBasisMatrix
+Checking PartialBasisAngle
+Checking PartialBasisSector
+Checking PartialBasisBond
+Checking PartialBasisTest
+Checking AnchorAngleDual
+Checking AnchorAngleSwap
+Checking AnchorAnglePair
+Checking AnchorAngleSign
+Checking AnchorAngleRotate
+Checking AnchorAnglePositive
+Checking AnchorAngleRows
+Checking AnchorAngleRaw
+Checking AnchorAngleLine
+Checking AnchorAngleTest
+Checking AnchorPowerDiagonal
+Checking AnchorPowerShift
+Checking AnchorPowerEnergy
+Checking AnchorPowerOrbit
+Checking AnchorPowerLimit
+Checking AnchorPowerMoment
+Checking AnchorPowerTest
+'Theory.KitaevCut.AnchorPower.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.shift_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.passed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.AnchorPower.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 23 statements.
+Read 2 declarations from 1 project modules.
+Distinct constants 2. Unsafe or partial entries 0.
+Verified 2 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerDiagonal complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerShift complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerEnergy complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerOrbit complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerLimit complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerMoment complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of AnchorPowerTest complete.
+Replayed 43 declarations across 7 modules.
