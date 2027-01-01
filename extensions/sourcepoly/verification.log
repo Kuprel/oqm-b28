@@ -1,0 +1,39 @@
+bits=1 strict=2 vacuum_negative=0 first..last=-
+input  b62bd35dc1905f58dc3b9ce00f100d35785ea5ad3ddc7aab9f7ed46817048425
+column 0c7a2008c89f85c778eac62cfaa056850273b905021aeba187ce9edb0a43df33
+bits=2 strict=4 vacuum_negative=0 first..last=-
+input  61fc18bb535e4e73b9b0ae15441aca5cf27da79cc7ca7385a2f485cf80eeb882
+column 18f3f4ca7187e51a9f5163dc1bb1b1d3f3f8446dfcf4d0352fd18e723116934f
+bits=3 strict=8 vacuum_negative=0 first..last=-
+input  8cc228ac084f2ecb82d5de6cb32e3c4470f4f2fb7640a43e501e79a347dfed09
+column d6ca066f2a91d55207101b94f9b3cf3321f803e9d37b7bd6974caf0708dc70dd
+bits=4 strict=16 vacuum_negative=0 first..last=-
+input  340b888f2e6a06cd160cc039175e113569bc2b3d3649cabfa6ad343147825c3f
+column cff5f0c38b632a04ce1dfacfcfa31a0c179b64af3375f19f68dac7294e866b19
+bits=5 strict=32 vacuum_negative=0 first..last=-
+input  464defc2ead4e512b64fbaa8ab45631627b51522466a9069e0b3a67a9b62809a
+column 39cd30eb5c9fa6cc2aae33330981a57024545e51c53b3fff93dc62044faa16f6
+bits=6 strict=64 vacuum_negative=0 first..last=-
+input  cb81e6a5ea4277a9ead8cdffc1f04571797ebd3bd33790f9ea20362073301c3f
+column 8eeabb892dd213eb680b419cdf38112daabfbc314a82d5fe3fffd84b96623c91
+bits=7 strict=128 vacuum_negative=0 first..last=-
+input  182c0d562e1d6e2e21e869af9a6690d473e7c77e9c95185475207b2728a15842
+column 3450cf14f123908827d1877feb521be149d7cc1d7b88f48ad773451360c3b91e
+bits=8 strict=256 vacuum_negative=0 first..last=-
+input  fe9ca5dfdd19c82fecae0676f529e11f6f2bd6e47d6959d47977d944496e5967
+column 6da9c51d3367403a48aef601a51f2d83742dc47507a916c7449713437df240b4
+bits=9 strict=512 vacuum_negative=0 first..last=-
+input  d820533004fef6c22acb19d33e8f988c801da889bc18d62d99dd0cee20991f2b
+column 0b037c21ec18795e173d17c689ba01fc7388acefd3957a19b095a19b2024ec4b
+bits=10 strict=1024 vacuum_negative=0 first..last=-
+input  56b394164aafeacfab38d7d42bee67999f522c8ed3d8631bf96513f9440fdd22
+column f5da58054e87db83a08e7b0bd9a778abad2732263a2d0a9b3d07936101fffb95
+bits=11 strict=2048 vacuum_negative=0 first..last=-
+input  eca76186677d1cf2b34f2ffa3e441a90ae29b96f3d78aedf498e25d247af8737
+column 61c1173f23fe42467b4f607828d9165fbc8e9c23a8dd38557cf79c4aa2b7a034
+bits=12 strict=4096 vacuum_negative=589 first..last=1435..2023
+input  77ac1f76692c965320e7477220248124cea5600200c6f8dcf6248f2e04b04f18
+column e7e3e04a78b7f878d7e8ac54594db82045c3923a741b122b7acf8b01395a8b10
+bits=13 strict=8192 vacuum_negative=1716 first..last=2531..4246
+input  bd5136f7e7af265d1a3317ba261ce6ade8664b449c6428b88b514d5f9612db64
+column 3ffda5c802a913b0f4fcfd8a6c81245311a4370dc40158d5fde637e7b9b8db00

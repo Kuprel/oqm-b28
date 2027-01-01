@@ -1,0 +1,51 @@
+Checking SourcePolySource
+Checking SourcePolyColumn
+Checking SourcePolyRatio
+Checking SourcePolyCross
+Checking SourcePolyTest
+'Theory.KitaevCut.SourcePoly.admissible_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.admissible_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Admissible.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Admissible.detect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Admissible.one_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.cross_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Ordered.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Ordered.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.power_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Ordered.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Ordered.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.curves_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.PositivePairs.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.PositivePairs.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.Witness.mass_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.SourcePoly.single_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 24 statements.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of SourcePolySource complete.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of SourcePolyColumn complete.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of SourcePolyRatio complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of SourcePolyCross complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of SourcePolyTest complete.
+Replayed 66 declarations across 5 modules.
