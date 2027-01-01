@@ -1,0 +1,86 @@
+Checking CutShiftMask
+Checking CutShiftCharge
+Checking CutBlocksAxes
+Checking CutBlocksAction
+Checking CutBlocksBias
+Checking CutBlocksInput
+Checking CutBlocksBox
+Checking CutBlocksEquality
+Checking CutBlocksRoot
+'Theory.KitaevCut.CutBits.copies_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.copies_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.stripes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.negMask_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.all_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.swap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.flipSign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.partialSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.actFast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.adjFast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.link_vac' does not depend on any axioms
+'Theory.KitaevCut.CutBits.link_onto' does not depend on any axioms
+'Theory.KitaevCut.CutBits.join_link' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.shifted_link' depends on axioms: [propext, Classical.choice]
+'Theory.KitaevCut.CutBits.eval_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.bounded_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.eval_headBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.mixL' depends on axioms: [propext, Quot.sound]
+'Theory.KitaevCut.CutBits.mixR' depends on axioms: [propext, Quot.sound]
+'Theory.KitaevCut.CutBits.eval_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.join_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.eval_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.eval_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.ok_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.grid_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.blocks_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.join_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.join_tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.shifted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Grid.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Grid.slope_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Grid.error_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Grid.mid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.link_eq_vac' depends on axioms: [propext]
+'Theory.KitaevCut.CutBits.ev_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.Grid.gap_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.CutBits.all_step' does not depend on any axioms
+'Theory.KitaevCut.CutBits.all_last' does not depend on any axioms
+Audited 39 statements.
+Read 40 declarations from 1 project modules.
+Distinct constants 40. Unsafe or partial entries 0.
+Verified 40 declaration types in the replayed kernel environment.
+Kernel replay of CutShiftMask complete.
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 0.
+Verified 26 declaration types in the replayed kernel environment.
+Kernel replay of CutShiftCharge complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksAxes complete.
+Read 19 declarations from 1 project modules.
+Distinct constants 19. Unsafe or partial entries 0.
+Verified 19 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksAction complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksBias complete.
+Read 22 declarations from 1 project modules.
+Distinct constants 22. Unsafe or partial entries 0.
+Verified 22 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksInput complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksBox complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksEquality complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of CutBlocksRoot complete.
+Replayed 167 declarations across 9 modules.
