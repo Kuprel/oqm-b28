@@ -1,0 +1,97 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+'Theory.KitaevCut.OneField.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.behind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.site_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.vac_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.pad_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.field_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.exit_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.side_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.side_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.first_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.last_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.OneField.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 38 statements.
+Read 24 declarations from 1 project modules.
+Distinct constants 24. Unsafe or partial entries 0.
+Verified 24 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldStep complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldSpin complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldPair complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldEnd complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldCross complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldAgain complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldInside complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldStrict complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of OneFieldTest complete.
+Replayed 62 declarations across 9 modules.
