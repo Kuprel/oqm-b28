@@ -26,6 +26,8 @@ The [submission to OQM](https://github.com/jpbruneton/open_quantum_problems/issu
 
 This branch extends [v1.8.0](https://github.com/Kuprel/oqm-b28/releases/tag/v1.8.0). The existence of a single transition remains open.
 
+The [15-page paper on marked walks](output/pdf/B28-gap.pdf) proves that a return to positive energy would force a gap in the passing mark fractions at every sufficiently large cut. It gives [three sufficient tests](extensions/fixedfraction/README.md) and their Lean proofs. The [Typst source](paper/B28-gap.typ) is included.
+
 The [12-page paper on the sparse grid](output/pdf/B28-grid.pdf) proves that a return to positive energy would force the normalized counts to grow by a fixed factor over a long run of consecutive indices. It gives both integer tests, the finite energy estimate and the [Lean proof guide](extensions/growth/README.md). The [Typst source](paper/B28-grid.typ) is included.
 
 The [12-page paper on endpoint fractions](output/pdf/B28-endpoints.pdf) proves that a return to positive energy density would force some endpoint fractions to fall by a factor proportional to the ring size. It also proves two ranges of total count inequalities and includes the [Typst source](paper/B28-endpoints.typ).
