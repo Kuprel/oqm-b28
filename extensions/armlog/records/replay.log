@@ -1,0 +1,102 @@
+Checking CutDirection
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking ArmDropTrial
+Checking ArmDropMinimum
+Checking ArmDropSlope
+Checking ArmDropForce
+Checking ArmDropLimit
+Checking ArmDropRange
+Checking ArmDropTest
+Checking ArmDropMatrix
+Checking ArmBarrierFirst
+Checking ArmBarrierLine
+Checking ArmBarrierEnding
+Checking ArmBarrierStrip
+Checking ArmBarrierTest
+Checking ArmBarrierWitness
+Checking ArmPairSlice
+Checking ArmPairAction
+Checking ArmPairParity
+Checking ArmPairCouple
+Checking ArmPairCone
+Checking ArmPairMass
+Checking ArmPairTest
+Checking ArmPairWitness
+Checking ArmMapPair
+Checking ArmMapRank
+Checking ArmMapLevels
+Checking ArmMapRational
+Checking ArmMapCover
+Checking ArmMapObstruction
+Checking ArmMapCriterion
+Checking ArmLogCurve
+Checking ArmLogWindow
+Checking ArmLogAll
+Checking ArmLogPower
+Checking ArmLogPair
+Checking ArmLogRecord
+Checking ArmLogDescent
+'Theory.KitaevCut.ArmLog.curve_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.tendsto_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.power_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.matrices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmLog.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 24 statements.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogCurve complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogWindow complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogAll complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogPower complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogPair complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogRecord complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of ArmLogDescent complete.
+Replayed 33 declarations across 7 modules.
