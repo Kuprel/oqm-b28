@@ -1,0 +1,132 @@
+Checking RingCharacter
+Checking RingTransform
+Checking RingCommutation
+Checking RingWeight
+Checking RingComparison
+Checking SurvivalMass
+Checking SurvivalWalk
+Checking SurvivalState
+Checking SurvivalBounds
+Checking SurvivalCount
+Checking SurvivalOrder
+Checking SurvivalLimit
+Checking SurvivalWindow
+Checking SurvivalThreshold
+Checking SurvivalCrossing
+Checking ReturnVacuum
+Checking ReturnKernel
+Checking ReturnExchange
+Checking ReturnBalance
+Checking ReturnCounts
+Checking ReturnInitial
+Checking ReturnGrowth
+Checking ReturnSlope
+Checking ReturnPositive
+Checking ReturnStrict
+Checking DuoSkew
+Checking DuoReflect
+Checking DuoFlux
+Checking DuoCharge
+Checking DuoVacuum
+Checking DuoLift
+Checking DuoExchange
+Checking DuoBalance
+Checking DuoColors
+Checking DuoIdentity
+Checking DuoDeficit
+Checking DuoStrict
+Checking FirstHitPoint
+Checking FirstHitLower
+Checking FirstHitMoment
+Checking FirstHitExpansion
+Checking FirstHitSquare
+Checking FirstHitRows
+Checking FirstHitOdds
+Checking FirstHitAxis
+Checking FirstHitOne
+Checking FirstHitCompare
+Checking UntouchedCharacter
+Checking UntouchedStep
+Checking UntouchedPropagation
+Checking UntouchedCounts
+Checking UntouchedPositive
+Checking UntouchedFree
+Checking UntouchedCollision
+Checking UntouchedRegion
+Checking UntouchedRange
+'Theory.KitaevPauli.Ring.Untouched.swap_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.phase_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.phase_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.char_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.phase_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.pair_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.turn_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.swap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.nonneg_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.tally_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.tally_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.tally_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.freq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.readout_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.first_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.baseline_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.expand_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.multi_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.remain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.next_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.Untouched.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 38 statements.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedCharacter complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedStep complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedPropagation complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedCounts complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedPositive complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedFree complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedCollision complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedRegion complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of UntouchedRange complete.
+Replayed 85 declarations across 9 modules.
