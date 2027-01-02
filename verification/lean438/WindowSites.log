@@ -1,0 +1,38 @@
+Checked Theory.KitaevCut.Count.Lift.WindowSites.coupling with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.coupling : 1 / (2 + 12943 / 100000) = 100000 / 212943 ∧ 100000 / 212943 < 0.47
+Checked Theory.KitaevCut.Count.Lift.WindowSites.root2299 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.root2299 {n : ℕ} (hn : n + 1 ≤ 2299) : 0.12943235 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.WindowSites.root503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.root503 {n : ℕ} (hn : n + 1 ≤ 503) : 0.14174816 < Theory.KitaevCut.firstRoot n
+Checked Theory.KitaevCut.Count.Lift.WindowSites.signs with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.signs {b : ℝ} {n : ℕ} (hn : n + 1 ≤ 2299) (hb : 0 < b) (hi : b ≤ 0.12943235) :
+  Theory.KitaevCut.NegativeAt b n ∧ (Theory.KitaevCut.D b n).det ≠ 0
+Checked Theory.KitaevCut.Count.Lift.WindowSites.endpoint with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.endpoint {n : ℕ} (hn : n + 1 ≤ 2299) :
+  Theory.KitaevCut.NegativeAt (12943 / 100000) n ∧ (Theory.KitaevCut.D (12943 / 100000) n).det ≠ 0
+Checked Theory.KitaevCut.Count.Lift.WindowSites.compare with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.compare {a b : ℝ} {n : ℕ} (ha : 0 < a) (hb : 0 < b) (t : ℝ)
+  (v : Theory.KitaevCut.Cube n → ℝ) :
+  t * Theory.KitaevCut.q (Theory.KitaevCut.D a n) v ≤
+    (t + t ^ 2) * Theory.KitaevCut.q (Theory.KitaevCut.D b n) v + (t + 1) * ((↑n + 1) * (a - b) ^ 2 * v ⬝ᵥ v)
+Checked Theory.KitaevCut.Count.Lift.WindowSites.uniform with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.uniform {b k t : ℝ} {n m : ℕ} (lo : 6 ≤ n) (hi : n + 1 ≤ m) (hb : 0.126 ≤ b)
+  (he : b ≤ 0.12943) (ht : 0 < t)
+  (cost :
+    (t + t ^ 2) * k + (t + 1) * ↑m * 343e-5 ^ 2 ≤
+      t * (2669042268556 / 17592186044416 - 956616302 / 17592186044416 * (↑m - 7)))
+  (v : Theory.KitaevCut.Cube n → ℝ) : k * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.WindowSites.lower503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.lower503 {b : ℝ} {n : ℕ} (hn : 6 ≤ n) (hi : n + 1 ≤ 503) (hb : 0.126 ≤ b)
+  (he : b ≤ 0.12943) (v : Theory.KitaevCut.Cube n → ℝ) :
+  7632377e-8 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.WindowSites.lower2299 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.lower2299 {b : ℝ} {n : ℕ} (hn : 6 ≤ n) (hi : n + 1 ≤ 2299) (hb : 0.126 ≤ b)
+  (he : b ≤ 0.12943) (v : Theory.KitaevCut.Cube n → ℝ) :
+  127248e-13 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D b n) v
+Checked Theory.KitaevCut.Count.Lift.WindowSites.sites_503 with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Lift.WindowSites.sites_503 :
+  Theory.KitaevCut.NegativeAt (12943 / 100000) 502 ∧
+    (Theory.KitaevCut.D (12943 / 100000) 502).det ≠ 0 ∧
+      ∀ (v : Theory.KitaevCut.Cube 502 → ℝ),
+        7632377e-8 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D (12943 / 100000) 502) v
