@@ -1,0 +1,139 @@
+Checking SurfaceMove
+Checking SurfacePad
+Checking SurfaceEnd
+Checking SurfaceCertificate
+Checking SurfaceWitness
+Checking SurfaceRing
+Checking TiltIncrement
+Checking TiltMove
+Checking TiltSum
+Checking TiltBulk
+Checking TiltMatch
+Checking TiltEnergy
+Checking BulkState
+Checking BulkSlots
+Checking BulkReading
+Checking BulkLimit
+Checking BulkShift
+Checking BulkEnergy
+Checking BulkWard
+Checking BulkField
+Checking BulkRise
+Checking BulkDrop
+Checking BulkCriterion
+'Theory.KitaevBlock.Bulk.State.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.State.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.State.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.State.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.State.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.finite_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.adjoint_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.reading_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.towards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.towards_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.back_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.front_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.mean_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.band_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.band_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.band_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.open_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.open_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.ward_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.square_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.ward_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.ward_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.ward_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.z_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.pair_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.triple_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.open_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.field_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.short_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.rising_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.rising_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.large_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.loss_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.small_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.field_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.Bulk.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 70 statements.
+Read 32 declarations from 1 project modules.
+Distinct constants 32. Unsafe or partial entries 0.
+Verified 32 declaration types in the replayed kernel environment.
+Kernel replay of BulkState complete.
+Read 35 declarations from 1 project modules.
+Distinct constants 35. Unsafe or partial entries 0.
+Verified 35 declaration types in the replayed kernel environment.
+Kernel replay of BulkSlots complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of BulkReading complete.
+Read 18 declarations from 1 project modules.
+Distinct constants 18. Unsafe or partial entries 0.
+Verified 18 declaration types in the replayed kernel environment.
+Kernel replay of BulkLimit complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of BulkShift complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of BulkEnergy complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of BulkWard complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of BulkField complete.
+Read 5 declarations from 1 project modules.
+Distinct constants 5. Unsafe or partial entries 0.
+Verified 5 declaration types in the replayed kernel environment.
+Kernel replay of BulkRise complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of BulkDrop complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of BulkCriterion complete.
+Replayed 157 declarations across 11 modules.
