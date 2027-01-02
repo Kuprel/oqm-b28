@@ -1,0 +1,147 @@
+Checking CutDirection
+Checking TurnRoots
+Checking TurnSign
+Checking TurnPair
+Checking TurnSize
+Checking TurnBoundary
+Checking TurnChain
+Checking TurnVariation
+Checking TurnRare
+Checking TurnEnd
+Checking TurnTest
+Checking TurnBounds
+Checking OneFieldStep
+Checking OneFieldSpin
+Checking OneFieldPair
+Checking OneFieldEnd
+Checking OneFieldCross
+Checking OneFieldAgain
+Checking OneFieldInside
+Checking OneFieldStrict
+Checking OneFieldTest
+Checking KinkTail
+Checking KinkCharge
+Checking KinkProject
+Checking KinkBudget
+Checking KinkMass
+Checking KinkTest
+Checking ReflectCutBlock
+Checking ReflectCutCopy
+Checking ReflectCutInsert
+Checking ReflectCutWalsh
+Checking ReflectCutCharge
+Checking ReflectCutGround
+Checking ReflectCutHalf
+Checking ReflectCutPrefix
+Checking PositiveDirection
+Checking TiltFieldDirection
+Checking TiltFieldBlock
+Checking TiltFieldWeight
+Checking TiltFieldPositive
+Checking TiltFieldCompact
+Checking TiltFieldMiddle
+Checking TiltFieldFar
+Checking TiltFieldZero
+Checking TiltFieldInverse
+Checking TiltFieldTest
+Checking MirrorSiteSpin
+Checking MirrorSitePair
+Checking MirrorSiteHalf
+Checking MirrorSiteTest
+Checking BondMomentStep
+Checking BondMomentPair
+Checking BondMomentStrip
+Checking BondMomentSum
+Checking BondMomentOrder
+Checking BondMomentTest
+Checking MarkedOverlapBasis
+Checking MarkedOverlapTail
+Checking MarkedOverlapTest
+Checking MarkedOverlapPair
+Checking MarkedOverlapJump
+Checking MarkedOverlapCenter
+Checking MarkedOverlapMean
+Checking WeakBondMatrix
+Checking WeakBondSite
+Checking WeakBondLift
+Checking WeakBondPair
+Checking WeakBondBound
+Checking WeakBondSign
+Checking WeakBondReturn
+Checking WeakBondMinimum
+Checking WeakBondTest
+Checking CutPin
+Checking SpliceArm
+Checking SpliceTwin
+Checking SpliceEigen
+Checking SpliceProduct
+Checking WeakArmSplit
+Checking WeakArmEnergy
+Checking WeakArmMix
+Checking WeakArmGap
+Checking WeakArmLimit
+Checking WeakArmTest
+Checking BondBalanceRotate
+Checking BondBalanceLink
+Checking BondBalanceAction
+Checking BondBalanceCurrent
+Checking BondBalancePlane
+Checking BondBalanceWitness
+Checking BondBalanceTest
+'Theory.KitaevCut.BondBalance.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.reverse_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.flip_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.ellipse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.residual_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.strengthen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.BondBalance.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 27 statements.
+Read 21 declarations from 1 project modules.
+Distinct constants 21. Unsafe or partial entries 0.
+Verified 21 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceRotate complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceLink complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceAction complete.
+Read 20 declarations from 1 project modules.
+Distinct constants 20. Unsafe or partial entries 0.
+Verified 20 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceCurrent complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of BondBalancePlane complete.
+Read 6 declarations from 1 project modules.
+Distinct constants 6. Unsafe or partial entries 0.
+Verified 6 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceWitness complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of BondBalanceTest complete.
+Replayed 66 declarations across 7 modules.

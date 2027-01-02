@@ -1,0 +1,29 @@
+import BondBalanceTest
+
+#print axioms Theory.KitaevCut.BondBalance.skew
+#print axioms Theory.KitaevCut.BondBalance.sq
+#print axioms Theory.KitaevCut.BondBalance.cross
+#print axioms Theory.KitaevCut.BondBalance.perp
+#print axioms Theory.KitaevCut.BondBalance.isometry
+#print axioms Theory.KitaevCut.BondBalance.commute
+#print axioms Theory.KitaevCut.BondBalance.reverse_T
+#print axioms Theory.KitaevCut.BondBalance.reverse
+#print axioms Theory.KitaevCut.BondBalance.flip_action
+#print axioms Theory.KitaevCut.BondBalance.partner
+#print axioms Theory.KitaevCut.BondBalance.mixed
+#print axioms Theory.KitaevCut.BondBalance.vanishing
+#print axioms Theory.KitaevCut.BondBalance.start
+#print axioms Theory.KitaevCut.BondBalance.step
+#print axioms Theory.KitaevCut.BondBalance.parts
+#print axioms Theory.KitaevCut.BondBalance.current
+#print axioms Theory.KitaevCut.BondBalance.equal
+#print axioms Theory.KitaevCut.BondBalance.quadratic
+#print axioms Theory.KitaevCut.BondBalance.ellipse
+#print axioms Theory.KitaevCut.BondBalance.sharpened
+#print axioms Theory.KitaevCut.BondBalance.residual_dot
+#print axioms Theory.KitaevCut.BondBalance.at_zero
+#print axioms Theory.KitaevCut.BondBalance.exclude
+#print axioms Theory.KitaevCut.BondBalance.strengthen
+#print axioms Theory.KitaevCut.BondBalance.excluded
+#print axioms Theory.KitaevCut.BondBalance.necessary
+#print axioms Theory.KitaevCut.BondBalance.single
