@@ -1,0 +1,97 @@
+Checking CutDirection
+Checking CutPin
+Checking SpliceArm
+Checking SpliceEigen
+Checking SpliceTwin
+Checking SpliceProduct
+Checking SpliceCross
+Checking SpliceBound
+Checking SpliceCriterion
+Checking SpliceRate
+Checking SpliceSignal
+Checking SpliceInterval
+Checking ArmDropTrial
+Checking ArmDropMinimum
+Checking ArmDropSlope
+Checking ArmDropForce
+Checking ArmDropLimit
+Checking ArmDropRange
+Checking ArmDropTest
+Checking ArmDropMatrix
+Checking ArmBarrierFirst
+Checking ArmBarrierLine
+Checking ArmBarrierEnding
+Checking ArmBarrierStrip
+Checking ArmBarrierTest
+Checking ArmBarrierWitness
+Checking ArmPairSlice
+Checking ArmPairAction
+Checking ArmPairParity
+Checking ArmPairCouple
+Checking ArmPairCone
+Checking ArmPairMass
+Checking ArmPairTest
+Checking ArmPairWitness
+Checking ArmMapPair
+Checking ArmMapRank
+Checking ArmMapLevels
+Checking ArmMapRational
+Checking ArmMapCover
+Checking ArmMapObstruction
+Checking ArmMapCriterion
+'Theory.KitaevCut.ArmMap.Solid.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.pair_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.right_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.provide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.open_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.solid_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.Covered.at_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.make_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevCut.ArmMap.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 26 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapPair complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapRank complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapLevels complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapRational complete.
+Read 26 declarations from 1 project modules.
+Distinct constants 26. Unsafe or partial entries 0.
+Verified 26 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapCover complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapObstruction complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of ArmMapCriterion complete.
+Replayed 60 declarations across 7 modules.
