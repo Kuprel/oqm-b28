@@ -1,0 +1,81 @@
+Checking SurfaceMove
+Checking SurfacePad
+Checking SurfaceEnd
+Checking SurfaceCertificate
+Checking SurfaceWitness
+Checking SurfaceRing
+Checking TiltIncrement
+Checking TiltMove
+Checking TiltSum
+Checking TiltBulk
+Checking TiltMatch
+Checking TiltEnergy
+Checking BulkState
+Checking BulkSlots
+Checking BulkReading
+Checking BulkLimit
+Checking BulkShift
+Checking BulkEnergy
+Checking BulkWard
+Checking BulkField
+Checking BulkRise
+Checking BulkDrop
+Checking BulkCriterion
+Checking ClosureCancel
+Checking ClosureShift
+Checking ClosureTrial
+Checking ClosureLink
+Checking ClosureMix
+Checking ClosureCost
+Checking ClosureBound
+Checking ClosureSizes
+Checking CrossAlgebra
+Checking CrossEnds
+Checking CrossPositive
+Checking CrossWitness
+Checking CrossTrial
+Checking CrossControl
+Checking CrossJoint
+Checking CrossEliminate
+Checking CrossBound
+Checking CrossCompare
+Checking CrossSizes
+Checking BulkEdgeSupport
+Checking BulkEdgeMonomial
+Checking BulkEdgeBits
+Checking BulkEdgeBound
+Checking BulkEdgeTrial
+Checking BulkEdgeUniform
+Checking BulkEdgeIntervals
+Checking AfterZeroRanges
+Checking AfterZeroRings
+Checking AfterZeroTotal
+'Theory.KitaevBlock.AfterZero.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.floor_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.on_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.through_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.through_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.through_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.through_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.AfterZero.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 15 statements.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of AfterZeroRanges complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of AfterZeroRings complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of AfterZeroTotal complete.
+Replayed 22 declarations across 3 modules.
