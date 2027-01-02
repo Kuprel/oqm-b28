@@ -1,0 +1,35 @@
+W101 passed 584 matrix tests at ε = 101/1000
+N101 passed 206 matrix tests at ε = 101/1000
+Y101 passed 206 matrix tests at ε = 101/1000
+G0101 passed 206 matrix tests at ε = 101/1000
+W100 passed 584 matrix tests at ε = 1/10
+N100 passed 206 matrix tests at ε = 1/10
+Y100 passed 206 matrix tests at ε = 1/10
+G0100 passed 206 matrix tests at ε = 1/10
+All 2,404 matrix inequalities passed.
+Endpoint profiles, boundary charges and count estimates passed.
+All 801 norms, 10,322 count pairs and 640,800 cut inequalities passed.
+Doubling 1 passed on both sides.
+Doubling 2 passed on both sides.
+Doubling 3 passed on both sides.
+Doubling 4 passed on both sides.
+Doubling 5 passed on both sides.
+Doubling 6 passed on both sides.
+Doubling 7 passed on both sides.
+Doubling 8 passed on both sides.
+Doubling 9 passed on both sides.
+Doubling 10 passed on both sides.
+Doubling 11 passed on both sides.
+Doubling 12 passed on both sides.
+Doubling 13 passed on both sides.
+Doubling 14 passed on both sides.
+Doubling 15 passed on both sides.
+Doubling 16 passed on both sides.
+Doubling 17 passed on both sides.
+Doubling 18 passed on both sides.
+Doubling 19 passed on both sides.
+Doubling 20 passed on both sides.
+The lower bound for long chains is 427/4915200.
+D_n(ε)² ≥ I/12000 for every n and 1/10 ≤ ε ≤ 801/8000.
+
+Reproduced all 26,240,000 entries, the knots, rounded costs and final fit.

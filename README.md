@@ -256,7 +256,7 @@ The [original December preprint](output/pdf/kitaev-bound.pdf) and [LaTeX source]
 | Zero density on $[250/523,1/2]$ | [`KitaevCut.Count.Field.zero`](extensions/field/FieldBracket.lean) |
 | Zero density on $[500/1047,1/2]$ | [`KitaevCut.Count.Localized.zero`](extensions/localized/LocalizedBracket.lean) |
 | Zero density on $[125/262,1/2]$ | [`KitaevCut.Count.Twin.zero`](extensions/twin/TwinBracket.lean) |
-| Zero density on $[10/21,1/2]$ | [`KitaevCut.Count.Hundred.zero`](extensions/hundred/HundredBracket.lean) |
+| Zero density on $[8000/16801,1/2]$ | [`KitaevCut.Count.Balance.zero`](extensions/balance/BalanceBracket.lean) |
 | Density below $1.95\cdot10^{-22}$ just below $0.47$ | [`KitaevCut.Trial.precise`](extensions/precision/PrecisionBound.lean) |
 | Density below $2.27\cdot10^{-16}$ just below $0.47$ | [`KitaevCut.Trial.small`](extensions/trial/TrialBound.lean) |
 | Density after the first zero | [`KitaevCut.Trial.Envelope.first_zero`](extensions/envelope/EnvelopeBound.lean) |

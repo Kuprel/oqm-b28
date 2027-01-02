@@ -1,0 +1,228 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked Theory.KitaevCut.Window.Dual.cut_reward with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.Dual.cut_reward {n : ℕ} {e : ℝ} (_he : 0 < e) {i r : ℕ} (hi : 3 ≤ i)
+  {V : Theory.KitaevCut.Window.Mat} (hv : Theory.KitaevCut.Window.Dual.Twist V) (hr : 1 ≤ r) (hn : i + r ≤ n)
+  (φ : ℕ → ℝ) (h0 : ∀ (x : ℕ), φ x ≠ 0 → ∀ j < r, x.testBit (i + j) = false) :
+  (∑ u ∈ Finset.range (2 ^ (i + r)),
+          Theory.KitaevCut.Window.En (1 + e) (n - (i + r)) fun y => φ (u + 2 ^ (i + r) * y)) +
+        (↑r + 1) * e ^ 2 * ∑ x ∈ Finset.range (2 ^ n), φ x ^ 2 +
+      Theory.KitaevCut.Window.Q n (i - 3) 3 (Theory.KitaevCut.Window.Dual.reward e V) φ ≤
+    Theory.KitaevCut.Window.En (1 + e) n φ
+Checked Theory.KitaevCut.Window.Dual.read_tagged with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.Dual.read_tagged {F : Theory.KitaevCut.Window.Fam 21 (4 + 1)}
+  (s : Theory.KitaevCut.Window.Dual.Singles F) (M : Theory.KitaevCut.Window.Mat) {x y : ℕ}
+  (hx : x < 2 ^ (4 + 1 + 9 + 2)) (hy : y < 2 ^ (4 + 1 + 9 + 2)) :
+  F.LV (Theory.KitaevCut.Window.Dual.tagged M) 9 x y =
+    Theory.KitaevCut.Window.rgt (12 + 3) (Theory.KitaevCut.Window.Dual.mask M) x y
+Checked Theory.KitaevCut.Window.Dual.fixed_twist with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.Dual.fixed_twist : Theory.KitaevCut.Window.Dual.Twist Theory.KitaevCut.Window.Dual.fixed
+Checked Theory.KitaevCut.Window.Dual.paid_noise with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.Dual.paid_noise {s B M : ℕ} {e C νq dν c0 c1 c2 : ℝ} {K : ℕ}
+  (N : Theory.KitaevCut.Window.DualCert 3 1 4 K 9 12 2 e C νq dν c0 c1 c2 Theory.KitaevCut.Window.Dual.fixed)
+  (hK : K ≤ 79) (hd : 0 ≤ dν) (he : 0 < e) (hC : 0 ≤ C) (hs : 5 ≤ s) (hM : s + 871 * B + 16 = M) {b : ℕ} (hb : b < B) :
+  (Theory.KitaevCut.Window.chain (1 + e) ⋯ M).Paid (fun i x => Theory.KitaevCut.Window.emp (s + 871 * b + ↑i) 12 ↑x)
+    (Theory.KitaevCut.Window.Dual.debit e s b M)
+    (fun x => 800 * (νq + dν * Theory.KitaevCut.Window.blkD s B ↑b ↑x) + (c0 + c1 + c2 + 10 * νq + dν)) C
+Checked Theory.KitaevCut.Form.paid_cut with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Form.paid_cut {X K : Type} [Fintype X] [Fintype K] (F : Theory.KitaevCut.Form X K) {n b : ℕ} {C δ : ℝ}
+  {κ κ₁ V : X → ℝ} {D : Fin n → (X → ℝ) → ℝ} (W : Theory.KitaevCut.CreditWeights n b C) (hC : 0 ≤ C) (hd : 0 ≤ δ)
+  (pos : ∀ (ψ : X → ℝ), 0 ≤ F.E ψ) {A : Fin n → X → ℝ} (bit : ∀ (i : Fin n) (x : X), A i x = 0 ∨ A i x = 1) {m : X → ℕ}
+  (size : ∀ (x : X), m x ≤ n) (count : ∀ (x : X), ∑ i, A i x = ↑(m x)) (matchW : ∀ i ≤ n, W.g i = W.u i)
+  (cut :
+    ∀ (i : Fin n) (ψ : X → ℝ),
+      (∀ (x : X), 0 ≤ ψ x) →
+        (∀ (x : X), A i x = 0 → ψ x = 0) → ∑ x, (V x - δ * (↑n - (↑↑i + 1))) * ψ x ^ 2 + D i ψ ≤ F.E ψ)
+  (noise : F.Noise (fun k x => ∑ i, |A i x - A i (F.σ k x)|) κ C) (noise₁ : F.Paid A D κ₁ C)
+  (few : ∀ (k : K) (x : X), ∑ i, |A i x - A i (F.σ k x)| ≤ ↑b) :
+  F.Low fun x =>
+    ↑(m x) * W.u (m x) ^ 2 * (V x - δ * (↑n - (↑(m x) + 1) / 2)) - κ₁ x * W.g (m x) ^ 2 - κ x * W.t (m x) ^ 2
+Checked Theory.KitaevCut.Window.paid_pair with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.paid_pair {s B M K : ℕ} {e E c c' d0 : ℝ} {dr : ℕ → ℝ}
+  (C : Theory.KitaevCut.Window.EndRamp 5 K 5 600 200 e E d0 c dr) (X : Theory.KitaevCut.Window.EndHard C c')
+  (h5 : 5 ≤ K) (h40 : K ≤ 64) (he : 0 < e) (hE : 0 ≤ E) (_hd : 0 ≤ d0) (hs : 3 ≤ s) (hM : s + 871 * B + 16 = M)
+  (hh : E + 5 * d0 ≤ Theory.KitaevCut.Window.ww c d0 dr - c') {b : ℕ} (hb : b < B) {i : ℕ} (hi : i < 800) {φ : ℕ → ℝ}
+  (h0 : ∀ (x : ℕ), Theory.KitaevCut.Window.emp (s + 871 * b + i) 12 x = 0 → φ x = 0) :
+  ∑ x ∈ Finset.range (2 ^ M),
+        (E * (1 - Theory.KitaevCut.Window.blkD s B (↑(b + 1)) x) -
+              (Theory.KitaevCut.Window.ww c d0 dr + 65 * d0 - 13 * e ^ 2) -
+            d0 * (800 - (↑i + 1))) *
+          φ x ^ 2 +
+      Theory.KitaevCut.Window.Q M (s + 871 * b + i - 3) 3
+        (Theory.KitaevCut.Window.Dual.reward e Theory.KitaevCut.Window.Dual.fixed) φ ≤
+    Theory.KitaevCut.Window.En (1 + e) M φ
+Checked Theory.KitaevCut.Window.sweep_first with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.sweep_first {s B M K : ℕ} {e E c d0 : ℝ} {dr : ℕ → ℝ}
+  (C : Theory.KitaevCut.Window.EndRamp 5 K 5 600 200 e E d0 c dr) (h5 : 5 ≤ K) (h40 : K ≤ 64) (he : 0 < e) (hE : 0 ≤ E)
+  (hd : 0 ≤ d0) (hs : 59 ≤ s) (hs' : s ≤ 929) (hB : 1 ≤ B) (hM : s + 871 * B + 16 = M) (φ : ℕ → ℝ) :
+  ∑ x ∈ Finset.range (2 ^ M),
+      (E * (1 - Theory.KitaevCut.Window.blkD s B 0 x) - Theory.KitaevCut.Window.ww c d0 dr - 934 * d0) * φ x ^ 2 ≤
+    Theory.KitaevCut.Window.En (1 + e) M φ
+Checked Theory.KitaevCut.Window.sweep_short with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Window.sweep_short {K : ℕ} {e E c c' d0 : ℝ} {dr : ℕ → ℝ}
+  (C : Theory.KitaevCut.Window.EndRamp 5 K 5 600 200 e E d0 c dr) (X : Theory.KitaevCut.Window.EndHard C c')
+  (hd : 0 ≤ d0) {κ : ℝ} (hκ : κ ≤ -c' - 1000 * d0) {n : ℕ} (h6 : 6 ≤ n) (hn : n ≤ 1000) (φ : ℕ → ℝ) :
+  κ * ∑ x ∈ Finset.range (2 ^ n), φ x ^ 2 ≤ Theory.KitaevCut.Window.En (1 + e) n φ
+Checked Theory.KitaevCut.Count.Balance.betweenW with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.betweenW {a b : Theory.KitaevCut.Count.Lift.NumW}
+  (A : Theory.KitaevCut.Count.Lift.EndNode a) (B : Theory.KitaevCut.Count.Lift.EndNode b)
+  (h : Theory.KitaevCut.Count.Balance.PairW a b) {t : ℝ} (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (start : 1 - ↑Theory.KitaevCut.Count.Balance.fraction ≤ t) (he : 0 < Theory.KitaevCut.Count.Balance.coupling t) :
+  Theory.KitaevCut.Count.Balance.HeldW (Theory.KitaevCut.Count.Balance.coupling t)
+    (Theory.KitaevCut.Count.Balance.energyAt t) (↑Theory.KitaevCut.Count.Balance.first)
+    (Theory.KitaevCut.Count.Balance.costAt t) (Theory.KitaevCut.Count.Balance.shiftAt t)
+Checked Theory.KitaevCut.Count.Balance.betweenG with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.betweenG {a b : Theory.KitaevCut.Count.Lift.NumN}
+  (A : Theory.KitaevCut.Count.Balance.NodeG a) (B : Theory.KitaevCut.Count.Balance.NodeG b)
+  (h : Theory.KitaevCut.Count.Balance.PairG a b) {e : ℝ} (he : 0 < e) (h1 : ↑b.e ≤ e) (h2 : e ≤ ↑a.e)
+  (ha : 0 < Theory.KitaevCut.Window.gateScale ↑a.e) (hb : 0 < Theory.KitaevCut.Window.gateScale ↑b.e)
+  (hm : 0 < Theory.KitaevCut.Window.gateScale e) : Theory.KitaevCut.Count.Balance.HeldGate e he
+Checked Theory.KitaevCut.Count.Balance.betweenN with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.betweenN {a b : Theory.KitaevCut.Count.Lift.NumN}
+  (A : Theory.KitaevCut.Count.Lift.NodeN a) (B : Theory.KitaevCut.Count.Lift.NodeN b)
+  (h : Theory.KitaevCut.Count.Balance.PairN a b) {t : ℝ} (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (he : 0 < Theory.KitaevCut.Count.Balance.coupling t)
+  (extra : Theory.KitaevCut.Count.Balance.Extra (Theory.KitaevCut.Count.Balance.coupling t) he t)
+  (hg : Theory.KitaevCut.Count.Balance.HeldGate (Theory.KitaevCut.Count.Balance.coupling t) he) :
+  Theory.KitaevCut.Count.Balance.HeldN (Theory.KitaevCut.Count.Balance.coupling t) he t
+Checked Theory.KitaevCut.Count.Balance.betweenP with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.betweenP {a b : Theory.KitaevCut.Count.Lift.NumN}
+  (A : Theory.KitaevCut.Count.Balance.Plus a) (B : Theory.KitaevCut.Count.Balance.Plus b)
+  (h : Theory.KitaevCut.Count.Balance.PairP a b) {t : ℝ} (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (he : 0 < Theory.KitaevCut.Count.Balance.coupling t) :
+  Theory.KitaevCut.Count.Balance.Extra (Theory.KitaevCut.Count.Balance.coupling t) he t
+Checked Theory.KitaevCut.Count.Balance.knot_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.knot_lower {U T : Theory.KitaevCut.Pack.Code} {A : ℕ → Theory.KitaevCut.Pack.Code}
+  {t : ℝ} {i j : ℕ} (h : Theory.KitaevCut.Count.Balance.knotOK U T A i j = true) (_t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (start : 1 - ↑Theory.KitaevCut.Count.Balance.fraction ≤ t) :
+  ↑(A j i) / 2 ^ 40 - 1 ≤ Theory.KitaevCut.Count.Balance.value U T t i (100 * ↑j)
+Checked Theory.KitaevCut.Count.Balance.cell_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.cell_lower {U T VC : Theory.KitaevCut.Pack.Code} {A : ℕ → Theory.KitaevCut.Pack.Code}
+  {t : ℝ} {i q : ℕ} (knots : ∀ j < 9, Theory.KitaevCut.Count.Balance.knotOK U T A i j = true)
+  (h : Theory.KitaevCut.Count.Balance.cellOK VC A i q = true) (hq : q < 800) (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (start : 1 - ↑Theory.KitaevCut.Count.Balance.fraction ≤ t) :
+  Theory.KitaevCut.Pack.val (Theory.KitaevCut.Pack.dig (VC q) (min i 799)) ≤
+    Theory.KitaevCut.Count.Balance.value U T t i ↑(Theory.KitaevCut.Count.Balance.rightEnd q)
+Checked Theory.KitaevCut.Count.Balance.bound with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.bound {U T VC : Theory.KitaevCut.Pack.Code} {A : ℕ → Theory.KitaevCut.Pack.Code} {t : ℝ}
+  {i : ℕ} (knots : ∀ i < 801, ∀ j < 9, Theory.KitaevCut.Count.Balance.knotOK U T A i j = true)
+  (cells : ∀ i < 801, ∀ q < 800, Theory.KitaevCut.Count.Balance.cellOK VC A i q = true) (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (start : 1 - ↑Theory.KitaevCut.Count.Balance.fraction ≤ t) (hi : i < 801) {y : ℝ} (hy : ∃ k ≤ 800, y = ↑k / 800) :
+  Theory.KitaevCut.Pack.val
+      (Theory.KitaevCut.Pack.dig (VC (Theory.KitaevCut.cell 800 y)) (Theory.KitaevCut.cell 800 (↑i / 800))) ≤
+    ↑i * ↑(Theory.KitaevCut.Count.CreditSpec.entry U i) ^ 2 *
+          (Theory.KitaevCut.Count.Balance.energyAt t * (1 - y) - Theory.KitaevCut.Count.Balance.costAt t -
+            Theory.KitaevCut.Count.Balance.shiftAt t * (800 - (↑i + 1) / 2)) -
+        (800 * (Theory.KitaevCut.Count.Balance.nuq₁ t + Theory.KitaevCut.Count.Balance.dnu₁ t * (↑i / 800)) +
+            Theory.KitaevCut.Count.Balance.cQ₁ t) *
+          ↑(Theory.KitaevCut.Count.CreditSpec.entry U i) ^ 2 -
+      (800 * (Theory.KitaevCut.Count.Balance.nuq t + Theory.KitaevCut.Count.Balance.dnu t * (↑i / 800)) +
+          Theory.KitaevCut.Count.Balance.cQ t) *
+        ↑(Theory.KitaevCut.Count.CreditSpec.entry T i) ^ 2
+Checked Theory.KitaevCut.Count.Balance.pairs with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.pairs {s B M : ℕ} {e t : ℝ} {he : 0 < e}
+  (HW :
+    Theory.KitaevCut.Count.Balance.HeldW e (Theory.KitaevCut.Count.Balance.energyAt t)
+      (↑Theory.KitaevCut.Count.Balance.first) (Theory.KitaevCut.Count.Balance.costAt t)
+      (Theory.KitaevCut.Count.Balance.shiftAt t))
+  (HN : Theory.KitaevCut.Count.Balance.HeldN e he t) (t0 : 0 ≤ t) (t1 : t ≤ 1)
+  (start : 1 - ↑Theory.KitaevCut.Count.Balance.fraction ≤ t) (hs : 59 ≤ s) (hs' : s ≤ 929) (hB : 1 ≤ B)
+  (hM : s + 871 * B + 16 = M) {VC U T R : Theory.KitaevCut.Pack.Code} {A : ℕ → Theory.KitaevCut.Pack.Code} {v1 v3 : ℕ}
+  (hv1 : ↑Theory.KitaevCut.Count.Balance.initial / 800 ≤ ↑v1 / 2 ^ 40)
+  (hv3 : ↑v3 / 2 ^ 40 ≤ ↑Theory.KitaevCut.Count.Balance.initial * (799 / 800) - ↑Theory.KitaevCut.Count.Balance.first)
+  (hr : ∀ i < 801, Theory.KitaevCut.Count.Balance.valid U T R i = true)
+  (knots : ∀ i < 801, ∀ j < 9, Theory.KitaevCut.Count.Balance.knotOK U T A i j = true)
+  (ht : ∀ i < 801, ∀ q < 800, Theory.KitaevCut.Count.Balance.cellOK VC A i q = true)
+  (h00 : Theory.KitaevCut.Pack.dig (VC 0) 0 ≤ 65536) (h99 : Theory.KitaevCut.Pack.dig (VC 799) 799 ≤ 65536)
+  (h1 : ∀ q < 800, Theory.KitaevCut.Pack.dig (VC q) 799 * 8388608 + q * v1 ≤ v3 + 65536 * 8388608) (k : ℤ) :
+  (Theory.KitaevCut.Window.chain (1 + e) ⋯ M).Low fun x =>
+    Theory.KitaevCut.Pack.val
+      (Theory.KitaevCut.Pack.dig (VC (Theory.KitaevCut.cell 800 (Theory.KitaevCut.Window.blkD s B (k + 1) ↑x)))
+        (Theory.KitaevCut.cell 800 (Theory.KitaevCut.Window.blkD s B k ↑x)))
+Checked Theory.KitaevCut.Zone.Mesh.level with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Zone.Mesh.level {X K : Type} [Fintype X] [Fintype K] (F : Theory.KitaevCut.Form X K) {T₀ T₁ : ℝ}
+  (hT : 0 < T₀) (pos : ∀ (ψ : X → ℝ), 0 ≤ F.E ψ) {l₁ l₂ r₁ r₂ : X → ℝ}
+  (mem : ∀ y ∈ [l₁, l₂, r₁, r₂], ∀ (x : X), 0 ≤ y x ∧ y x ≤ 1)
+  (dl : ∀ (k : K) (x : X), l₁ x = l₁ (F.σ k x) ∨ l₂ x = l₂ (F.σ k x))
+  (dr : ∀ (k : K) (x : X), r₂ x = r₂ (F.σ k x) ∨ r₁ x = r₁ (F.σ k x)) {K0 K1 γ : ℝ}
+  {TL SL WL TR SR WR' A D a0 a1 a2 a3 b0 b1 b2 b3 : ℕ} (γ0 : 0 ≤ γ) (hL : 0 < WL) (hR : 0 < WR') (hD : 0 < D)
+  (k0 : 0 ≤ K0) (k1 : 0 ≤ K1) (hd : ∀ y ∈ [l₁, l₂, r₁, r₂], ∀ (k : K) (x : X), |y x - y (F.σ k x)| ≤ 2 * (↑A / 3200))
+  (hn : ∀ y ∈ [l₁, l₂, r₁, r₂], F.Noise (F.var y) (fun x => K0 + K1 * ↑(Theory.KitaevCut.cell 800 (y x))) γ)
+  {VC WR WC VR : Theory.KitaevCut.Pack.Code} (vV : ∀ s < 800, Theory.KitaevCut.Pack.Row 800 (VC s))
+  (vR : ∀ s < 800, Theory.KitaevCut.Pack.Row 800 (WR s)) (vC : ∀ s < 800, Theory.KitaevCut.Pack.Row 800 (WC s))
+  (vV' : ∀ s < 800, Theory.KitaevCut.Pack.Row 800 (VR s))
+  (tW : ∀ p < 800, ∀ s < 800, Theory.KitaevCut.Pack.turn WR WC p s = true)
+  (hr :
+    ∀ p < 800,
+      ∀ s < 800,
+        Theory.KitaevCut.Zone.Mesh.sideR (Theory.KitaevCut.Pack.pk (fun x => 1) 800)
+            (Theory.KitaevCut.Pack.pk (fun x => 2 ^ 31) 800) TR SR WR' A D a0 a1 a2 a3 VC WC p s =
+          true)
+  (hl :
+    ∀ p < 800,
+      ∀ s < 800,
+        Theory.KitaevCut.Zone.Mesh.sideL (Theory.KitaevCut.Pack.pk (fun x => 1) 800)
+            (Theory.KitaevCut.Pack.pk (fun x => 2 ^ 31) 800) TL SL WL A D b0 b1 b2 b3 VC WR VR p s =
+          true)
+  (payR : Theory.KitaevCut.Zone.Mesh.Paid K0 K1 γ (T₀ * Theory.KitaevCut.Zone.Mesh.q WR') 0 D a0 a1 a2 a3)
+  (payL :
+    Theory.KitaevCut.Zone.Mesh.Paid K0 K1 γ
+      (T₀ * (1 + Theory.KitaevCut.Zone.Mesh.extra γ D WR') * Theory.KitaevCut.Zone.Mesh.q WL) 0 D b0 b1 b2 b3)
+  (next : T₀ * (1 + Theory.KitaevCut.Zone.Mesh.extra γ D WL) * (1 + Theory.KitaevCut.Zone.Mesh.extra γ D WR') ≤ T₁)
+  (hA :
+    F.Low fun x =>
+      Theory.KitaevCut.Pack.val
+          (Theory.KitaevCut.Pack.dig (VC (Theory.KitaevCut.cell 800 (l₂ x))) (Theory.KitaevCut.cell 800 (l₁ x))) /
+        T₀)
+  (hC :
+    F.Low fun x =>
+      Theory.KitaevCut.Pack.val
+          (Theory.KitaevCut.Pack.dig (VC (Theory.KitaevCut.cell 800 (r₂ x))) (Theory.KitaevCut.cell 800 (r₁ x))) /
+        T₀)
+  (hB :
+    F.Low fun x =>
+      Theory.KitaevCut.Pack.val
+          (Theory.KitaevCut.Pack.dig (VC (Theory.KitaevCut.cell 800 (r₁ x))) (Theory.KitaevCut.cell 800 (l₂ x))) /
+        T₀) :
+  F.Low fun x =>
+    Theory.KitaevCut.Pack.val
+        (Theory.KitaevCut.Pack.dig (VR (Theory.KitaevCut.cell 800 ((l₁ x + l₂ x) / 2)))
+          (Theory.KitaevCut.cell 800 ((r₁ x + r₂ x) / 2))) /
+      T₁
+Checked Theory.KitaevCut.Count.Balance.chain_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.chain_lower {e E w₁ w₂ d0 t : ℝ} (he : 0 < e) (h1 : e ≤ 101 / 1000)
+  (HW : Theory.KitaevCut.Count.Balance.HeldW e E w₁ w₂ d0) (HN : Theory.KitaevCut.Count.Balance.HeldN e he t)
+  {V0 V8 : Theory.KitaevCut.Pack.Code}
+  (base :
+    ∀ (s B M : ℕ),
+      59 ≤ s → s ≤ 929 → 1 ≤ B → s + 871 * B + 16 = M → Theory.KitaevCut.Count.Balance.Tab e he s B M 0 V0 1)
+  (up :
+    ∀ (s B M : ℕ),
+      4 ≤ s →
+        s + 871 * B + 16 = M →
+          Theory.KitaevCut.Count.Balance.Tab e he s B M 0 V0 1 →
+            Theory.KitaevCut.Count.Balance.Tab e he s B M 20 V8 (100665719 / 100000000))
+  {m : ℕ} (hm : 66 ≤ m) (hm' : m ≤ 4000)
+  (fit : ∀ p < 800, ∀ q < 800, Theory.KitaevCut.Count.Balance.fitOK V8 m p q = true) (n : ℕ)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 12000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Count.Balance.square with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.square {e : ℝ} (lo : 1 / 10 ≤ e) (hi : e ≤ 801 / 8000) (n : ℕ)
+  (v : Theory.KitaevCut.Cube n → ℝ) : 1 / 12000 * v ⬝ᵥ v ≤ Theory.KitaevCut.q (Theory.KitaevCut.D e n) v
+Checked Theory.KitaevCut.Count.Balance.limit_lower with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.limit_lower : 801 / 8000 ≤ Theory.KitaevCut.rootLimit
+Checked Theory.KitaevCut.Count.Balance.zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.zero {α : ℝ} (lo : 8000 / 16801 ≤ α) (hi : α ≤ 1 / 2) : Theory.KitaevLimit.densityE α = 0
+Checked Theory.KitaevCut.Count.Balance.root_exclusion with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.root_exclusion {e : ℝ} {n : ℕ} (he : 0 < e) (h : (Theory.KitaevCut.D e n).det = 0) :
+  1 / 12000 ≤ (↑n + 1) * (e - 801 / 8000) ^ 2
+Checked Theory.KitaevCut.Count.Balance.bracket with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Count.Balance.bracket :
+  801 / 8000 ≤ Theory.KitaevCut.rootLimit ∧
+    Theory.KitaevCut.rootLimit ≤ Theory.KitaevCut.lastLimit ∧
+      Theory.KitaevCut.lastLimit < 798 / 4601 ∧
+        ∃ p,
+          IsLeast {α | α ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE α = 0} p ∧
+            0.4601 + 2 / 10 ^ 28 < p ∧
+              p = 1 / (2 + Theory.KitaevCut.lastLimit) ∧
+                p ≤ 1 / (2 + Theory.KitaevCut.rootLimit) ∧
+                  1 / (2 + Theory.KitaevCut.rootLimit) ≤ 8000 / 16801 ∧
+                    8000 / 16801 < 0.476163 ∧ ∀ α ∈ Set.Icc (8000 / 16801) (1 / 2), Theory.KitaevLimit.densityE α = 0
