@@ -1,0 +1,194 @@
+Checking RingCharacter
+Checking RingTransform
+Checking RingCommutation
+Checking RingWeight
+Checking RingComparison
+Checking SurvivalMass
+Checking SurvivalWalk
+Checking SurvivalState
+Checking SurvivalBounds
+Checking SurvivalCount
+Checking SurvivalOrder
+Checking SurvivalLimit
+Checking SurvivalWindow
+Checking SurvivalThreshold
+Checking SurvivalCrossing
+Checking ReturnVacuum
+Checking ReturnKernel
+Checking ReturnExchange
+Checking ReturnBalance
+Checking ReturnCounts
+Checking ReturnInitial
+Checking ReturnGrowth
+Checking ReturnSlope
+Checking ReturnPositive
+Checking ReturnStrict
+Checking DuoSkew
+Checking DuoReflect
+Checking DuoFlux
+Checking DuoCharge
+Checking DuoVacuum
+Checking DuoLift
+Checking DuoExchange
+Checking DuoBalance
+Checking DuoColors
+Checking DuoIdentity
+Checking DuoDeficit
+Checking DuoStrict
+Checking FirstHitPoint
+Checking FirstHitLower
+Checking FirstHitMoment
+Checking FirstHitExpansion
+Checking FirstHitSquare
+Checking FirstHitRows
+Checking FirstHitOdds
+Checking FirstHitAxis
+Checking FirstHitOne
+Checking FirstHitCompare
+Checking EscapeSite
+Checking EscapeEdge
+Checking EscapeRun
+Checking EscapeDrop
+Checking EscapeWeight
+Checking EscapeTarget
+Checking EscapeReturn
+Checking EscapeWindow
+Checking InsertionsForm
+Checking InsertionsRows
+Checking InsertionsPowers
+Checking InsertionsVisits
+Checking InsertionsFirst
+Checking InsertionsBudget
+Checking InsertionsMass
+Checking InsertionsPolynomial
+Checking TiltedReturnsFlow
+Checking TiltedReturnsOrder
+Checking TiltedReturnsForm
+Checking TiltedReturnsRadius
+Checking TiltedReturnsDiscount
+Checking TiltedReturnsVector
+Checking TiltedReturnsVisits
+Checking TiltedReturnsError
+Checking TiltedReturnsFirst
+Checking TiltedReturnsCells
+Checking TiltedReturnsReturn
+Checking TiltedReturnsCost
+Checking TiltedReturnsResult
+'Theory.KitaevPauli.Ring.TiltedReturns.gain_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.reverse_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.reverse_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.mark_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.mark_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.walk_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.mark_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.mark_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.walk_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.walk_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.returns_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.eigen_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.scale_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.damp_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.damp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.damp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.disc_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.disc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.disc_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.gap_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.scale_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.positive_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.first_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.last_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.stretched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.scale_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.norm_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.discounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.plug_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.rest_plug' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.constant_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.extra_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.plain_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.block_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.disc_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.weighted_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.marked_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.missing_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.ordinary_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevPauli.Ring.TiltedReturns.square_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 64 statements.
+Read 16 declarations from 1 project modules.
+Distinct constants 16. Unsafe or partial entries 0.
+Verified 16 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsFlow complete.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsOrder complete.
+Read 11 declarations from 1 project modules.
+Distinct constants 11. Unsafe or partial entries 0.
+Verified 11 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsForm complete.
+Read 10 declarations from 1 project modules.
+Distinct constants 10. Unsafe or partial entries 0.
+Verified 10 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsRadius complete.
+Read 15 declarations from 1 project modules.
+Distinct constants 15. Unsafe or partial entries 0.
+Verified 15 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsDiscount complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsVector complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsVisits complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsError complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsFirst complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsCells complete.
+Read 17 declarations from 1 project modules.
+Distinct constants 17. Unsafe or partial entries 0.
+Verified 17 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsReturn complete.
+Read 3 declarations from 1 project modules.
+Distinct constants 3. Unsafe or partial entries 0.
+Verified 3 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsCost complete.
+Read 4 declarations from 1 project modules.
+Distinct constants 4. Unsafe or partial entries 0.
+Verified 4 declaration types in the replayed kernel environment.
+Kernel replay of TiltedReturnsResult complete.
+Replayed 123 declarations across 13 modules.
