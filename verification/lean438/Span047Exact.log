@@ -1,0 +1,20 @@
+$ python3 -B extensions/span/verify.py
+H092Tri passed 291 matrix tests.
+H104Tri passed 307 matrix tests.
+H112Tri passed 307 matrix tests.
+H118Tri passed 347 matrix tests.
+H122Tri passed 451 matrix tests.
+H126Big passed 755 matrix tests.
+At 2449 sites the estimate at 39/500 covers [39/500, 17/200].
+At 2449 sites the estimate at 23/250 covers [17/200, 1/10].
+At 2449 sites the estimate at 13/125 covers [1/10, 109/1000].
+At 2449 sites the estimate at 14/125 covers [109/1000, 29/250].
+At 2449 sites the estimate at 59/500 covers [29/250, 61/500].
+At 2449 sites the estimate at 61/500 covers [61/500, 249/2000].
+First root above 63833/500000 through 2449 sites. Scalar slack 7814111139089751/4294967296000000000000.
+First root above 12767/100000 through 2448 sites. Scalar slack 336513800111497/10737418240000000000.
+First root above 16/125 through 2401 sites. Scalar slack 12893729069199/274877906944000000.
+First root above 602/4699 through 2384 sites. Scalar slack 8837240754349206869/379341836684099584000000.
+First root above 13/100 through 2019 sites. Scalar slack 11570432159149/274877906944000000.
+First root above 62/469 through 1557 sites. Scalar slack 1039531995894448387/60462419289309184000000.
+First root above 1/7 through 443 sites. Scalar slack 1269603813755717/13469017440256000000.
