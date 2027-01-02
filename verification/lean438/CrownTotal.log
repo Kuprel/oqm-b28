@@ -1,0 +1,246 @@
+Earlier successful checks reused by the final build
+Checked CrownMix, 5 s, 4.2 GiB
+Checked CrownTile, 4 s, 4.2 GiB
+Checked CrownPart467000, 80 s, 4.9 GiB
+Checked CrownPart467160, 90 s, 4.9 GiB
+Checked CrownPart467320, 89 s, 5.0 GiB
+Checked CrownPart467480, 97 s, 4.9 GiB
+Checked CrownPart467640, 101 s, 5.0 GiB
+Checked CrownPart467800, 94 s, 4.9 GiB
+Checked CrownPart467960, 82 s, 5.0 GiB
+Checked CrownPart468120, 82 s, 4.9 GiB
+Checked CrownPart468280, 84 s, 5.0 GiB
+Checked CrownPart468440, 78 s, 4.9 GiB
+Checked CrownPart468600, 80 s, 4.9 GiB
+Checked CrownPart468760, 83 s, 5.0 GiB
+Checked CrownPart468920, 84 s, 4.9 GiB
+Checked CrownPart469080, 91 s, 4.9 GiB
+Checked CrownPart469240, 80 s, 4.9 GiB
+Checked CrownPart469400, 83 s, 4.9 GiB
+Checked CrownPart469560, 81 s, 4.9 GiB
+Checked CrownPart469720, 75 s, 5.0 GiB
+Checked CrownPart469880, 54 s, 4.9 GiB
+Checked CrownGroup2, 4 s, 4.1 GiB
+Checked CrownPart461000, 115 s, 6.0 GiB
+Checked CrownPart460880, 189 s, 15.4 GiB
+Checked CrownPart461300, 115 s, 6.0 GiB
+Checked CrownPart461600, 101 s, 6.0 GiB
+Checked CrownPart461900, 128 s, 6.0 GiB
+Checked CrownPart462200, 106 s, 6.0 GiB
+Checked CrownPart462500, 119 s, 6.0 GiB
+Checked CrownPart462800, 105 s, 6.0 GiB
+Checked CrownPart463100, 123 s, 6.0 GiB
+Checked CrownPart463400, 115 s, 6.0 GiB
+Checked CrownPart463700, 118 s, 6.0 GiB
+Checked CrownPart464000, 105 s, 5.3 GiB
+Checked CrownPart464192, 90 s, 5.3 GiB
+Checked CrownPart464384, 97 s, 5.3 GiB
+Checked CrownPart464576, 105 s, 5.3 GiB
+Checked CrownPart464768, 95 s, 5.3 GiB
+Checked CrownPart464960, 99 s, 5.3 GiB
+Checked CrownPart465152, 102 s, 5.3 GiB
+Checked CrownPart465344, 108 s, 5.3 GiB
+Checked CrownPart465536, 104 s, 5.4 GiB
+Checked CrownPart465728, 98 s, 5.4 GiB
+Checked CrownPart465920, 101 s, 5.3 GiB
+Checked CrownPart466112, 101 s, 5.3 GiB
+Checked CrownPart466304, 101 s, 5.3 GiB
+Checked CrownPart466496, 105 s, 5.3 GiB
+Checked CrownPart466688, 106 s, 5.3 GiB
+Checked CrownPart470000, 63 s, 4.7 GiB
+Checked CrownPart466880, 76 s, 5.3 GiB
+Checked CrownPart470192, 82 s, 4.7 GiB
+Checked CrownPart470384, 73 s, 4.7 GiB
+Checked CrownPart470576, 69 s, 4.7 GiB
+Checked CrownPart470768, 68 s, 4.7 GiB
+Checked CrownPart470960, 71 s, 4.7 GiB
+Checked CrownPart471152, 64 s, 4.7 GiB
+Checked CrownPart471344, 75 s, 4.7 GiB
+Checked CrownPart471536, 72 s, 4.7 GiB
+Checked CrownPart471728, 70 s, 4.7 GiB
+Checked CrownPart471920, 67 s, 4.7 GiB
+Checked CrownPart472112, 67 s, 4.7 GiB
+Checked CrownPart472304, 74 s, 4.7 GiB
+Checked CrownPart472688, 63 s, 4.7 GiB
+Checked CrownPart472496, 73 s, 4.7 GiB
+Checked CrownPart472880, 65 s, 4.7 GiB
+Checked CrownPart473072, 68 s, 4.7 GiB
+Checked CrownPart473264, 63 s, 4.7 GiB
+Checked CrownPart473456, 71 s, 4.7 GiB
+Checked CrownPart473648, 65 s, 4.7 GiB
+Checked CrownPart473840, 69 s, 4.7 GiB
+Checked CrownPart474032, 65 s, 4.7 GiB
+Checked CrownPart474224, 71 s, 4.7 GiB
+Checked CrownPart474416, 70 s, 4.7 GiB
+Checked CrownPart474608, 72 s, 4.7 GiB
+Checked CrownPart474800, 74 s, 4.7 GiB
+Checked CrownPart474992, 70 s, 4.7 GiB
+Checked CrownPart475184, 68 s, 4.7 GiB
+Checked CrownPart475376, 70 s, 4.7 GiB
+Checked CrownPart475568, 74 s, 4.7 GiB
+Checked CrownPart475760, 72 s, 4.7 GiB
+Checked CrownPart476144, 19 s, 4.5 GiB
+Checked CrownGroup0, 3 s, 4.1 GiB
+Checked CrownGroup1, 4 s, 4.1 GiB
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+('CrownGroup0.bound', Fraction(46088063, 100000000), Fraction(58, 125), Fraction(13129711, 10000000000000), Fraction(3655738087, 5000000000000000000))
+('CrownGroup1.bound', Fraction(58, 125), Fraction(467, 1000), Fraction(4913, 2500000000000), Fraction(17591623, 10000000000000000000))
+('CrownGroup2.bound', Fraction(467, 1000), Fraction(47, 100), Fraction(6783, 10000000000000), Fraction(6928483, 10000000000000000000))
+('CrownGroup3.bound', Fraction(47, 100), Fraction(476191, 1000000), Fraction(2161, 5000000000000), Fraction(8810299, 10000000000000000000))
+Reusing CrownMix
+Reusing CrownTile
+Reusing CrownPart460880
+Reusing CrownPart461000
+Reusing CrownPart461300
+Reusing CrownPart461600
+Reusing CrownPart461900
+Reusing CrownPart462200
+Reusing CrownPart462500
+Reusing CrownPart462800
+Reusing CrownPart463100
+Reusing CrownPart463400
+Reusing CrownPart463700
+Reusing CrownPart464000
+Reusing CrownPart464192
+Reusing CrownPart464384
+Reusing CrownPart464576
+Reusing CrownPart464768
+Reusing CrownPart464960
+Reusing CrownPart465152
+Reusing CrownPart465344
+Reusing CrownPart465536
+Reusing CrownPart465728
+Reusing CrownPart465920
+Reusing CrownPart466112
+Reusing CrownPart466304
+Reusing CrownPart466496
+Reusing CrownPart466688
+Reusing CrownPart466880
+Reusing CrownPart467000
+Reusing CrownPart467160
+Reusing CrownPart467320
+Reusing CrownPart467480
+Reusing CrownPart467640
+Reusing CrownPart467800
+Reusing CrownPart467960
+Reusing CrownPart468120
+Reusing CrownPart468280
+Reusing CrownPart468440
+Reusing CrownPart468600
+Reusing CrownPart468760
+Reusing CrownPart468920
+Reusing CrownPart469080
+Reusing CrownPart469240
+Reusing CrownPart469400
+Reusing CrownPart469560
+Reusing CrownPart469720
+Reusing CrownPart469880
+Reusing CrownPart470000
+Reusing CrownPart470192
+Reusing CrownPart470384
+Reusing CrownPart470576
+Reusing CrownPart470768
+Reusing CrownPart470960
+Reusing CrownPart471152
+Reusing CrownPart471344
+Reusing CrownPart471536
+Reusing CrownPart471728
+Reusing CrownPart471920
+Reusing CrownPart472112
+Reusing CrownPart472304
+Reusing CrownPart472496
+Reusing CrownPart472688
+Reusing CrownPart472880
+Reusing CrownPart473072
+Reusing CrownPart473264
+Reusing CrownPart473456
+Reusing CrownPart473648
+Reusing CrownPart473840
+Reusing CrownPart474032
+Reusing CrownPart474224
+Reusing CrownPart474416
+Reusing CrownPart474608
+Reusing CrownPart474800
+Reusing CrownPart474992
+Reusing CrownPart475184
+Reusing CrownPart475376
+Reusing CrownPart475568
+Reusing CrownPart475760
+Reusing CrownPart476144
+Reusing CrownGroup0
+Reusing CrownGroup1
+Reusing CrownGroup2
+Checked CrownClose, 5 s, 4.6 GiB
+Checked CrownPart475952, 66 s, 4.7 GiB
+Checked CrownGroup3, 5 s, 4.1 GiB
+Checked CrownRecords, 60 s, 6.3 GiB
+Checked CrownGroup0.bound with axioms [propext, Classical.choice, Quot.sound]
+CrownGroup0.bound :
+  Theory.KitaevCut.Trial.Crown.Tile (46088063 / 100000000) (58 / 125) (13129711 / 10000000000000)
+    (3655738087 / 5000000000000000000)
+Checked CrownGroup1.bound with axioms [propext, Classical.choice, Quot.sound]
+CrownGroup1.bound :
+  Theory.KitaevCut.Trial.Crown.Tile (58 / 125) (467 / 1000) (4913 / 2500000000000) (17591623 / 10000000000000000000)
+Checked CrownGroup2.bound with axioms [propext, Classical.choice, Quot.sound]
+CrownGroup2.bound :
+  Theory.KitaevCut.Trial.Crown.Tile (467 / 1000) (47 / 100) (6783 / 10000000000000) (6928483 / 10000000000000000000)
+Checked CrownGroup3.bound with axioms [propext, Classical.choice, Quot.sound]
+CrownGroup3.bound :
+  Theory.KitaevCut.Trial.Crown.Tile (47 / 100) (476191 / 1000000) (2161 / 5000000000000)
+    (8810299 / 10000000000000000000)
+Checked Theory.KitaevCut.Trial.Crown.scale with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.scale {ι : Type} [Fintype ι] [DecidableEq ι] {A B U : Theory.KitaevCut.Trial.Sq ι}
+  {a b x e δ : ℝ} (h : 1 - x = x * (1 + e)) (d : x ^ 2 / 2 * δ = Theory.KitaevCut.Trial.Crown.cap a b x) (hx : 0 < x) :
+  Theory.KitaevCut.Trial.Crown.slack A B a b x (x • U) = x • Theory.KitaevCut.Trial.Ink.difference e δ A B U
+Checked Theory.KitaevCut.Trial.Crown.Support.interpolate with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.Support.interpolate {ι : Type} [Fintype ι] [DecidableEq ι]
+  {A B : Theory.KitaevCut.Trial.Sq ι} {a b l r x : ℝ} (L : Theory.KitaevCut.Trial.Crown.Support A B a b l)
+  (R : Theory.KitaevCut.Trial.Crown.Support A B a b r) (hr : l < r) (hx : x ∈ Set.Icc l r) :
+  Theory.KitaevCut.Trial.Crown.Support A B a b x
+Checked Theory.KitaevCut.Trial.Crown.Support.density with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.Support.density {ι : Type} [Fintype ι] [DecidableEq ι] {A B : Theory.KitaevCut.Trial.Sq ι}
+  {a b x : ℝ} [Nonempty ι] (M : Theory.KitaevCut.Trial.Crown.Support A B a b x) (hx : 0 < x) (hx' : x < 1 / 2) :
+  Theory.KitaevLimit.densityE x ≤ Theory.KitaevCut.Trial.Crown.cap a b x
+Checked Theory.KitaevCut.Trial.Crown.endpoint with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.endpoint {a b x : ℝ} (p q : Theory.KitaevCut.Trial.Ink) (n : ℕ) {i j z : ℤ}
+  (small : n ≤ 1024) (hx : 0 < x) (h : 1 - x = x * (1 + ↑i / ↑j))
+  (d : x ^ 2 / 2 * (↑z / 2 ^ 106) = Theory.KitaevCut.Trial.Crown.cap a b x) (c : p.Checked q n i j z)
+  (f : q.Checked p n i j z) : Theory.KitaevCut.Trial.Crown.Support (p.even q n) (p.odd q n) a b x
+Checked Theory.KitaevCut.Trial.Crown.tile with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.tile {a b l r h u : ℝ} {ι : Type} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {A B : Theory.KitaevCut.Trial.Sq ι} (L : Theory.KitaevCut.Trial.Crown.Support A B a b l)
+  (R : Theory.KitaevCut.Trial.Crown.Support A B a b r) (hl : 0 < l) (hr : r < 1 / 2) (ord : l < r) (hb : 0 ≤ b)
+  (L' : Theory.KitaevCut.Trial.Crown.cap a b l ≤ h) (R' : Theory.KitaevCut.Trial.Crown.cap a b r ≤ h)
+  (cost : Theory.KitaevCut.Trial.Crown.primitive a b r - Theory.KitaevCut.Trial.Crown.primitive a b l ≤ u) :
+  Theory.KitaevCut.Trial.Crown.Tile l r h u
+Checked Theory.KitaevCut.Trial.Crown.start with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.start {l h u p f : ℝ} (hf : 0 < f) (hp : f ≤ p) (hz : Theory.KitaevLimit.densityE p = 0)
+  (ord : p ≤ l) (hl : l ≤ 1 / 2) (top : (l - f) ^ 2 / (2 * f ^ 2) ≤ h) (cost : (l - f) ^ 3 / (6 * f ^ 2) ≤ u) :
+  Theory.KitaevCut.Trial.Crown.Tile p l h u
+Checked Theory.KitaevCut.Trial.Crown.Records.after with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.Records.after (s : Theory.KitaevCut.Trial.Crown.Records) {p : ℝ} (hp : 0.460135 ≤ p)
+  (hp' : p ≤ 1 / 2) (hz : Theory.KitaevLimit.densityE p = 0) :
+  Theory.KitaevCut.Trial.Crown.Tile p (1 / 2) (13129711 / 10 ^ 13) (5304020719 / (5 * 10 ^ 18))
+Checked Theory.KitaevCut.Trial.Crown.records with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.records : Theory.KitaevCut.Trial.Crown.Records
+Checked Theory.KitaevCut.Trial.Crown.profile with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.profile :
+  (∀ x ∈ Set.Icc 0.464 (1 / 2), Theory.KitaevLimit.densityE x < 2 / 10 ^ 9) ∧
+    (∀ x ∈ Set.Icc 0.467 (1 / 2), Theory.KitaevLimit.densityE x < 6.8 / 10 ^ 10) ∧
+      ∀ x ∈ Set.Icc 0.47 (1 / 2), Theory.KitaevLimit.densityE x < 4.33 / 10 ^ 10
+Finished 87 files. Elapsed 2 min, processor time 0.0 h, largest process 6.3 GiB.
+BatchLo460135.olean: OK
+BatchW460135.olean: OK
+FloorData.olean: OK
+RiseData.olean: OK
+Checked Theory.KitaevCut.Trial.Crown.from_zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.from_zero {p : ℝ} (hp : p ∈ Set.Icc 0 (1 / 2)) (hz : Theory.KitaevLimit.densityE p = 0) :
+  Theory.KitaevCut.Trial.Crown.Tile p (1 / 2) (13129711 / 10 ^ 13) (5304020719 / (5 * 10 ^ 18))
+Checked Theory.KitaevCut.Trial.Crown.first_zero with axioms [propext, Classical.choice, Quot.sound]
+Theory.KitaevCut.Trial.Crown.first_zero :
+  ∃ p,
+    IsLeast {x | x ∈ Set.Icc 0 (1 / 2) ∧ Theory.KitaevLimit.densityE x = 0} p ∧
+      0.460135 < p ∧
+        p ≤ 10 / 21 ∧
+          (∀ x ∈ Set.Icc p (1 / 2), Theory.KitaevLimit.densityE x < 1.313 / 10 ^ 6) ∧
+            ∫ (x : ℝ) in p..1 / 2, Theory.KitaevLimit.densityE x < 1.061 / 10 ^ 9
