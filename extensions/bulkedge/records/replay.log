@@ -1,0 +1,131 @@
+Checking SurfaceMove
+Checking SurfacePad
+Checking SurfaceEnd
+Checking SurfaceCertificate
+Checking SurfaceWitness
+Checking SurfaceRing
+Checking TiltIncrement
+Checking TiltMove
+Checking TiltSum
+Checking TiltBulk
+Checking TiltMatch
+Checking TiltEnergy
+Checking BulkState
+Checking BulkSlots
+Checking BulkReading
+Checking BulkLimit
+Checking BulkShift
+Checking BulkEnergy
+Checking BulkWard
+Checking BulkField
+Checking ClosureCancel
+Checking ClosureShift
+Checking ClosureTrial
+Checking ClosureLink
+Checking ClosureMix
+Checking ClosureCost
+Checking ClosureBound
+Checking ClosureSizes
+Checking CrossAlgebra
+Checking CrossEnds
+Checking CrossPositive
+Checking CrossWitness
+Checking CrossTrial
+Checking CrossControl
+Checking CrossJoint
+Checking CrossEliminate
+Checking CrossBound
+Checking CrossCompare
+Checking CrossSizes
+Checking BulkEdgeSupport
+Checking BulkEdgeMonomial
+Checking BulkEdgeBits
+Checking BulkEdgeBound
+Checking BulkEdgeTrial
+Checking BulkEdgeUniform
+Checking BulkEdgeIntervals
+'Theory.KitaevBlock.BulkEdge.translated_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.translated_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.bracket_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.shift_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.single_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.distribute_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.distribute_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.shift_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.anti_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.head_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sigma_yz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sigma_yx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.left_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.right_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pad_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pad_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pad_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pad_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.sparse_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.total_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.total_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.four_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.test_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.ends_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.control_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pair_at_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.triple_at_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.z_at_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pair_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.z_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.open_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.pair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.joint_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.slope_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.slope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.field_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.lower_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theory.KitaevBlock.BulkEdge.upper_503' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 55 statements.
+Read 9 declarations from 1 project modules.
+Distinct constants 9. Unsafe or partial entries 0.
+Verified 9 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeSupport complete.
+Read 23 declarations from 1 project modules.
+Distinct constants 23. Unsafe or partial entries 0.
+Verified 23 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeMonomial complete.
+Read 12 declarations from 1 project modules.
+Distinct constants 12. Unsafe or partial entries 0.
+Verified 12 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeBits complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeBound complete.
+Read 13 declarations from 1 project modules.
+Distinct constants 13. Unsafe or partial entries 0.
+Verified 13 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeTrial complete.
+Read 7 declarations from 1 project modules.
+Distinct constants 7. Unsafe or partial entries 0.
+Verified 7 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeUniform complete.
+Read 8 declarations from 1 project modules.
+Distinct constants 8. Unsafe or partial entries 0.
+Verified 8 declaration types in the replayed kernel environment.
+Kernel replay of BulkEdgeIntervals complete.
+Replayed 80 declarations across 7 modules.
