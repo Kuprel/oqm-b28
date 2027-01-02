@@ -1,0 +1,31 @@
+import ReboundVariation
+
+#print axioms Theory.KitaevPauli.Ring.Rebound.drop_nonneg
+#print axioms Theory.KitaevPauli.Ring.Rebound.drop_formula
+#print axioms Theory.KitaevPauli.Ring.Rebound.first
+#print axioms Theory.KitaevPauli.Ring.Rebound.drop_zero
+#print axioms Theory.KitaevPauli.Ring.Rebound.vanish
+#print axioms Theory.KitaevPauli.Ring.Rebound.probability
+#print axioms Theory.KitaevPauli.Ring.Rebound.near_one
+#print axioms Theory.KitaevPauli.Ring.Rebound.early_dip
+#print axioms Theory.KitaevPauli.Ring.Rebound.early
+#print axioms Theory.KitaevPauli.Ring.Rebound.dominate
+#print axioms Theory.KitaevPauli.Ring.Rebound.no_domination
+#print axioms Theory.KitaevPauli.Ring.Rebound.late
+#print axioms Theory.KitaevPauli.Ring.Rebound.eval_nonneg
+#print axioms Theory.KitaevPauli.Ring.Rebound.plug_nonneg
+#print axioms Theory.KitaevPauli.Ring.Rebound.back_floor
+#print axioms Theory.KitaevPauli.Ring.Rebound.drop_pos
+#print axioms Theory.KitaevPauli.Ring.Rebound.propagate
+#print axioms Theory.KitaevPauli.Ring.Rebound.separated
+#print axioms Theory.KitaevPauli.Ring.Rebound.rebound
+#print axioms Theory.KitaevPauli.Ring.Rebound.positive_of_order
+#print axioms Theory.KitaevPauli.Ring.Rebound.low_eq
+#print axioms Theory.KitaevPauli.Ring.Rebound.low_nonneg
+#print axioms Theory.KitaevPauli.Ring.Rebound.low_lt
+#print axioms Theory.KitaevPauli.Ring.Rebound.minor_le_drop
+#print axioms Theory.KitaevPauli.Ring.Rebound.minor_le_geom
+#print axioms Theory.KitaevPauli.Ring.Rebound.geom_sum
+#print axioms Theory.KitaevPauli.Ring.Rebound.minor_sum
+#print axioms Theory.KitaevPauli.Ring.Rebound.event_sandwich
+#print axioms Theory.KitaevPauli.Ring.Rebound.variation
